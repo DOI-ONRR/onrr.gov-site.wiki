@@ -22,7 +22,6 @@
 #### Writing & content management
 * [Content style guide](Content-style-guide)
 * [Content review process](Content-review-process)
-* [Content audits: a (sort-of) guide](Content-audits-a-sort-of-guide)
 
 #### Design & user research processes
 * [User centered design process](User-Centered-Design-Process)
