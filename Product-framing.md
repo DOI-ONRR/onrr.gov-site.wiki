@@ -3,7 +3,7 @@ _To be completed._
 ## Problem statement
 
 ## Our vision
-## Key scenarios
+## User Types
 For more about what we know about our users from user research see our [user types](https://github.com/ONRR/doi-extractives-data/blob/research/research/00_UserTypes/00_UserTypes.md).
 
 ### Operator (Reporter)
