@@ -4,19 +4,15 @@ Follow the instructions in the [onboarding checklist](Onboarding-checklist) to c
 
 ## Products we maintain
 
-### [Natural Resources Revenue Data website](https://revenuedata.doi.gov/)
-This site provides open data about natural resource management on federal lands and waters in the United States, including oil, gas, coal, and other extractive industries.
-
-### Styleguide for the Natural Resources Revenue Data website
-
-We're in the process of migrating the style guide from Fractal to a React-based pattern library.
+### [ONRR.gov](https://onrr.gov/)
+This is the main website for the Office of Natural Resources Revenue (ONRR) at the U.S. Department of the Interior. ONRR manages and ensures full payment of revenues owed for the development of the Nation’s energy and natural resources on the Outer Continental Shelf and onshore Federal and Indian lands. 
 
 ## Project team
 
 - [Current and past team members and contributors](https://github.com/ONRR/doi-extractives-data/blob/dev/humans.txt).
 
 ## Meetings
-The regular cadence of sprint activities. Each meeting has a video call link in the calendar event. The product manager will invite you to each.
+The regular cadence of sprint activities. Each meeting has a video call link in the calendar event. The product manager will invite you to each. Our meetings are currently conducted concurrently with those for revenuedata.doi.gov
 
 Meeting             | Description | Regularity | Duration
 ------------------- | ----------- | ---------- | --- 
