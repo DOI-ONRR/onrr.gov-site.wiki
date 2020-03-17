@@ -1,4 +1,4 @@
-_This isn't strictly about the NRRD site, but this site has been entirely built and managed by a distributed team, and we've learned some things in the process. Here's what's been successful for keeping momentum going, even when we aren't all in the same room (or time zone)._
+_This isn't strictly about the ONRR site, but this site has been entirely built and managed by a distributed team, and we've learned some things in the process. Here's what's been successful for keeping momentum going, even when we aren't all in the same room (or time zone)._
 
 ## Overcommunicate
 Overcommunicate, overcommunicate, overcommunicate. When we're working in the same physical space, we can take communication for granted. Remote teams rely on consistent communication. Don't feel like you're bothering someone by communicating or asking questions: it may save the whole team time and headaches in the long run.
