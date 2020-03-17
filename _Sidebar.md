@@ -49,22 +49,4 @@
 * [Data overview](Data-Types)
 * [Peer Reviewing and Updating the data](Peer-Reviewing-and-Updating-the-Data)
 
-#### Archive
-* [Data catalog](Data-Catalog)
-  * [Federal revenue by location](Data-Catalog#federal-revenue)
-  * [Federal revenue by company](Data-Catalog#company-revenue)
-  * [Disbursements](Data-Catalog#disbursements)
-  * [Federal production](Data-Catalog#federal-production)
-  * [All-lands production](Data-Catalog#all-production)
-  * [Exports](Data-Catalog#exports)
-  * [GDP](Data-Catalog#gdp)
-  * [Wage & Salary Employment](Data-Catalog#salary-employment)
-  * [Self-Employment](Data-Catalog#self-employment)
-  * [Other information](Data-Catalog#other)
-* [Problem statement (2016)](Problem-statement)
-* [Hypotheses (2016)](Hypotheses)
-* [Outcomes workshop (2017)](Outcomes-workshop)
-* [Transition goals (2018)](Transition-goals)
-* [Product management training (2018)](Product-management-training)
-* [Information architecture](Sitemap)
-* [NRRD-flavored Markdown (Jekyll site)](NRRD-flavored-markdown)
+
