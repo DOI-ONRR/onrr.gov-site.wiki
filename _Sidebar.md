@@ -40,8 +40,5 @@
 * [Releasing changes](Releasing-changes-to-production)
 * [Github Labels](Github-Labels)
 
-#### Data
-* [Data overview](Data-Types)
-* [Peer Reviewing and Updating the data](Peer-Reviewing-and-Updating-the-Data)
 
 
