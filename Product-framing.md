@@ -1,46 +1,22 @@
-_Teams from 18F and the Office of Natural Resources Revenue drafted this new product framing document during January and February, 2018. This has been further revised by ONRR in September 2019 to reflect user research findings._
+_This was completed on xx date by xx._
 
 ## Problem statement
 
-The people of the United States of America collectively own federal lands, waters, and the minerals beneath them. Those lands are administered by U.S. government agencies. The federal government is also the trustee for natural resource revenue from Native American and Alaska Native lands. 
-
-Transparency about how these resources are managed is crucial to public discourse and government accountability. However, data about public resources is underutilized because it’s often difficult to find, lacks contextual information, or is presented in ways that aren't readily accessible or understandable to users. 
-
-Because natural resources data can require specialized knowledge to interpret and understand, the public relies on intermediaries, such as NGOs, journalists, and elected representatives to contextualize, interpret, and communicate its meaning and implications. It’s critical these intermediaries are well informed with reliable and properly contextualized data.
-
-
 ## Our vision
-
-
-We are informing policy debates and raising public awareness by building the definitive source of timely and useful data about how the government manages federal energy and mineral resources, revenue, and disbursements.
-
-
-## Key scenarios
+# Key scenarios
 For more about what we know about our users from user research see our [user types](https://github.com/ONRR/doi-extractives-data/blob/research/research/00_UserTypes/00_UserTypes.md).
 
-### Question answerers
-1. A **congressional staffer** needs specific, accurate data on oil royalties and disbursements because they need to provide support for a proposed bill. They’re able to quickly and easily find data about how much oil was produced on federal land in their state, how much royalty revenue was generated, and how much their state got.
-2. An **external liaison** for ONRR frequently fields questions from the public and congress for things that could be answered on the site, such as how much money the Gulf of Mexico generated from GOMESA. They look in databases for the answer to the question first, but use the site to verify the answer or for things to which they can point the question asker on the site.
-3. A **BLM economist** uses our site to look up how much calendar year and monthly royalties and sales volume companies had to project future revenues and determine fair market values. 
+### Operator (Reporter)
+### Payor
+### Production (Internal)
+### Royalty (External)
+### Compliance (Internal)
 
-### Domain learners
-4. A **new county commissioner** in a western state with significant oil and gas production on federal land ran for office largely on a platform of government transparency and accountability and wants to know how extractive revenues from federal land are disbursed at the state and county level. Using the site, they are able to find out how much was disbursed to their county and state each month, which allows them to hold the state accountable, advocate for their constituents, and inform public debate about extractive industry in their county.
-5. A **tribal leader** is concerned about the layers of bureaucracy involved in tribal land governance and is working with the federal government to simplify the process for land-use authorization. They are able to find information on the tribal leasing process to inform their efforts.
-6. An **intergovernmental affairs analyst** in the Office of the Secretary routinely pulls data to inform their interactions with Interior stakeholders. They have only one week to generate a GOMESA disbursements data trend analysis to present to Gulf state elected officials. They are able to find detailed, up-to-date GOMESA raw data to use as the basis of the analysis.
-7. A **public affairs officer** from an oil company uses our website to get numbers to use in press releases about their company’s extractive activities and to do comparisons against other companies. They know the numbers are good to use because they come from a government site.
-
-### Agenda supporters
-8. An **analyst** for an NGO is concerned about  how public energy resources are used. They want to determine how much federal gas is vented and flared and whether the government is collecting revenues for that production. The analyst can easily find data that they trust for gas production on federal lands and how the gas produced was used. They also want to be able to pinpoint specific companies that have high flaring and venting volumes, so they can be held accountable.
-
-### Storytellers
-9. A **student of public policy** at a major university is writing an academic paper focusing on how public land management balances recreation, energy production, and conservation priorities. They are able to locate federal production volumes and locations on the NRRD site and are able to use that data to inform their points in the article about federal government land-use policy.
-10. A **journalist** at a major regional news outlet is writing a story about policy claims about energy production on public land. They’re able to find data about production trends and land use for extractive activities both at the national and state level and how those numbers tie to policy, which helps them back up their story with accurate numbers that haven’t been influenced by personal or political objectives.
-
-## Product Goals 
+## Product Goals _UPDATE WITH ONRR.GOV INFORMATION
 | Goal                                                                                                          | Outcome                                                                                                                                                                                                             | Relevant scenarios            |
 |---------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------|
-| Users know that the data is accurate.                                                                         | Users don’t spread misinformation.                                                                                                                                                                                  | 1, 2, 3, 4, 5, 6, 7, 8, 9, 10 |
-| Documentation makes the scope and source of the data clear.                                                   | Users understand the scope and source of the data.                                                                                                                                                                  | 1, 2, 6, 7, 8, 10             |
+|                                                                      |                                                                                                                                                                                 |  |
+|                                              | .                                                                                                                                                                  | 1, 2, 6, 7, 8, 10             |
 | Data can be broken out by geography (state, county).                                                          | Users can understand what’s going on for the locations they care about.                                                                                                                                             | 1, 4, 6, 9, 10                |
 | Information about the context of the data and leasing process is available to help users understand the data. | Users can learn about how the government manages energy and mineral resources and tie that knowledge to the data.                                                                                                   | 4, 5, 8, 9, 10                |
 | Data can be broken out by commodity.                                                                          | Users can understand what’s going on for the commodities they care about.                                                                                                                                           | 1, 4, 7, 8                    |
@@ -54,7 +30,7 @@ For more about what we know about our users from user research see our [user typ
 | Revenue data is available.                                                                                    | Users can determine if the public is receiving a fair return from energy and mineral extraction on U.S. lands and waters.                                                                                           | 1, 3                          |
 | Data can be broken out by revenue type.                                                                       | Users can understand what phase of the production process revenue comes from.                                                                                                                                       | 1, 3                          |
 | Lease or well level data is available.*                                                                       | Individuals and groups who live near leased federal and Native American lands can see what is being produced where and how much revenue is generated to evaluate the impact on their local economy and environment. | 8, 10                         |
-| Peopledon’t contact DORC, FOIA, or analysts at other agencies to pull numbers that are available on the site. | Users are able to quickly find needed data. The government is able to use resources more efficiently.                                                                                                               | 2, 6                          |
+| People don’t contact DORC, FOIA, or analysts at other agencies to pull numbers that are available on the site. | Users are able to quickly find needed data. The government is able to use resources more efficiently.                                                                                                               | 2, 6                          |
 | Sales data is available.*                                                                                     | Users can find sales volumes and values, which they can use to understand trends and make projections.                                                                                                              | 3                             |
 | Users can pull numbers without having to download data sets.                                                  | Users can quickly find numbers for a report or publication.                                                                                                                                                         | 1                             |
 | Users can easily share numbers they’ve found on the site.                                                     | Users can easily spread the information to others and act as liaisons.                                                                                                                                              | 2                             |
