@@ -33,11 +33,6 @@
 * [Design and research in the federal government](What-you-need-to-know-about-doing-design-and-research-in-the-federal-government)
 * [Shaping process](Shaping-Process)
 
-#### Design resources
-* [Little rules for designing with data](Little-rules-for-designing-with-data)
-* [Design learning resources](Design-learning-resources)
-* [Data visualization examples](Data-Visualization-Examples)
-
 #### Development
 * [Preview URLs](Preview-urls)
 * [How to prepare and review PRs](How-to-prepare-and-review-pull-requests)
