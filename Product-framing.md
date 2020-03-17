@@ -12,7 +12,7 @@ For more about what we know about our users from user research see our [user typ
 ### Royalty (External)
 ### Compliance (Internal)
 
-## Product Goals _UPDATE WITH ONRR.GOV INFORMATION
+## Product Goals
 | Goal                                                                                                          | Outcome                                                                                                                                                                                                             | Relevant scenarios            |
 |---------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------|
 |                                                                      |                                                                                                                                                                                 |  |
