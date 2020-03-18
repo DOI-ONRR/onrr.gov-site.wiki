@@ -15,9 +15,7 @@
 * [Sample retro doc](Sample-retro-doc)
 
 #### Development
-* [Preview URLs](Preview-urls)
-* [How to prepare and review PRs](How-to-prepare-and-review-pull-requests)
-* [Continuous integration tools](Continuous-integration-tools)
+* [Development site](Development-site)
 * [Releasing changes](Releasing-changes-to-production)
 * [Github Labels](Github-Labels)
 
