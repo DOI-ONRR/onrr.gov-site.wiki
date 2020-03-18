@@ -7,6 +7,7 @@
 * [Prioritization scale](Prioritization-Scale)
 
 #### How we work
+* [Github](Using-github)
 * [Joining the team](Joining-the-ONRR.gov-project-team)
 * [Onboarding checklist](Onboarding-checklist)
 * [Working as a distributed team](Basics-for-making-distributed-work-work)
