@@ -14,6 +14,13 @@
 * [Planning and organizing our work](Planning-and-organizing-our-work)
 * [Sample retro doc](Sample-retro-doc)
 
+#### Development
+* [Preview URLs](Preview-urls)
+* [How to prepare and review PRs](How-to-prepare-and-review-pull-requests)
+* [Continuous integration tools](Continuous-integration-tools)
+* [Releasing changes](Releasing-changes-to-production)
+* [Github Labels](Github-Labels)
+
 #### Measurement and evaluation
 * [Goals and metrics](Goals-and-metrics)
 * [Analytics](Analytics)
@@ -31,12 +38,6 @@
 * [Design and research in the federal government](What-you-need-to-know-about-doing-design-and-research-in-the-federal-government)
 * [Shaping process](Shaping-Process)
 
-#### Development
-* [Preview URLs](Preview-urls)
-* [How to prepare and review PRs](How-to-prepare-and-review-pull-requests)
-* [Continuous integration tools](Continuous-integration-tools)
-* [Releasing changes](Releasing-changes-to-production)
-* [Github Labels](Github-Labels)
 
 
 
