@@ -11,7 +11,7 @@ When you need to make an update to the site, go into github and [create an issue
 
 Once you create the issue, we will either make the requested change or reach out to you for clarification.  
 
-Once the change is made in the development site, we will comment on your issue with an @+yourusername and the development site link.  
+Once the change is made in the development site, we will comment on your issue with an @yourusername and the development site link.  
 
 Please comment back to us in github that you approve the change and then we will go live.  
 
