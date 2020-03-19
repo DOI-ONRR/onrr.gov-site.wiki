@@ -1,0 +1,1 @@
+We currently manage the website through Dreamweaver. Only authorized team members are able to make changes to the website. 
