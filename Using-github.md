@@ -13,5 +13,5 @@ Once you create the issue, we will either make the requested change or reach out
 
 Once the change is made in the development site, we will comment on your issue with an @yourusername and the development site link.  
 
-Please comment back to us in github that you approve the change and then we will go live.  
+You will receive an email that it is ready for your review so either respond to the email that you approve the change or comment back to us in github that you approve the change and then we will go live.  
 
