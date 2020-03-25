@@ -21,7 +21,7 @@
 #### Measurement and evaluation
 * [Goals and metrics](Goals-and-metrics)
 * [Analytics](Analytics)
-* [User research plans & findings](https://github.com/ONRR/doi-extractives-data/tree/research/research)
+* [User research plans & findings](https://github.com/ONRR/research/tree/master/onnr-dot-gov-research)
 
 #### Writing & content management
 * [Content style guide](Content-style-guide)
