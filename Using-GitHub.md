@@ -7,11 +7,11 @@ Follow the directions on github to [create an account](https://github.com/join?s
 Once you set up your account, [sign up](https://github.com/settings/notifications) for email notifications so you will receive notification of anything related to an issue you created or if someone else needs your help or review of an issue.  
 
 ### Step 3: Request an update to ONRR.gov
-When you need to make an update to the site, go into github and [create a new issue](https://github.com/ONRR/onrr.gov-site/issues/new). GitHub has [instructions on creating issues](https://help.github.com/en/github/managing-your-work-on-github/creating-an-issue) if you need more help.
+When you need to make an update to the site, go into GitHub and [create a new issue](https://github.com/ONRR/onrr.gov-site/issues/new). GitHub has [instructions on creating issues](https://help.github.com/en/github/managing-your-work-on-github/creating-an-issue) if you need more help.
 
 Once you create the issue, we will either make the requested change or reach out to you for clarification.  
 
 Once the change is made in the development site, we will comment on your issue with an @yourusername and the development site link.  
 
-You will receive an email that it is ready for your review so either respond to the email that you approve the change or comment back to us in github that you approve the change and then we will go live.  
+You will receive an email that it is ready for your review so either respond to the email that you approve the change or comment back to us in github that you approve the change and then we will go live. We will close the issue once the change is live on onrr.gov.
 
