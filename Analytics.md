@@ -5,7 +5,7 @@ This page is to track site analytics.
 
 Note: Starting in February 2020, Google Analytics dropped the ability to track service provider, so we can no longer track user types.
 
-**Month**|**Total Page Views**|**Total Sessions**|**Total Users**|**Academics**|**DOI Users**|**State and County**|**Other Fed Gov**|**Congressional**|**Industry**|**NGOs**|**Media Companies**|**Other Companies**
+**Month**|**Total Page Views**|**Total Sessions**|**Total Users**|**Industry**|**DOI Users**|**Other Companies**|**State and County**|**Academics**|**Other Federal Gov**|**Media Companies**|**Gongressional**|**NGOss**
 :-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:
 Mar 2020||||||||||||
 Feb 2020||||||||||||
@@ -13,7 +13,7 @@ Jan 2020||||||||||||
 Dec 2019||||||||||||
 Nov 2019||||||||||||
 Oct 2019||||||||||||
-**FY 2019 Totals**|** **|** **|** **|** **|** **|** **|** **|** **|** **|** **|** **|** **
+**FY 2019 Totals**|**384,028**|**201,206**|**55,768**|**8,000**|**5,605**|**1,970**|**989**|**937**|**624**|**198**|**158**|**97**
 Sep 2019||||||||||||
 Aug 2019||||||||||||
 Jul 2019||||||||||||
