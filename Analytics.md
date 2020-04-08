@@ -98,27 +98,27 @@ Oct 2018||
 | October 2018 |  []() <br> []()<br> []()  |  <br> <br> |
 
 ## Referring Pages
-| Month | Landing Page | Sessions | Source |
-| :----- | :---------------- | :-------- | :------ |
-| March 2020 |[]()<br>[]()<br>[]()| <br> <br> | <br> <br> | 
-| February 2020 | []()<br>[]()<br>[]()| <br> <br> | <br> <br> | 
-| January 2020 | []()<br>[]()<br>[]()| <br> <br> | <br> <br> | 
-| December 2019| []()<br>[]()<br>[]()| <br> <br> | <br> <br> | 
-| November 2019| []()<br>[]()<br>[]()| <br> <br> | <br> <br> | 
-| October 2019| []()<br>[]()<br>[]()| <br> <br> | <br> <br> | 
-| **FY 2019 Totals**| []()<br>[]()<br>[]()| <br> <br> | <br> <br> | 
-| September 2019| []()<br>[]()<br>[]()| <br> <br> | <br> <br> | 
-| August 2019| []()<br>[]()<br>[]()| <br> <br> | <br> <br> | 
-| July 2019| []()<br>[]()<br>[]()| <br> <br> | <br> <br> | 
-| June 2019| []()<br>[]()<br>[]()| <br> <br> | <br> <br> | 
-| May 2019| []()<br>[]()<br>[]()| <br> <br> | <br> <br> | 
-| April 2019| []()<br>[]()<br>[]()| <br> <br> | <br> <br> | 
-| March 2019| []()<br>[]()<br>[]()| <br> <br> | <br> <br> | 
-| February 2019|[]()<br>[]()<br>[]()| <br> <br> | <br> <br> | 
-| January 2019| []()<br>[]()<br>[]()| <br> <br> | <br> <br> | 
-| December 2018| []()<br>[]()<br>[]()| <br> <br> | <br> <br> | 
-| November 2018| []()<br>[]()<br>[]()| <br> <br> | <br> <br> | 
-| October 2018| []()<br>[]()<br>[]()| <br> <br> | <br> <br> | 
+| Month | Referrer | Sessions | 
+| :----- | :---------------- | :-------- | 
+| March 2020 |<br><br>| <br> <br> | 
+| February 2020 |<br><br>| <br> <br> |
+| January 2020 |<br><br>| <br> <br> |
+| December 2019|<br><br>| <br> <br> |
+| November 2019|<br><br>| <br> <br> | 
+| October 2019|<br><br>| <br> <br> |
+| **FY 2019 Totals**|Direct<br>Google<br>Bing|105,524<br>56,372<br>29,390|
+| September 2019|<br><br>| <br> <br> |
+| August 2019|<br><br>| <br> <br> |
+| July 2019|<br><br>| <br> <br> |
+| June 2019|<br><br>| <br> <br> | 
+| May 2019|<br><br>| <br> <br> |
+| April 2019|<br><br>| <br> <br> |
+| March 2019|<br><br>| <br> <br> |
+| February 2019|<br><br>| <br> <br> | 
+| January 2019|<br><br>| <br> <br> |
+| December 2018|<br><br>| <br> <br> |
+| November 2018|<br><br>| <br> <br> |
+| October 2018|<br><br>| <br> <br> | 
 
 
 ## Devices
