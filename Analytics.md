@@ -125,20 +125,20 @@ Oct 2018||
 | Month | Desktop | Tablet | Mobile | 
 | :----- | :------- | :------ | :------ | 
 | Mar 2020| % | % | % |   
-| Feb 2020| % | % | % | 
-| Jan 2020| % | % | % |  
-| Dec 2019| % | % | % | 
-| Nov 2019| % | % | % |  
-| Oct 2019| % | % | % | 
+| Feb 2020| 85.58% | 7.56% | 6.86% | 
+| Jan 2020| 85.21% | 7.29% | 7.50% |  
+| Dec 2019| 84.75% | 7.49% | 7.75% | 
+| Nov 2019| 85.54% | 7.05% | 7.41% |  
+| Oct 2019| 85.58% | 7.36% | 7.05% | 
 | **FY 2019 Totals**|83.76% | 7.37% | 8.87% | 
-| Sep 2019| % | % | % |  
-| Aug 2019| % | % | % | 
-| Jul 2019| % | % | % | 
-| Jun 2019| % | % | % | 
-| May 2019| % | % | % | 
-| Apr 2019| % | % | % | 
-| Mar 2019| % | % | % | 
-| Feb 2019| % | % | % | 
+| Sep 2019| 85.86% | 7.70% | 6.44% |  
+| Aug 2019| 85.95% | 7.32% | 6.73% | 
+| Jul 2019| 85.17% | 8.19% | 6.64% | 
+| Jun 2019| 86.05% | 7.17% | 6.78% | 
+| May 2019| 85.22% | 7.78% | 7.00% | 
+| Apr 2019| 86.35% | 7.48% | 6.17% | 
+| Mar 2019| 86.58% | 7.26% | 6.16% | 
+| Feb 2019| 86.12% | 7.82% | 6.07% | 
 | Jan 2019| % | % | % | 
 | Dec 2018| % | % | % | 
 | Nov 2018|% | % | % | 
@@ -150,25 +150,25 @@ Percentages are percentages of total sessions.  Browsers used by 10% or more of 
 
 | Month | Desktop Browsers | Mobile Browsers | Tablet Browsers |
 | :---- | :--------------- | :-------------- | :-------------- | 
-| Mar 2020 | **Chrome (%)** <br> Safari (%) <br> Internet Explorer (%) <br> Firefox (%)<br> Edge (%)  | **Chrome (%)**<br>**Safari (%)**   | Safari (%) |  
-| Feb 2020 |  **Chrome (%)** <br> Safari (%) <br> Internet Explorer (%) <br> Firefox (%)<br> Edge (%)  | **Chrome (%)**<br>**Safari (%)**   | Safari (%) |
-| Jan 2020 |  **Chrome (%)** <br> Safari (%) <br> Internet Explorer (%) <br> Firefox (%)<br> Edge (%)  | **Chrome (%)**<br>**Safari (%)**   | Safari (%) |
-| Dec 2019 |  **Chrome (%)** <br> Safari (%) <br> Internet Explorer (%) <br> Firefox (%)<br> Edge (%)  | **Chrome (%)**<br>**Safari (%)**   | Safari (%) |
-| Nov 2019 |  **Chrome (%)** <br> Safari (%) <br> Internet Explorer (%) <br> Firefox (%)<br> Edge (%)  | **Chrome (%)**<br>**Safari (%)**   | Safari (%) |
-| Oct 2019 |  **Chrome (%)** <br> Safari (%) <br> Internet Explorer (%) <br> Firefox (%)<br> Edge (%)  | **Chrome (%)**<br>**Safari (%)**   | Safari (%) |
+| Mar 2020 | **Chrome (%)** <br> **Internet Explorer (%)** <br>Edge (%)<br>Firefox (%)<br> Safari(%)  | Safari (%)<br>Chrome (%)   | Internet Explorer(%) |  
+| Feb 2020 |  **Chrome (37.80%)** <br> **Internet Explorer (28.75%)** <br> Edge (8.06%) <br> Opera (6.41%) <br> Firefox (3.31%)<br> Safari (1.25%)  | Safari (3.33%)<br>Chrome(3.10%)   | Internet Explorer(6.33%) |
+| Jan 2020 |  **Chrome (38.46%)** <br> **Internet Explorer (31.60%)** <br> Edge (9.16%) <br> Firefox (3.01%)<br> Safari (1.59%)  | Safari (4.09%)<br>Chrome(3.32%)   | Internet Explorer(6.66%) |
+| Dec 2019 |  **Chrome (%)** <br> **Internet Explorer (%)** <br>Edge (%)<br>Firefox (%)<br> Safari(%)  | Safari (%)<br>Chrome (%)   | Internet Explorer(%) |  
+| Nov 2019 |  **Chrome (%)** <br> **Internet Explorer (%)** <br>Edge (%)<br>Firefox (%)<br> Safari(%)  | Safari (%)<br>Chrome (%)   | Internet Explorer(%) |  
+| Oct 2019 |  **Chrome (%)** <br> **Internet Explorer (%)** <br>Edge (%)<br>Firefox (%)<br> Safari(%)  | Safari (%)<br>Chrome (%)   | Internet Explorer(%) |  
 | **FY 2019 Totals**|**Internet Explorer (45.62%)**<br>**Chrome (31.44%)**<br>Edge (6.59%)<br>Firefox (3.03%)|Safari (2.18%)<br>Chrome (1.42%)| Internet Explorer (7.39%) |
-| Sep 2019 |  **Chrome (%)** <br> Safari (%) <br> Internet Explorer (%) <br> Firefox (%)<br> Edge (%)  | **Chrome (%)**<br>**Safari (%)**   | Safari (%) |
-| Aug 2019 |  **Chrome (%)** <br> Safari (%) <br> Internet Explorer (%) <br> Firefox (%)<br> Edge (%)  | **Chrome (%)**<br>**Safari (%)**   | Safari (%) |
-| Jul 2019 |  **Chrome (%)** <br> Safari (%) <br> Internet Explorer (%) <br> Firefox (%)<br> Edge (%)  | **Chrome (%)**<br>**Safari (%)**   | Safari (%) |
-| Jun 2019 |  **Chrome (%)** <br> Safari (%) <br> Internet Explorer (%) <br> Firefox (%)<br> Edge (%)  | **Chrome (%)**<br>**Safari (%)**   | Safari (%) |
-| May 2019 |  **Chrome (%)** <br> Safari (%) <br> Internet Explorer (%) <br> Firefox (%)<br> Edge (%)  | **Chrome (%)**<br>**Safari (%)**   | Safari (%) |
-| Apr 2019 | **Chrome (%)** <br> Safari (%) <br> Internet Explorer (%) <br> Firefox (%)<br> Edge (%)  | **Chrome (%)**<br>**Safari (%)**   | Safari (%) |
-| Mar 2019 |  **Chrome (%)** <br> Safari (%) <br> Internet Explorer (%) <br> Firefox (%)<br> Edge (%)  | **Chrome (%)**<br>**Safari (%)**   | Safari (%) |
-| Feb 2019 |  **Chrome (%)** <br> Safari (%) <br> Internet Explorer (%) <br> Firefox (%)<br> Edge (%)  | **Chrome (%)**<br>**Safari (%)**   | Safari (%) |
-| Jan 2019 |  **Chrome (%)** <br> Safari (%) <br> Internet Explorer (%) <br> Firefox (%)<br> Edge (%)  | **Chrome (%)**<br>**Safari (%)**   | Safari (%) |
-| Dec 2018 |  **Chrome (%)** <br> Safari (%) <br> Internet Explorer (%) <br> Firefox (%)<br> Edge (%)  | **Chrome (%)**<br>**Safari (%)**   | Safari (%) |
-| Nov 2018 |  **Chrome (%)** <br> Safari (%) <br> Internet Explorer (%) <br> Firefox (%)<br> Edge (%)  | **Chrome (%)**<br>**Safari (%)**   | Safari (%) |
-| Oct 2018 |  **Chrome (%)** <br> Safari (%) <br> Internet Explorer (%) <br> Firefox (%)<br> Edge (%)  | **Chrome (%)**<br>**Safari (%)**   | Safari (%) |
+| Sep 2019 |  **Chrome (%)** <br> **Internet Explorer (%)** <br>Edge (%)<br>Firefox (%)<br> Safari(%)  | Safari (%)<br>Chrome (%)   | Internet Explorer(%) |  
+| Aug 2019 |  **Chrome (%)** <br> **Internet Explorer (%)** <br>Edge (%)<br>Firefox (%)<br> Safari(%)  | Safari (%)<br>Chrome (%)   | Internet Explorer(%) |  
+| Jul 2019 |  **Chrome (%)** <br> **Internet Explorer (%)** <br>Edge (%)<br>Firefox (%)<br> Safari(%)  | Safari (%)<br>Chrome (%)   | Internet Explorer(%) |  
+| Jun 2019 |  **Chrome (%)** <br> **Internet Explorer (%)** <br>Edge (%)<br>Firefox (%)<br> Safari(%)  | Safari (%)<br>Chrome (%)   | Internet Explorer(%) |  
+| May 2019 |  **Chrome (%)** <br> **Internet Explorer (%)** <br>Edge (%)<br>Firefox (%)<br> Safari(%)  | Safari (%)<br>Chrome (%)   | Internet Explorer(%) |  
+| Apr 2019 | **Chrome (%)** <br> **Internet Explorer (%)** <br>Edge (%)<br>Firefox (%)<br> Safari(%)  | Safari (%)<br>Chrome (%)   | Internet Explorer(%) |  
+| Mar 2019 |  **Chrome (%)** <br> **Internet Explorer (%)** <br>Edge (%)<br>Firefox (%)<br> Safari(%)  | Safari (%)<br>Chrome (%)   | Internet Explorer(%) |  
+| Feb 2019 |  **Chrome (%)** <br> **Internet Explorer (%)** <br>Edge (%)<br>Firefox (%)<br> Safari(%)  | Safari (%)<br>Chrome (%)   | Internet Explorer(%) |  
+| Jan 2019 |  **Chrome (%)** <br> **Internet Explorer (%)** <br>Edge (%)<br>Firefox (%)<br> Safari(%)  | Safari (%)<br>Chrome (%)   | Internet Explorer(%) |  
+| Dec 2018 | **Chrome (%)** <br> **Internet Explorer (%)** <br>Edge (%)<br>Firefox (%)<br> Safari(%)  | Safari (%)<br>Chrome (%)   | Internet Explorer(%) |  
+| Nov 2018 | **Chrome (%)** <br> **Internet Explorer (%)** <br>Edge (%)<br>Firefox (%)<br> Safari(%)  | Safari (%)<br>Chrome (%)   | Internet Explorer(%) |  
+| Oct 2018 |  **Chrome (%)** <br> **Internet Explorer (%)** <br>Edge (%)<br>Firefox (%)<br> Safari(%)  | Safari (%)<br>Chrome (%)   | Internet Explorer(%) |  
 
 ## Downloads
 | Month | Top Files | Downloads | 
