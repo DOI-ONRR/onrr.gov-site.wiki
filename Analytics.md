@@ -77,25 +77,25 @@ Oct 2018||
 ## Most Viewed Pages 
 | Month | Top Pages | Pageviews| 
 | :----- | :---------------- | :-------- | 
-| March 2020|  []() <br> []()<br> []()  |  (%) <br> (%)<br> (%) |
-| February 2020|  []() <br> []()<br> []()  |  (%) <br> (%)<br> (%) |
-| January 2020|  []() <br> []()<br> []()  |  (%) <br> (%)<br> (%) |
-| December 2019 | []() <br> []()<br> []()  |  (%) <br> (%)<br> (%) |
-| November 2019 |  []() <br> []()<br> []()  |  (%) <br> (%)<br> (%) |
-| October 2019 |  []() <br> []()<br> []()  |  (%) <br> (%)<br> (%) |
-| **FY 2019 Totals**| []() <br> []()<br> []()  |  (%) <br> (%)<br> (%) |
-| Sep 2020|  []() <br> []()<br> []()  |  (%) <br> (%)<br> (%) |
-| Aug 2020|  []() <br> []()<br> []()  |  (%) <br> (%)<br> (%) |
-| Jul 2020|  []() <br> []()<br> []()  |  (%) <br> (%)<br> (%) |
-| Jun 2019 | []() <br> []()<br> []()  |  (%) <br> (%)<br> (%) |
-| May 2019 |  []() <br> []()<br> []()  |  (%) <br> (%)<br> (%) |
-| Apr 2019 |  []() <br> []()<br> []()  |  (%) <br> (%)<br> (%) |
-| March 2019|  []() <br> []()<br> []()  |  (%) <br> (%)<br> (%) |
-| February 2019|  []() <br> []()<br> []()  |  (%) <br> (%)<br> (%) |
-| January 2019|  []() <br> []()<br> []()  |  (%) <br> (%)<br> (%) |
-| December 2018 | []() <br> []()<br> []()  |  (%) <br> (%)<br> (%) |
-| November 2018 |  []() <br> []()<br> []()  |  (%) <br> (%)<br> (%) |
-| October 2018 |  []() <br> []()<br> []()  |  (%) <br> (%)<br> (%) |
+| March 2020|  []() <br> []()<br> []()  |  <br> <br> |
+| February 2020|  []() <br> []()<br> []()  |  <br> <br> |
+| January 2020|  []() <br> []()<br> []()  |  <br> <br> |
+| December 2019 | []() <br> []()<br> []()  |  <br> <br> |
+| November 2019 |  []() <br> []()<br> []()  |  <br> <br> |
+| October 2019 |  []() <br> []()<br> []()  |  <br> <br> |
+| **FY 2019 Totals**| [Homepage](onrr.gov/) <br> [NYMEX](onrr.gov/valuation/nymex.htm)<br> [Royalty Reporting](onrr.gov/reportpay/royalty-reporting.htm) |  171,605<br> 21,766<br> 20,351 |
+| Sep 2020|  []() <br> []()<br> []()  |  <br> <br> |
+| Aug 2020|  []() <br> []()<br> []()  |  <br> <br> |
+| Jul 2020|  []() <br> []()<br> []()  |  <br> <br> |
+| Jun 2019 | []() <br> []()<br> []()  |  <br> <br> |
+| May 2019 |  []() <br> []()<br> []()  |  <br> <br> |
+| Apr 2019 |  []() <br> []()<br> []()  |  <br> <br> |
+| March 2019|  []() <br> []()<br> []()  |  <br> <br> |
+| February 2019|  []() <br> []()<br> []()  |  <br> <br> |
+| January 2019|  []() <br> []()<br> []()  |  <br> <br> |
+| December 2018 | []() <br> []()<br> []()  |  <br> <br> |
+| November 2018 |  []() <br> []()<br> []()  |  <br> <br> |
+| October 2018 |  []() <br> []()<br> []()  |  <br> <br> |
 
 ## Referring Pages
 | Month | Landing Page | Sessions | Source |
