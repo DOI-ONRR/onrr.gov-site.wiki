@@ -130,7 +130,7 @@ Oct 2018||
 | Dec 2019| % | % | % | 
 | Nov 2019| % | % | % |  
 | Oct 2019| % | % | % | 
-| **FY 2019 Totals**| % | % | % | 
+| **FY 2019 Totals**|83.76% | 7.37% | 8.87% | 
 | Sep 2019| % | % | % |  
 | Aug 2019| % | % | % | 
 | Jul 2019| % | % | % | 
@@ -146,7 +146,7 @@ Oct 2018||
 
 
 # Browsers
-Percentages are percentages of total users.  Browsers used by 10% or more of users are bold. Browsers with less than 1% of users are omitted.
+Percentages are percentages of total sessions.  Browsers used by 10% or more of sessions are bold. Browsers with less than 1% of sessions are omitted.
 
 | Month | Desktop Browsers | Mobile Browsers | Tablet Browsers |
 | :---- | :--------------- | :-------------- | :-------------- | 
@@ -156,7 +156,7 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 | Dec 2019 |  **Chrome (%)** <br> Safari (%) <br> Internet Explorer (%) <br> Firefox (%)<br> Edge (%)  | **Chrome (%)**<br>**Safari (%)**   | Safari (%) |
 | Nov 2019 |  **Chrome (%)** <br> Safari (%) <br> Internet Explorer (%) <br> Firefox (%)<br> Edge (%)  | **Chrome (%)**<br>**Safari (%)**   | Safari (%) |
 | Oct 2019 |  **Chrome (%)** <br> Safari (%) <br> Internet Explorer (%) <br> Firefox (%)<br> Edge (%)  | **Chrome (%)**<br>**Safari (%)**   | Safari (%) |
-| **FY 2019 Totals**| **Chrome (%)** <br> Safari (%) <br> Internet Explorer (%) <br> Firefox (%)<br> Edge (%)  | **Chrome (%)**<br>**Safari (%)**   | Safari (%) |
+| **FY 2019 Totals**|**Internet Explorer (45.62%)**<br>**Chrome (31.44%)**<br>Edge (6.59%)<br>Firefox (3.03%)|Safari (2.18%)<br>Chrome (1.42%)| Internet Explorer (7.39%) |
 | Sep 2019 |  **Chrome (%)** <br> Safari (%) <br> Internet Explorer (%) <br> Firefox (%)<br> Edge (%)  | **Chrome (%)**<br>**Safari (%)**   | Safari (%) |
 | Aug 2019 |  **Chrome (%)** <br> Safari (%) <br> Internet Explorer (%) <br> Firefox (%)<br> Edge (%)  | **Chrome (%)**<br>**Safari (%)**   | Safari (%) |
 | Jul 2019 |  **Chrome (%)** <br> Safari (%) <br> Internet Explorer (%) <br> Firefox (%)<br> Edge (%)  | **Chrome (%)**<br>**Safari (%)**   | Safari (%) |
@@ -179,7 +179,7 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 | Dec 2019| |  |
 | Nov 2019| | | 
 | Oct 2019| | |
-| **FY 2019 Totals**| ** ** | ** ** |
+| **FY 2019 Totals**| [EMARF Instructions](https://www.onrr.gov/reportpay/PDFDocs/EMARF_Instructions.pdf)<br>[Active Leases](https://www.onrr.gov/ReportPay/PDFDocs/ALwState.pdf)<br>[Royalty Reporting Contacts](https://www.onrr.gov/ReportPay/PDFDocs/royassign.pdf)<br>[EMARF Instructions (different capitalization)](https://www.onrr.gov/ReportPay/PDFDocs/EMARF_Instructions.pdf) | 4,724<br>4,056<br>2,267<br>1,946 |
 | Sep 2019|  |  |
 | Aug 2019| |  |
 | Jul 2019| | |
@@ -202,7 +202,7 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 | Dec 2019| |  |
 | Nov 2019| | | 
 | Oct 2019| | |
-| **FY 2019 Totals**| ** ** | ** ** |
+| **FY 2019 Totals**|[eCommerce](onrrreporting.onrr.gov)<br>[Data Warehouse](dwportal.onrr.gov)<br>[NRRD Portal](revenuedata.doi.gov)|82,388<br>37,797<br>912|
 | Sep 2019|  |  |
 | Aug 2019| |  |
 | Jul 2019| | |
@@ -240,26 +240,26 @@ Percentages are percentages of total users.  Browsers used by 10% or more of use
 | Oct 2018| |  |
 
 ## Locations
-| Month | Top U.S. Locations (sessions) |
-| :----- | :------------------ | 
-| Mar 2020| |
-| Feb 2020|  | 
-| Jan 2020| | 
-| Dec 2019|  | 
-| Nov 2019|  | 
-| Oct 2019|  | 
-| **FY 2019 Totals**| ** ** |
-| Sep 2019| | 
-| Aug 2019|  | 
-| Jul 2019|  | 
-| Jun 2019|  | 
-| May 2019|  | 
-| Apr 2019| | 
-| Mar 2019|  | 
-| Feb 2019|  |
-| Jan 2019|  | 
-| Dec 2018| |
-| Nov 2018|  | 
-| Oct 2018|  | 
+| Month | Top U.S. Locations|Sessions|
+| :----- | :------------------ | :------------------ | 
+| Mar 2020| ||
+| Feb 2020|  | |
+| Jan 2020| | |
+| Dec 2019|  | |
+| Nov 2019|  | |
+| Oct 2019|  | |
+| **FY 2019 Totals**|Houston<br>Lakewood<br>Denver|31,708<br>21,960<br>17,984|
+| Sep 2019| | |
+| Aug 2019|  | |
+| Jul 2019|  | |
+| Jun 2019|  | |
+| May 2019|  | |
+| Apr 2019| | |
+| Mar 2019|  | |
+| Feb 2019|  ||
+| Jan 2019|  | |
+| Dec 2018| ||
+| Nov 2018|  | |
+| Oct 2018|  | |
 
 
