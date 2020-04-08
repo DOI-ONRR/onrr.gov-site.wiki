@@ -124,7 +124,7 @@ Oct 2018||
 ## Devices
 | Month | Desktop | Tablet | Mobile | 
 | :----- | :------- | :------ | :------ | 
-| Mar 2020| % | % | % |   
+| Mar 2020| 83.97% | 7.96% | 8.07% |   
 | Feb 2020| 85.58% | 7.56% | 6.86% | 
 | Jan 2020| 85.21% | 7.29% | 7.50% |  
 | Dec 2019| 84.75% | 7.49% | 7.75% | 
@@ -150,7 +150,7 @@ Percentages are percentages of total sessions.  Browsers used by 10% or more of 
 
 | Month | Desktop Browsers | Mobile Browsers | Tablet Browsers |
 | :---- | :--------------- | :-------------- | :-------------- | 
-| Mar 2020 | **Chrome (%)** <br> **Internet Explorer (%)** <br>Edge (%)<br>Firefox (%)<br> Safari(%)  | Safari (%)<br>Chrome (%)   | Internet Explorer(%) |  
+| Mar 2020 | **Chrome (45.90%)** <br> **Internet Explorer (25.62%)** <br>Edge (8.02%)<br>Firefox (3.19%)<br> Safari(1.39%)  | Safari (3.73%)<br>Chrome (3.13%)   | Internet Explorer(6.42%) |  
 | Feb 2020 |  **Chrome (37.80%)** <br> **Internet Explorer (28.75%)** <br> Edge (8.06%) <br> Opera (6.41%) <br> Firefox (3.31%)<br> Safari (1.25%)  | Safari (3.33%)<br>Chrome(3.10%)   | Internet Explorer(6.33%) |
 | Jan 2020 |  **Chrome (38.46%)** <br> **Internet Explorer (31.60%)** <br> Edge (9.16%) <br> Firefox (3.01%)<br> Safari (1.59%)  | Safari (4.09%)<br>Chrome(3.32%)   | Internet Explorer(6.66%) |
 | Dec 2019 |  **Chrome (%)** <br> **Internet Explorer (%)** <br>Edge (%)<br>Firefox (%)<br> Safari(%)  | Safari (%)<br>Chrome (%)   | Internet Explorer(%) |  
