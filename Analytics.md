@@ -28,16 +28,15 @@ Dec 2018|24,636|13,564|6,034|384|638|176|107|76|42|8|9|5
 Nov 2018|28,253|14,847|6,714|454|875|182|102|126|45|10|19|6
 Oct 2018|33,620|17,562|7,212|481|965|148|118|115|66|12|24|6
 
-## Dashboard Report
+## Monthly Dashboard Report
 **Month**|**Report**|
 :-----:|:-----:|
 Mar 2020|[March 2020 Dashboard](https://github.com/ONRR/research/blob/master/onnr-dot-gov-research/analytics/FY20/onrr.gov_2020_03.pdf)|
-Feb 2020||
+Feb 2020|https://github.com/ONRR/research/blob/master/onnr-dot-gov-research/analytics/FY20/onrr.gov_2020_02.pdf|
 Jan 2020||
 Dec 2019||
 Nov 2019||
 Oct 2019||
-**FY 2019 Totals**||
 Sep 2019||
 Aug 2019||
 Jul 2019||
@@ -55,7 +54,7 @@ Oct 2018||
 | Month | Top Landing Pages | Sessions | 
 | :----- | :---------------- | :-------- | 
 | March 2020| [Homepage](onrr.gov/) <br> [NYMEX](onrr.gov/valuation/nymex.htm)<br> [News Releases](https://www.onrr.gov/about/newsreleases.htm)  |13,114 <br>1,446<br>1,181|
-| February 2020|  []() <br> []()<br> []()  |  <br> <br> |
+| February 2020|[Homepage](onrr.gov/) <br> [NYMEX](onrr.gov/valuation/nymex.htm)<br> [News Releases](https://www.onrr.gov/about/newsreleases.htm) |11,369<br>1,075<br>573|
 | January 2020|  []() <br> []()<br> []()  |  <br> <br> |
 | December 2019 | []() <br> []()<br> []()  |  <br> <br> |
 | November 2019 |  []() <br> []()<br> []()  |  <br> <br> |
@@ -78,7 +77,7 @@ Oct 2018||
 | Month | Top Pages | Pageviews| 
 | :----- | :---------------- | :-------- | 
 | Mar 2020| [Homepage](onrr.gov/) <br> [NYMEX](onrr.gov/valuation/nymex.htm)<br> [Royalty Reporting](onrr.gov/reportpay/royalty-reporting.htm) |17,173 <br>2,216<br>1,908|
-| Feb 2020|  []() <br> []()<br> []()  |  <br> <br> |
+| Feb 2020|[Homepage](onrr.gov/) <br> [NYMEX](onrr.gov/valuation/nymex.htm)<br> [Royalty Reporting](onrr.gov/reportpay/royalty-reporting.htm)|14,262<br>1,651<br>1,648|
 | Jan 2020|  []() <br> []()<br> []()  |  <br> <br> |
 | Dec 2019 | []() <br> []()<br> []()  |  <br> <br> |
 | Nov 2019 |  []() <br> []()<br> []()  |  <br> <br> |
@@ -97,11 +96,11 @@ Oct 2018||
 | Nov 2018 |  []() <br> []()<br> []()  |  <br> <br> |
 | Oct 2018 |  []() <br> []()<br> []()  |  <br> <br> |
 
-## Referring Pages
+## Referrers
 | Month | Referrer | Sessions | 
 | :----- | :---------------- | :-------- | 
 | Mar 2020 |Direct<br>Google<br>Bing|11,223<br>5,362<br>3,836| 
-| Feb 2020 |<br><br>| <br> <br> |
+| Feb 2020 |Direct<br>Google<br>Bing|9,583<br>4,613<br>3,236|
 | Jan 2020 |<br><br>| <br> <br> |
 | Dec 2019|<br><br>| <br> <br> |
 | Nov 2019|<br><br>| <br> <br> | 
@@ -174,47 +173,47 @@ Percentages are percentages of total sessions.  Browsers used by 10% or more of 
 | Month | Top Files | Downloads | 
 | :----- | :--------------------- | :--------- | 
 | Mar 2020|[EMARF Instructions](https://www.onrr.gov/reportpay/PDFDocs/EMARF_Instructions.pdf)<br>[Active Leases](https://www.onrr.gov/ReportPay/PDFDocs/ALwState.pdf)<br>[Royalty Reporting Contacts](https://www.onrr.gov/ReportPay/PDFDocs/royassign.pdf) |287<br>272<br>210|  
-| Feb 2020| |  |
-| Jan 2020| |  |
-| Dec 2019| |  |
-| Nov 2019| | | 
-| Oct 2019| | |
+| Feb 2020|[EMARF Instructions](https://www.onrr.gov/reportpay/PDFDocs/EMARF_Instructions.pdf)<br>[Active Leases](https://www.onrr.gov/ReportPay/PDFDocs/ALwState.pdf)<br>[Royalty Reporting Contacts](https://www.onrr.gov/ReportPay/PDFDocs/royassign.pdf)  |343<br>327<br>195|
+| Jan 2020| |<br><br>  |
+| Dec 2019| |<br><br>  |
+| Nov 2019| |<br><br> | 
+| Oct 2019| |<br><br> |
 | **FY 2019 Totals**| [EMARF Instructions](https://www.onrr.gov/reportpay/PDFDocs/EMARF_Instructions.pdf)<br>[Active Leases](https://www.onrr.gov/ReportPay/PDFDocs/ALwState.pdf)<br>[Royalty Reporting Contacts](https://www.onrr.gov/ReportPay/PDFDocs/royassign.pdf)<br>[EMARF Instructions (different capitalization)](https://www.onrr.gov/ReportPay/PDFDocs/EMARF_Instructions.pdf) | 4,724<br>4,056<br>2,267<br>1,946 |
-| Sep 2019|  |  |
-| Aug 2019| |  |
-| Jul 2019| | |
-| Jun 2019| | | 
-| May 2019| | | 
-| Apr 2019| | | 
-| Mar 2019| | | 
-| Feb 2019| | |
-| Jan 2019| | |
-| Dec 2018| | |
-| Nov 2018| |  |
-| Oct 2018| |  |
+| Sep 2019|  |<br><br>  |
+| Aug 2019| | <br><br> |
+| Jul 2019| | <br><br>|
+| Jun 2019| |<br><br> | 
+| May 2019| | <br><br>| 
+| Apr 2019| |<br><br> | 
+| Mar 2019| |<br><br> | 
+| Feb 2019| |<br><br> |
+| Jan 2019| |<br><br> |
+| Dec 2018| |<br><br> |
+| Nov 2018| | <br><br> |
+| Oct 2018| | <br><br> |
 
 ## Outbound Links
 | Month | Top Links | Count | 
 | :----- | :--------------------- | :--------- | 
 | Mar 2020|[eCommerce](onrrreporting.onrr.gov)<br>[Data Warehouse](dwportal.onrr.gov)<br>[NRRD Portal](revenuedata.doi.gov) |8,623<br>3,247<br>359|  
-| Feb 2020| |  |
-| Jan 2020| |  |
-| Dec 2019| |  |
-| Nov 2019| | | 
-| Oct 2019| | |
+| Feb 2020|[eCommerce](onrrreporting.onrr.gov)<br>[Data Warehouse](dwportal.onrr.gov)<br>[NRRD Portal](revenuedata.doi.gov) |6,859<br>2,588<br>347|
+| Jan 2020| | <br><br> |
+| Dec 2019| | <br><br> |
+| Nov 2019| |<br><br> | 
+| Oct 2019| |<br><br> |
 | **FY 2019 Totals**|[eCommerce](onrrreporting.onrr.gov)<br>[Data Warehouse](dwportal.onrr.gov)<br>[NRRD Portal](revenuedata.doi.gov)|82,388<br>37,797<br>912|
-| Sep 2019|  |  |
-| Aug 2019| |  |
-| Jul 2019| | |
-| Jun 2019| | | 
-| May 2019| | | 
-| Apr 2019| | | 
-| Mar 2019| | | 
-| Feb 2019| | |
-| Jan 2019| | |
-| Dec 2018| | |
-| Nov 2018| |  |
-| Oct 2018| |  |
+| Sep 2019|  |<br><br>  |
+| Aug 2019| |<br><br>  |
+| Jul 2019| |<br><br> |
+| Jun 2019| |<br><br> | 
+| May 2019| |<br><br> | 
+| Apr 2019| |<br><br> | 
+| Mar 2019| |<br><br> | 
+| Feb 2019| |<br><br> |
+| Jan 2019| |<br><br> |
+| Dec 2018| |<br><br> |
+| Nov 2018| |<br><br>  |
+| Oct 2018| | <br><br> |
 
 ## Site Searches
 | Month | Total Unique Searches | Top Terms | 
@@ -243,23 +242,23 @@ Percentages are percentages of total sessions.  Browsers used by 10% or more of 
 | Month | Top U.S. Locations|Sessions|
 | :----- | :------------------ | :------------------ | 
 | Mar 2020|Houston<br>Lakewood<br>Denver |1,935<br>1,129<br>1,097|
-| Feb 2020|  | |
-| Jan 2020| | |
-| Dec 2019|  | |
-| Nov 2019|  | |
-| Oct 2019|  | |
+| Feb 2020|Denver<br>Houston<br>Lakewood  |2,549<br>2,396<br>989 |
+| Jan 2020| |<br><br> |
+| Dec 2019|  |<br><br> |
+| Nov 2019|  |<br><br> |
+| Oct 2019|  |<br><br> |
 | **FY 2019 Totals**|Houston<br>Lakewood<br>Denver|31,708<br>21,960<br>17,984|
-| Sep 2019| | |
-| Aug 2019|  | |
-| Jul 2019|  | |
-| Jun 2019|  | |
-| May 2019|  | |
-| Apr 2019| | |
-| Mar 2019|  | |
-| Feb 2019|  ||
-| Jan 2019|  | |
-| Dec 2018| ||
-| Nov 2018|  | |
-| Oct 2018|  | |
+| Sep 2019| |<br><br> |
+| Aug 2019|  |<br><br> |
+| Jul 2019|  |<br><br> |
+| Jun 2019|  |<br><br> |
+| May 2019|  |<br><br> |
+| Apr 2019| |<br><br> |
+| Mar 2019|  |<br><br> |
+| Feb 2019|  |<br><br>|
+| Jan 2019|  |<br><br> |
+| Dec 2018| |<br><br>|
+| Nov 2018|  |<br><br> |
+| Oct 2018|  |<br><br> |
 
 
