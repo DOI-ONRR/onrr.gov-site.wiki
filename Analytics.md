@@ -37,7 +37,7 @@ Jan 2020|[Jan 2020 Dashboard](https://github.com/ONRR/research/blob/master/onnr-
 Dec 2019|[Dec 2019 Dashboard](https://github.com/ONRR/research/blob/master/onnr-dot-gov-research/analytics/FY20/onrr.gov_2019_12.pdf)|
 Nov 2019|[Nov 2019 Dashboard](https://github.com/ONRR/research/blob/master/onnr-dot-gov-research/analytics/FY20/onrr.gov_2019_11.pdf)|
 Oct 2019|[Oct 2019 Dashboard](https://github.com/ONRR/research/blob/master/onnr-dot-gov-research/analytics/FY20/onrr.gov_2019_10.pdf)|
-Sep 2019||
+Sep 2019|[Sep 2019 Dashboard](https://github.com/ONRR/research/blob/master/onnr-dot-gov-research/analytics/FY19/onrr.gov_2019_09.pdf)|
 Aug 2019||
 Jul 2019||
 Jun 2019||
@@ -60,7 +60,7 @@ Oct 2018||
 | November 2019 |[Homepage](onrr.gov/) <br> [NYMEX](onrr.gov/valuation/nymex.htm)<br>[Royalty Reporting](onrr.gov/reportpay/royalty-reporting.htm|10,526<br>1,177<br>323|
 | October 2019 |[Homepage](onrr.gov/) <br> [NYMEX](onrr.gov/valuation/nymex.htm)<br> [Royalty Reporting](onrr.gov/reportpay/royalty-reporting.htm)|12,397<br>1,355<br>390|
 | **FY 2019 Totals**| [Homepage](onrr.gov/) <br> [NYMEX](onrr.gov/valuation/nymex.htm)<br> [Royalty Reporting](onrr.gov/reportpay/royalty-reporting.htm)|132,980<br>15,621<br>4,201|
-| Sep 2020|  []() <br> []()<br> []()  |  <br> <br> |
+| Sep 2020|[Homepage](onrr.gov/) <br> [NYMEX](onrr.gov/valuation/nymex.htm)<br> [Royalty Reporting](onrr.gov/reportpay/royalty-reporting.htm)|11,624<br>1,104<br>352|
 | Aug 2020|  []() <br> []()<br> []()  |  <br> <br> |
 | Jul 2020|  []() <br> []()<br> []()  |  <br> <br> |
 | Jun 2019 | []() <br> []()<br> []()  |  <br> <br> |
@@ -83,7 +83,7 @@ Oct 2018||
 | Nov 2019 |[Homepage](onrr.gov/) <br> [NYMEX](onrr.gov/valuation/nymex.htm)<br>[Training](https://www.onrr.gov/reportpay/training/index.htm)|13,626<br>1,714<br>1,652|
 | Oct 2019 |[Homepage](onrr.gov/) <br> [NYMEX](onrr.gov/valuation/nymex.htm)<br> [Royalty Reporting](onrr.gov/reportpay/royalty-reporting.htm)|15,863<br>1,982<br>1,921|
 | **FY 2019 Totals**| [Homepage](onrr.gov/) <br> [NYMEX](onrr.gov/valuation/nymex.htm)<br> [Royalty Reporting](onrr.gov/reportpay/royalty-reporting.htm) |  171,605<br> 21,766<br> 20,351 |
-| Sep 2019|  []() <br> []()<br> []()  |  <br> <br> |
+| Sep 2019|[Homepage](onrr.gov/)<br>[Royalty Reporting](onrr.gov/reportpay/royalty-reporting.htm)<br>[NYMEX](onrr.gov/valuation/nymex.htm)|14,985<br>1,642<br>1,544|
 | Aug 2019|  []() <br> []()<br> []()  |  <br> <br> |
 | Jul 2019|  []() <br> []()<br> []()  |  <br> <br> |
 | Jun 2019 | []() <br> []()<br> []()  |  <br> <br> |
@@ -106,7 +106,7 @@ Oct 2018||
 | Nov 2019|Direct<br>Google<br>Bing|8,358<br>4,549<br>2,913| 
 | Oct 2019|Direct<br>Google<br>Bing|10,192<br>5,165<br>3,134|
 | **FY 2019 Totals**|Direct<br>Google<br>Bing|105,524<br>56,372<br>29,390|
-| Sep 2019|<br><br>| <br> <br> |
+| Sep 2019|Direct<br>Google<br>Bing|9,447<br>4,782<br>2,731|
 | Aug 2019|<br><br>| <br> <br> |
 | Jul 2019|<br><br>| <br> <br> |
 | Jun 2019|<br><br>| <br> <br> | 
@@ -156,7 +156,7 @@ Percentages are percentages of total sessions.  Browsers used by 10% or more of 
 | Nov 2019 |  **Chrome (37.35%)** <br> **Internet Explorer (32.75%)** <br>Edge (8.77%)<br>Firefox (3.44%)<br> Safari(1.73%)  | Safari (3.87%)<br>Chrome (3.19%)   | Internet Explorer(6.34%) |  
 | Oct 2019 |  **Chrome (39.52%)** <br> **Internet Explorer (31.81%)** <br>Edge (8.46%)<br>Firefox (3.66%)<br> Safari(1.18%)  | Safari (3.72%)<br>Chrome (3.54%)   | Internet Explorer(6.41%) |  
 | **FY 2019 Totals**|**Internet Explorer (45.62%)**<br>**Chrome (31.44%)**<br>Edge (6.59%)<br>Firefox (3.03%)|Safari (2.18%)<br>Chrome (1.42%)| Internet Explorer (7.39%) |
-| Sep 2019 |  **Chrome (%)** <br> **Internet Explorer (%)** <br>Edge (%)<br>Firefox (%)<br> Safari(%)  | Safari (%)<br>Chrome (%)   | Internet Explorer(%) |  
+| Sep 2019 |  **Chrome (38.88%)** <br> **Internet Explorer (33.38%)** <br>Edge (7.87%)<br>Firefox (3.15%)<br> Safari(1.28%)  | Chrome (3.33%)<br>Safari (3.29%)   | Internet Explorer(6.56%) |  
 | Aug 2019 |  **Chrome (%)** <br> **Internet Explorer (%)** <br>Edge (%)<br>Firefox (%)<br> Safari(%)  | Safari (%)<br>Chrome (%)   | Internet Explorer(%) |  
 | Jul 2019 |  **Chrome (%)** <br> **Internet Explorer (%)** <br>Edge (%)<br>Firefox (%)<br> Safari(%)  | Safari (%)<br>Chrome (%)   | Internet Explorer(%) |  
 | Jun 2019 |  **Chrome (%)** <br> **Internet Explorer (%)** <br>Edge (%)<br>Firefox (%)<br> Safari(%)  | Safari (%)<br>Chrome (%)   | Internet Explorer(%) |  
@@ -179,7 +179,7 @@ Percentages are percentages of total sessions.  Browsers used by 10% or more of 
 | Nov 2019|[EMARF Instructions](https://www.onrr.gov/reportpay/PDFDocs/EMARF_Instructions.pdf)<br>[Active Leases](https://www.onrr.gov/ReportPay/PDFDocs/ALwState.pdf)<br>[EMARF Instructions (different capitalization)](https://www.onrr.gov/ReportPay/PDFDocs/EMARF_Instructions.pdf) |331<br>404<br>212 | 
 | Oct 2019|[EMARF Instructions](https://www.onrr.gov/reportpay/PDFDocs/EMARF_Instructions.pdf)<br>[Active Leases](https://www.onrr.gov/ReportPay/PDFDocs/ALwState.pdf)<br>[EMARF Instructions (different capitalization)](https://www.onrr.gov/ReportPay/PDFDocs/EMARF_Instructions.pdf)|423<br>367<br>248|
 | **FY 2019 Totals**| [EMARF Instructions](https://www.onrr.gov/reportpay/PDFDocs/EMARF_Instructions.pdf)<br>[Active Leases](https://www.onrr.gov/ReportPay/PDFDocs/ALwState.pdf)<br>[Royalty Reporting Contacts](https://www.onrr.gov/ReportPay/PDFDocs/royassign.pdf)<br>[EMARF Instructions (different capitalization)](https://www.onrr.gov/ReportPay/PDFDocs/EMARF_Instructions.pdf)|4,724<br>4,056<br>2,267<br>1,946|
-| Sep 2019|  |<br><br>  |
+| Sep 2019|[EMARF Instructions](https://www.onrr.gov/reportpay/PDFDocs/EMARF_Instructions.pdf)<br>[Active Leases](https://www.onrr.gov/ReportPay/PDFDocs/ALwState.pdf)<br>[Royalty Reporting Contacts](https://www.onrr.gov/ReportPay/PDFDocs/royassign.pdf)|318<br>271<br>237|
 | Aug 2019| | <br><br> |
 | Jul 2019| | <br><br>|
 | Jun 2019| |<br><br> | 
@@ -202,7 +202,7 @@ Percentages are percentages of total sessions.  Browsers used by 10% or more of 
 | Nov 2019|[eCommerce](onrrreporting.onrr.gov)<br>[Data Warehouse](dwportal.onrr.gov)<br>[Eventbrite](www.eventbrite.com)|6,124<br>2,342<br>933| 
 | Oct 2019|[eCommerce](onrrreporting.onrr.gov)<br>[Data Warehouse](dwportal.onrr.gov)<br>[NRRD Portal](revenuedata.doi.gov)|7,158<br>2,855<br>466|
 | **FY 2019 Totals**|[eCommerce](onrrreporting.onrr.gov)<br>[Data Warehouse](dwportal.onrr.gov)<br>[NRRD Portal](revenuedata.doi.gov)|82,388<br>37,797<br>912|
-| Sep 2019|  |<br><br>  |
+| Sep 2019|[eCommerce](onrrreporting.onrr.gov)<br>[Data Warehouse](dwportal.onrr.gov)<br>[NRRD Portal](revenuedata.doi.gov)|7,155<br>2,908<br>332|
 | Aug 2019| |<br><br>  |
 | Jul 2019| |<br><br> |
 | Jun 2019| |<br><br> | 
@@ -249,8 +249,8 @@ Percentages are percentages of total sessions.  Browsers used by 10% or more of 
 | Oct 2019|Houston<br>Lakewood<br>Denver|2,275<br>2,269<br>1,779|
 | **FY 2019 Totals**|Houston<br>Lakewood<br>Denver|31,708<br>21,960<br>17,984|
 | Sep 2019|Houston<br>Lakewood<br>Denver|2,190<br>2,011<br>1,541|
-| Aug 2019|  |<br><br> |
-| Jul 2019|  |<br><br> |
+| Aug 2019|Houston<br>Lakewood<br>Denver|2,473<br>2,416<br>1,557|
+| Jul 2019|Houston<br>Lakewood<br>Denver |2,775<br>1,921<br>1,404 |
 | Jun 2019|  |<br><br> |
 | May 2019|  |<br><br> |
 | Apr 2019| |<br><br> |
