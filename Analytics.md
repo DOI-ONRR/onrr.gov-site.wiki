@@ -44,11 +44,11 @@ Jun 2019|[Jun 2019 Dashboard](https://github.com/ONRR/research/blob/master/onnr-
 May 2019|[May 2019 Dashboard](https://github.com/ONRR/research/blob/master/onnr-dot-gov-research/analytics/FY19/onrr.gov_2019_05.pdf)|
 Apr 2019|[Apr 2019 Dashboard](https://github.com/ONRR/research/blob/master/onnr-dot-gov-research/analytics/FY19/onrr.gov_2019_04.pdf)|
 Mar 2019|[Mar 2019 Dashboard](https://github.com/ONRR/research/blob/master/onnr-dot-gov-research/analytics/FY19/onrr.gov_2019_03.pdf)|
-Feb 2019||
-Jan 2019||
-Dec 2018||
-Nov 2018||
-Oct 2018||
+Feb 2019|Unavailable|
+Jan 2019|Unavailable|
+Dec 2018|Unavailable|
+Nov 2018|Unavailable|
+Oct 2018|Unavailable|
 
 ## Landing Pages 
 | Month | Top Landing Pages | Sessions | 
@@ -90,11 +90,11 @@ Oct 2018||
 | May 2019 |[Homepage](onrr.gov/)<br>[Royalty Reporting](onrr.gov/reportpay/royalty-reporting.htm)<br>[NYMEX](onrr.gov/valuation/nymex.htm)|16,782<br>2,037<br>1,634|
 | Apr 2019 |[Homepage](onrr.gov/)<br>[Training](https://www.onrr.gov/reportpay/training/index.htm)<br>[NYMEX](onrr.gov/valuation/nymex.htm)|16,023<br>1,929<br>1,922|
 | Mar 2019|[Homepage](onrr.gov/) <br> [NYMEX](onrr.gov/valuation/nymex.htm)<br> [Royalty Reporting](onrr.gov/reportpay/royalty-reporting.htm)|14,610<br>2,006<br>1,783|
-| Feb 2019|  []() <br> []()<br> []()  |  <br> <br> |
-| Jan 2019|  []() <br> []()<br> []()  |  <br> <br> |
-| Dec 2018 | []() <br> []()<br> []()  |  <br> <br> |
-| Nov 2018 |  []() <br> []()<br> []()  |  <br> <br> |
-| Oct 2018 |  []() <br> []()<br> []()  |  <br> <br> |
+| Feb 2019|[Homepage](onrr.gov/) <br> [NYMEX](onrr.gov/valuation/nymex.htm)<br> [Royalty Reporting](onrr.gov/reportpay/royalty-reporting.htm)|14,004<br>1,962<br>1,962|
+| Jan 2019|[Homepage](onrr.gov/) <br> [NYMEX](onrr.gov/valuation/nymex.htm)<br> [Royalty Reporting](onrr.gov/reportpay/royalty-reporting.htm)|11,747<br>2,230<br>1,244|
+| Dec 2018 |[Homepage](onrr.gov/) <br> [NYMEX](onrr.gov/valuation/nymex.htm)<br> [Royalty Reporting](onrr.gov/reportpay/royalty-reporting.htm)|11,671 <br>1,938 <br>1,318 |
+| Nov 2018 |[Homepage](onrr.gov/)<br>[Royalty Reporting](onrr.gov/reportpay/royalty-reporting.htm)<br>[NYMEX](onrr.gov/valuation/nymex.htm)|12,958 <br>1,605  <br>1,602  |
+| Oct 2018 |[Homepage](onrr.gov/) <br> [NYMEX](onrr.gov/valuation/nymex.htm)<br> [Royalty Reporting](onrr.gov/reportpay/royalty-reporting.htm)|14,728 <br>2,064 <br>1,897 |
 
 ## Referrers
 | Month | Referrer | Sessions | 
