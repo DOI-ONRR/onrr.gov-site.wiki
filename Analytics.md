@@ -163,11 +163,11 @@ Percentages are percentages of total sessions.  Browsers used by 10% or more of 
 | May 2019 |  **Internet Explorer (37.07%)** <br> **Chrome (35.71%)** <br>Edge (7.32%)<br>Firefox (3.47%)<br> Safari(1.02%)  | Safari (4.35%)<br>Chrome (2.36%)   | Internet Explorer(6.61%) |  
 | Apr 2019 | **Chrome (37.76%)** <br> **Internet Explorer (36.08%)** <br>Edge (6.95%)<br>Firefox (3.51%)<br> Safari(1.30%)  | Safari (3.69%)<br>Chrome (2.02%)   | Internet Explorer(6.94%) |  
 | Mar 2019 |  **Internet Explorer (37.41%)** <br> **Chrome (36.82%)** <br>Edge (6.73%)<br>Firefox (3.45%)<br> Safari(1.45%)  | Safari (3.51%)<br>Chrome (2.32%)   | Internet Explorer(6.69%) |  
-| Feb 2019 |  **Chrome (%)** <br> **Internet Explorer (%)** <br>Edge (%)<br>Firefox (%)<br> Safari(%)  | Safari (%)<br>Chrome (%)   | Internet Explorer(%) |  
-| Jan 2019 |  **Chrome (%)** <br> **Internet Explorer (%)** <br>Edge (%)<br>Firefox (%)<br> Safari(%)  | Safari (%)<br>Chrome (%)   | Internet Explorer(%) |  
-| Dec 2018 | **Chrome (%)** <br> **Internet Explorer (%)** <br>Edge (%)<br>Firefox (%)<br> Safari(%)  | Safari (%)<br>Chrome (%)   | Internet Explorer(%) |  
-| Nov 2018 | **Chrome (%)** <br> **Internet Explorer (%)** <br>Edge (%)<br>Firefox (%)<br> Safari(%)  | Safari (%)<br>Chrome (%)   | Internet Explorer(%) |  
-| Oct 2018 |  **Chrome (%)** <br> **Internet Explorer (%)** <br>Edge (%)<br>Firefox (%)<br> Safari(%)  | Safari (%)<br>Chrome (%)   | Internet Explorer(%) |  
+| Feb 2019 |  **Internet Explorer (37.31%)** <br> **Chrome (36.58%)** <br>Edge (6.74%)<br>Firefox (3.82%)<br> Safari(1.27%)  | Safari (3.59%)<br>Chrome (1.96%)   | Internet Explorer(6.66%) |  
+| Jan 2019 |  **Internet Explorer (35.71%)** <br> **Chrome (35.45%)** <br>Edge (6.90%)<br>Firefox (4.74%)<br> Safari(1.36%)  | Safari (4.62%)<br>Chrome (2.82%)   | Internet Explorer(5.94%) |  
+| Dec 2018 | **Internet Explorer (38.35%)** <br> **Chrome (34.35%)** <br>Edge (7.12%)<br>Firefox (3.54%)<br> Safari(1.14%)  | Safari (4.35%)<br>Chrome (2.56%)   | Internet Explorer(6.44%) |  
+| Nov 2018 | **Internet Explorer (38.62%)** <br> **Chrome (35.00%)** <br>Edge (6.65%)<br>Firefox (3.80%)<br> Safari(1.26%)  | Safari (3.26%)<br>Chrome (2.57%)   | Internet Explorer(6.78%) |  
+| Oct 2018 |  **Internet Explorer (38.78%)** <br> **Chrome (36.15%)** <br>Edge (6.38%)<br>Firefox (3.91%)<br> Safari(1.36%)  | Safari (3.31%)<br>Chrome (2.42%)   | Internet Explorer(5.91%) |  
 
 ## Downloads
 | Month | Top Files | Downloads | 
