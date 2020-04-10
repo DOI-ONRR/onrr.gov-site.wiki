@@ -138,10 +138,10 @@ Oct 2018||
 | Apr 2019| 86.35% | 7.48% | 6.17% | 
 | Mar 2019| 86.58% | 7.26% | 6.16% | 
 | Feb 2019| 86.12% | 7.82% | 6.07% | 
-| Jan 2019| % | % | % | 
-| Dec 2018| % | % | % | 
-| Nov 2018|% | % | % | 
-| Oct 2018| % | % | % | 
+| Jan 2019| 84.76% | 6.99% | 8.25% | 
+| Dec 2018| 84.92% | 7.74% | 7.34% | 
+| Nov 2018| 85.66% | 7.80% | 6.55% | 
+| Oct 2018| 87.00% | 6.75% | 6.25% | 
 
 
 # Browsers
@@ -251,14 +251,14 @@ Percentages are percentages of total sessions.  Browsers used by 10% or more of 
 | Sep 2019|Houston<br>Lakewood<br>Denver|2,190<br>2,011<br>1,541|
 | Aug 2019|Houston<br>Lakewood<br>Denver|2,473<br>2,416<br>1,557|
 | Jul 2019|Houston<br>Lakewood<br>Denver |2,775<br>1,921<br>1,404 |
-| Jun 2019|  |<br><br> |
-| May 2019|  |<br><br> |
-| Apr 2019| |<br><br> |
-| Mar 2019|  |<br><br> |
-| Feb 2019|  |<br><br>|
-| Jan 2019|  |<br><br> |
-| Dec 2018| |<br><br>|
-| Nov 2018|  |<br><br> |
-| Oct 2018|  |<br><br> |
+| Jun 2019|Houston<br>Lakewood<br>Denver|2,852<br>2,163<br>1,179 |
+| May 2019|Houston<br>Denver<br>Lakewood|3,471<br>1,933<br>1,865 |
+| Apr 2019|Houston<br>Lakewood<br>Denver|2,969<br>2,700<br>1,506|
+| Mar 2019|Lakewood<br>Houston<br>Denver|2,451<br>2,424<br>1,181|
+| Feb 2019|Houston<br>Denver<br>Lakewood|2,622<br>1,527<br>1,200|
+| Jan 2019|Houston<br>Denver<br>Lakewood|2,682<br>1,200<br>772|
+| Dec 2018|Houston<br>Denver<br>Lakewood|2,161<br>1,270<br>1,081|
+| Nov 2018|Houston<br>Denver<br>Lakewood|2,317<br>1,664<br>1,506|
+| Oct 2018|Houston<br>Denver<br>Lakewood|2,772<br>2,022<br>1,874|
 
 
