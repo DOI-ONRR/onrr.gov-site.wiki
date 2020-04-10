@@ -42,7 +42,7 @@ Aug 2019|[Aug 2019 Dashboard](https://github.com/ONRR/research/blob/master/onnr-
 Jul 2019|[Jul 2019 Dashboard](https://github.com/ONRR/research/blob/master/onnr-dot-gov-research/analytics/FY19/onrr.gov_2019_07.pdf)|
 Jun 2019|[Jun 2019 Dashboard](https://github.com/ONRR/research/blob/master/onnr-dot-gov-research/analytics/FY19/onrr.gov_2019_06.pdf)|
 May 2019|[May 2019 Dashboard](https://github.com/ONRR/research/blob/master/onnr-dot-gov-research/analytics/FY19/onrr.gov_2019_05.pdf)|
-Apr 2019||
+Apr 2019|[Apr 2019 Dashboard](https://github.com/ONRR/research/blob/master/onnr-dot-gov-research/analytics/FY19/onrr.gov_2019_04.pdf)|
 Mar 2019||
 Feb 2019||
 Jan 2019||
@@ -65,7 +65,7 @@ Oct 2018||
 | Jul 2019| [Homepage](onrr.gov/) <br> [NYMEX](onrr.gov/valuation/nymex.htm)<br> [Training](onrr.gov/reportpay/training/index.htm)|12,243<br>1,246<br>426|
 | Jun 2019 |[Homepage](onrr.gov/) <br> [NYMEX](onrr.gov/valuation/nymex.htm)<br> [Royalty Reporting](onrr.gov/reportpay/royalty-reporting.htm)|11,701<br>1,350<br>367|
 | May 2019 |[Homepage](onrr.gov/) <br> [NYMEX](onrr.gov/valuation/nymex.htm)<br> [Royalty Reporting](onrr.gov/reportpay/royalty-reporting.htm)|12,671<br>1,123<br>395|
-| Apr 2019 |  []() <br> []()<br> []()  |  <br> <br> |
+| Apr 2019 |[Homepage](onrr.gov/) <br> [NYMEX](onrr.gov/valuation/nymex.htm)<br> [Training](onrr.gov/reportpay/training/index.htm)|12,045<br>1,247<br>633|
 | March 2019|  []() <br> []()<br> []()  |  <br> <br> |
 | February 2019|  []() <br> []()<br> []()  |  <br> <br> |
 | January 2019|  []() <br> []()<br> []()  |  <br> <br> |
@@ -88,7 +88,7 @@ Oct 2018||
 | Jul 2019|[Homepage](onrr.gov/)<br>[Training](https://www.onrr.gov/reportpay/training/index.htm)<br>[Royalty Reporting](onrr.gov/reportpay/royalty-reporting.htm)|15,691<br>2,195<br>1,789|
 | Jun 2019 |[Homepage](onrr.gov/) <br> [NYMEX](onrr.gov/valuation/nymex.htm)<br> [Royalty Reporting](onrr.gov/reportpay/royalty-reporting.htm)|15,412<br>2,132<br>1,815|
 | May 2019 |[Homepage](onrr.gov/)<br>[Royalty Reporting](onrr.gov/reportpay/royalty-reporting.htm)<br>[NYMEX](onrr.gov/valuation/nymex.htm)|16,782<br>2,037<br>1,634|
-| Apr 2019 |  []() <br> []()<br> []()  |  <br> <br> |
+| Apr 2019 |[Homepage](onrr.gov/)<br>[Training](https://www.onrr.gov/reportpay/training/index.htm)<br>[NYMEX](onrr.gov/valuation/nymex.htm)|16,023<br>1,929<br>1,922|
 | Mar 2019|  []() <br> []()<br> []()  |  <br> <br> |
 | Feb 2019|  []() <br> []()<br> []()  |  <br> <br> |
 | Jan 2019|  []() <br> []()<br> []()  |  <br> <br> |
@@ -111,7 +111,7 @@ Oct 2018||
 | Jul 2019|Direct<br>Google<br>Bing|9,651<br>5,343<br>3,225|
 | Jun 2019|Direct<br>Google<br>Bing|9,390<br>5,061<br>2,959| 
 | May 2019|Direct<br>Google<br>Bing|10,466<br>5,410<br>2,693|
-| Apr 2019|<br><br>| <br> <br> |
+| Apr 2019|Direct<br>Google<br>Bing|9,924<br>5,494<br>2,803|
 | Mar 2019|<br><br>| <br> <br> |
 | Feb 2019|<br><br>| <br> <br> | 
 | Jan 2019|<br><br>| <br> <br> |
@@ -184,7 +184,7 @@ Percentages are percentages of total sessions.  Browsers used by 10% or more of 
 | Jul 2019|[EMARF Instructions](https://www.onrr.gov/reportpay/PDFDocs/EMARF_Instructions.pdf)<br>[Active Leases](https://www.onrr.gov/ReportPay/PDFDocs/ALwState.pdf)<br>[Royalty Reporting Contacts](https://www.onrr.gov/ReportPay/PDFDocs/royassign.pdf)|404<br>392<br>257|
 | Jun 2019|[EMARF Instructions](https://www.onrr.gov/reportpay/PDFDocs/EMARF_Instructions.pdf)<br>[Active Leases](https://www.onrr.gov/ReportPay/PDFDocs/ALwState.pdf)<br>[2016 Rule Dear Reporter Letter](https://www.onrr.gov/PDFDocs/Dear-Reporter-Letter-2016-Rule.pdf)|571<br>352<br>253| 
 | May 2019|[EMARF Instructions](https://www.onrr.gov/reportpay/PDFDocs/EMARF_Instructions.pdf)<br>[Reporter Training - Houston](https://www.onrr.gov/ReportPay/training/pdfdocs/Participants%20Scheduling%20Guide%20Payor%20Training%202019%20Houston.pdf)<br>[Active Leases](https://www.onrr.gov/ReportPay/PDFDocs/ALwState.pdf)|432<br>413<br>372| 
-| Apr 2019| |<br><br> | 
+| Apr 2019|[EMARF Instructions](https://www.onrr.gov/reportpay/PDFDocs/EMARF_Instructions.pdf)<br>[Active Leases](https://www.onrr.gov/ReportPay/PDFDocs/ALwState.pdf)<br>[Royalty Reporting Contacts](https://www.onrr.gov/ReportPay/PDFDocs/royassign.pdf)|413<br>402<br>205| 
 | Mar 2019| |<br><br> | 
 | Feb 2019| |<br><br> |
 | Jan 2019| |<br><br> |
@@ -207,7 +207,7 @@ Percentages are percentages of total sessions.  Browsers used by 10% or more of 
 | Jul 2019|[eCommerce](onrrreporting.onrr.gov)<br>[Data Warehouse](dwportal.onrr.gov)<br>[Eventbrite](www.eventbrite.com)|6,756<br>2,783<br>1,890|
 | Jun 2019|[eCommerce](onrrreporting.onrr.gov)<br>[Data Warehouse](dwportal.onrr.gov)<br>[NRRD Portal](revenuedata.doi.gov)|7,548<br>2,979<br>358| 
 | May 2019|[eCommerce](onrrreporting.onrr.gov)<br>[Data Warehouse](dwportal.onrr.gov)<br>[Eventbrite](www.eventbrite.com)|7,423<br>3,665<br>2,057| 
-| Apr 2019| |<br><br> | 
+| Apr 2019|[eCommerce](onrrreporting.onrr.gov)<br>[Data Warehouse](dwportal.onrr.gov)<br>[Eventbrite](www.eventbrite.com)|8,153<br>3,089<br>612| 
 | Mar 2019| |<br><br> | 
 | Feb 2019| |<br><br> |
 | Jan 2019| |<br><br> |
