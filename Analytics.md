@@ -57,7 +57,7 @@ Oct 2018|Unavailable|
 | February 2020|[Homepage](onrr.gov/) <br> [NYMEX](onrr.gov/valuation/nymex.htm)<br> [News Releases](https://www.onrr.gov/about/newsreleases.htm) |11,369<br>1,075<br>573|
 | January 2020|[Homepage](onrr.gov/) <br> [NYMEX](onrr.gov/valuation/nymex.htm)<br>[Royalty Reporting](onrr.gov/reportpay/royalty-reporting.htm)|12,385<br>1,316<br>952|
 | December 2019 |[Homepage](onrr.gov/) <br> [NYMEX](onrr.gov/valuation/nymex.htm)<br>[Royalty Reporting](onrr.gov/reportpay/royalty-reporting.htm)|10,928<br>1,079<br>299|
-| November 2019 |[Homepage](onrr.gov/) <br> [NYMEX](onrr.gov/valuation/nymex.htm)<br>[Royalty Reporting](onrr.gov/reportpay/royalty-reporting.htm|10,526<br>1,177<br>323|
+| November 2019 |[Homepage](onrr.gov/) <br> [NYMEX](onrr.gov/valuation/nymex.htm)<br>[Royalty Reporting](onrr.gov/reportpay/royalty-reporting.htm)|10,526<br>1,177<br>323|
 | October 2019 |[Homepage](onrr.gov/) <br> [NYMEX](onrr.gov/valuation/nymex.htm)<br> [Royalty Reporting](onrr.gov/reportpay/royalty-reporting.htm)|12,397<br>1,355<br>390|
 | **FY 2019 Totals**| [Homepage](onrr.gov/) <br> [NYMEX](onrr.gov/valuation/nymex.htm)<br> [Royalty Reporting](onrr.gov/reportpay/royalty-reporting.htm)|132,980<br>15,621<br>4,201|
 | Sep 2019|[Homepage](onrr.gov/) <br> [NYMEX](onrr.gov/valuation/nymex.htm)<br> [Royalty Reporting](onrr.gov/reportpay/royalty-reporting.htm)|11,624<br>1,104<br>352|
@@ -67,11 +67,11 @@ Oct 2018|Unavailable|
 | May 2019 |[Homepage](onrr.gov/) <br> [NYMEX](onrr.gov/valuation/nymex.htm)<br> [Royalty Reporting](onrr.gov/reportpay/royalty-reporting.htm)|12,671<br>1,123<br>395|
 | Apr 2019 |[Homepage](onrr.gov/) <br> [NYMEX](onrr.gov/valuation/nymex.htm)<br> [Training](onrr.gov/reportpay/training/index.htm)|12,045<br>1,247<br>633|
 | March 2019|[Homepage](onrr.gov/) <br> [NYMEX](onrr.gov/valuation/nymex.htm)<br> [Royalty Reporting](onrr.gov/reportpay/royalty-reporting.htm)|10,952<br>1,282<br>349|
-| February 2019|  []() <br> []()<br> []()  |  <br> <br> |
-| January 2019|  []() <br> []()<br> []()  |  <br> <br> |
-| December 2018 | []() <br> []()<br> []()  |  <br> <br> |
-| November 2018 |  []() <br> []()<br> []()  |  <br> <br> |
-| October 2018 |  []() <br> []()<br> []()  |  <br> <br> |
+| February 2019|[Homepage](onrr.gov/) <br> [NYMEX](onrr.gov/valuation/nymex.htm)<br> [Royalty Reporting](onrr.gov/reportpay/royalty-reporting.htm)|21,317<br>1,950<br>995|
+| January 2019|[Homepage](onrr.gov/) <br> [NYMEX](onrr.gov/valuation/nymex.htm)<br>[Indian Index Zones Natural Gas Prices](https://www.onrr.gov/valuation/allzones.htm)|17,034<br>2,337<br>673|
+| December 2018 |[Homepage](onrr.gov/) <br> [NYMEX](onrr.gov/valuation/nymex.htm)<br> [Royalty Reporting](onrr.gov/reportpay/royalty-reporting.htm)|16,938<br>2,089<br>633|
+| November 2018 |[Homepage](onrr.gov/) <br> [NYMEX](onrr.gov/valuation/nymex.htm)<br> [Royalty Reporting](onrr.gov/reportpay/royalty-reporting.htm)|19,463<br>1,732<br>803|
+| October 2018 |[Homepage](onrr.gov/) <br> [NYMEX](onrr.gov/valuation/nymex.htm)<br> [Royalty Reporting](onrr.gov/reportpay/royalty-reporting.htm)|22,810<br>2,003<br>985|
 
 ## Most Viewed Pages 
 | Month | Top Pages | Pageviews| 
@@ -113,11 +113,11 @@ Oct 2018|Unavailable|
 | May 2019|Direct<br>Google<br>Bing|10,466<br>5,410<br>2,693|
 | Apr 2019|Direct<br>Google<br>Bing|9,924<br>5,494<br>2,803|
 | Mar 2019|Direct<br>Google<br>Bing|8,820<br>5,040<br>2,572|
-| Feb 2019|<br><br>| <br> <br> | 
-| Jan 2019|<br><br>| <br> <br> |
-| Dec 2018|<br><br>| <br> <br> |
-| Nov 2018|<br><br>| <br> <br> |
-| Oct 2018|<br><br>| <br> <br> | 
+| Feb 2019|Direct<br>Google<br>Bing|8,282<br>4,616<br>2,275| 
+| Jan 2019|Direct<br>Google<br>Bing|7,578<br>4,164<br>1,820|
+| Dec 2018|Direct<br>Google<br>Bing|7,438<br>3,714<br>1,624|
+| Nov 2018|Direct<br>Google<br>Bing|8,128<br>4,203<br>1,590|
+| Oct 2018|Direct<br>Google<br>Bing|9,265<br>4,786<br>2,336| 
 
 
 ## Devices
@@ -209,11 +209,11 @@ Percentages are percentages of total sessions.  Browsers used by 10% or more of 
 | May 2019|[eCommerce](onrrreporting.onrr.gov)<br>[Data Warehouse](dwportal.onrr.gov)<br>[Eventbrite](www.eventbrite.com)|7,423<br>3,665<br>2,057| 
 | Apr 2019|[eCommerce](onrrreporting.onrr.gov)<br>[Data Warehouse](dwportal.onrr.gov)<br>[Eventbrite](www.eventbrite.com)|8,153<br>3,089<br>612| 
 | Mar 2019|[eCommerce](onrrreporting.onrr.gov)<br>[Data Warehouse](dwportal.onrr.gov)<br>[NRRD Portal](revenuedata.doi.gov)|6,547<br>3,156<br>309| 
-| Feb 2019| |<br><br> |
-| Jan 2019| |<br><br> |
-| Dec 2018| |<br><br> |
-| Nov 2018| |<br><br>  |
-| Oct 2018| | <br><br> |
+| Feb 2019|[eCommerce](onrrreporting.onrr.gov)<br>[Data Warehouse](dwportal.onrr.gov)<br>[NRRD Portal](revenuedata.doi.gov)|6,656<br>3,554<br>87|
+| Jan 2019|[eCommerce](onrrreporting.onrr.gov)<br>[Data Warehouse](dwportal.onrr.gov)<br>[NRRD Portal](revenuedata.doi.gov)|5,676<br>2,879<br>57|
+| Dec 2018|[eCommerce](onrrreporting.onrr.gov)<br>[Data Warehouse](dwportal.onrr.gov)<br>[NRRD Portal](revenuedata.doi.gov)|6,405<br>3,202<br>56|
+| Nov 2018|[eCommerce](onrrreporting.onrr.gov)<br>[Data Warehouse](dwportal.onrr.gov)<br>[NRRD Portal](revenuedata.doi.gov)|6,205<br>3,467<br>71|
+| Oct 2018|[eCommerce](onrrreporting.onrr.gov)<br>[Data Warehouse](dwportal.onrr.gov)<br>[NRRD Portal](revenuedata.doi.gov)|6,904<br>3,564<br>69|
 
 ## Site Searches
 | Month | Total Unique Searches | Top Terms | 
