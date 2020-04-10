@@ -186,11 +186,11 @@ Percentages are percentages of total sessions.  Browsers used by 10% or more of 
 | May 2019|[EMARF Instructions](https://www.onrr.gov/reportpay/PDFDocs/EMARF_Instructions.pdf)<br>[Reporter Training - Houston](https://www.onrr.gov/ReportPay/training/pdfdocs/Participants%20Scheduling%20Guide%20Payor%20Training%202019%20Houston.pdf)<br>[Active Leases](https://www.onrr.gov/ReportPay/PDFDocs/ALwState.pdf)|432<br>413<br>372| 
 | Apr 2019|[EMARF Instructions](https://www.onrr.gov/reportpay/PDFDocs/EMARF_Instructions.pdf)<br>[Active Leases](https://www.onrr.gov/ReportPay/PDFDocs/ALwState.pdf)<br>[Royalty Reporting Contacts](https://www.onrr.gov/ReportPay/PDFDocs/royassign.pdf)|413<br>402<br>205| 
 | Mar 2019|[EMARF Instructions](https://www.onrr.gov/reportpay/PDFDocs/EMARF_Instructions.pdf)<br>[Active Leases](https://www.onrr.gov/ReportPay/PDFDocs/ALwState.pdf)<br>[Royalty Reporting Contacts](https://www.onrr.gov/ReportPay/PDFDocs/royassign.pdf)|489<br>318<br>207| 
-| Feb 2019| |<br><br> |
-| Jan 2019| |<br><br> |
-| Dec 2018| |<br><br> |
-| Nov 2018| | <br><br> |
-| Oct 2018| | <br><br> |
+| Feb 2019|[EMARF Instructions](https://www.onrr.gov/reportpay/PDFDocs/EMARF_Instructions.pdf)<br>[Active Leases](https://www.onrr.gov/ReportPay/PDFDocs/ALwState.pdf)<br>[EMARF Instructions (different capitalization)](https://www.onrr.gov/ReportPay/PDFDocs/EMARF_Instructions.pdf)|335<br>316<br>246|
+| Jan 2019|[EMARF Instructions](https://www.onrr.gov/reportpay/PDFDocs/EMARF_Instructions.pdf)<br>[Active Leases](https://www.onrr.gov/ReportPay/PDFDocs/ALwState.pdf)<br>[Cross-Reference Lease Numbers](https://www.onrr.gov/ReportPay/PDFDocs/CRLNumber.pdf)|307<br>295<br>144|
+| Dec 2018|[EMARF Instructions](https://www.onrr.gov/reportpay/PDFDocs/EMARF_Instructions.pdf)<br>[Active Leases](https://www.onrr.gov/ReportPay/PDFDocs/ALwState.pdf)<br>[Royalty Reporting Contacts](https://www.onrr.gov/ReportPay/PDFDocs/royassign.pdf)|336<br>249<br>130|
+| Nov 2018|[EMARF Instructions](https://www.onrr.gov/reportpay/PDFDocs/EMARF_Instructions.pdf)<br>[Active Leases](https://www.onrr.gov/ReportPay/PDFDocs/ALwState.pdf)<br>[FS Federal Company Assignments](https://www.onrr.gov/ReportPay/PDFDocs/finserAssign.pdf)|364<br>359<br>168|
+| Oct 2018|[EMARF Instructions](https://www.onrr.gov/reportpay/PDFDocs/EMARF_Instructions.pdf)<br>[Active Leases](https://www.onrr.gov/ReportPay/PDFDocs/ALwState.pdf)<br>[FS Federal Company Assignments](https://www.onrr.gov/ReportPay/PDFDocs/finserAssign.pdf)|459<br>388<br>209|
 
 ## Outbound Links
 | Month | Top Links | Count | 
