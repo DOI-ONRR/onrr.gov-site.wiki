@@ -261,4 +261,6 @@ Percentages are percentages of total sessions.  Browsers used by 10% or more of 
 | Nov 2018|Houston<br>Denver<br>Lakewood|2,317<br>1,664<br>1,506|
 | Oct 2018|Houston<br>Denver<br>Lakewood|2,772<br>2,022<br>1,874|
 
+## Homepage clicks
+Report showing clicks from the homepage. https://6s1obm.axshare.com/
 
