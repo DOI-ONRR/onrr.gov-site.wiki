@@ -230,13 +230,13 @@ Percentages are percentages of total sessions.  Browsers used by 10% or more of 
 | Jul 2019| | |
 | Jun 2019| | | 
 | May 2019| | | 
-| Apr 2019| | | 
-| Mar 2019| | | 
-| Feb 2019| | |
-| Jan 2019| | |
-| Dec 2018| | |
-| Nov 2018| |  |
-| Oct 2018| |  |
+| Apr 2019|1,930|emarf(52), leases(43), indian distribution dates(32)| 
+| Mar 2019|1,859|emarf(44), contacts(22), unbundling(22)| 
+| Feb 2019|1,776|emarf(31), leases(25, unbundling(22)|
+| Jan 2019|1,367|emarf(33),pay.gov(29), lease(19)|
+| Dec 2018|1,567|emarf(49), lease(14), unbundling(14)|
+| Nov 2018|1,678|emarf(39), ecommerce(26), login(17)|
+| Oct 2018|1,862|emarf(39), lease (26), unbundling (24)|
 
 ## Locations
 | Month | Top U.S. Locations|Sessions|
