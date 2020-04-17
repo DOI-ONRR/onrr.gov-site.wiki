@@ -218,18 +218,18 @@ Percentages are percentages of total sessions.  Browsers used by 10% or more of 
 ## Site Searches
 | Month | Total Unique Searches | Top Terms | 
 | :----- | :--------------------- | :--------- | 
-| Mar 2020| | |  
-| Feb 2020| |  |
-| Jan 2020| |  |
-| Dec 2019| |  |
-| Nov 2019| | | 
-| Oct 2019| | |
-| **FY 2019 Totals**| ** ** | ** ** |
-| Sep 2019|  |  |
-| Aug 2019| |  |
-| Jul 2019| | |
-| Jun 2019| | | 
-| May 2019| | | 
+| Mar 2020|1,890|emarf(38), ecommerce(25), unbundling(20)|  
+| Feb 2020|1,736|emarf(41), unbundling(18), lease(15)|
+| Jan 2020|1,789|emarf(40), unbundling(22), change password(20)|
+| Dec 2019|1,708|change password(39), emarf(32), ecommerce(21)|
+| Nov 2019|1,692|emarf(55), training(25), change password(21)| 
+| Oct 2019|1,838|emarf(42), unbundling(30), reporting on plant products(19)|
+| **FY 2019 Totals**| **12,516** | **emarf(508), unbundling(251), contacts(215)** |
+| Sep 2019|1,751|emarf(34), unbundling(34), how to calculate mnop(19)|
+| Aug 2019|1,909|emarf(41), contacts(31), unbundling(22)|
+| Jul 2019|1,878|emarf(45), contact(40), indian distribution dates(29)|
+| Jun 2019|1,917|emarf(34), unbundling(30), 2016 rule(28)| 
+| May 2019|1,955|emarf(67), ecommerce(20), leases(19)| 
 | Apr 2019|1,930|emarf(52), leases(43), indian distribution dates(32)| 
 | Mar 2019|1,859|emarf(44), contacts(22), unbundling(22)| 
 | Feb 2019|1,776|emarf(31), leases(25, unbundling(22)|
