@@ -32,6 +32,7 @@ Oct 2018|33,620|17,562|7,212|481|965|148|118|115|66|12|24|6
 ## Monthly Dashboard Report
 **Month**|**Report**|
 :-----:|:-----:|
+Apr 2020||
 Mar 2020|[Mar 2020 Dashboard](https://github.com/ONRR/research/blob/master/onnr-dot-gov-research/analytics/FY20/onrr.gov_2020_03.pdf)|
 Feb 2020|[Feb 2020 Dashboard](https://github.com/ONRR/research/blob/master/onnr-dot-gov-research/analytics/FY20/onrr.gov_2020_02.pdf)|
 Jan 2020|[Jan 2020 Dashboard](https://github.com/ONRR/research/blob/master/onnr-dot-gov-research/analytics/FY20/onrr.gov_2020_01.pdf)|
@@ -54,6 +55,7 @@ Oct 2018|Unavailable|
 ## Landing Pages 
 | Month | Top Landing Pages | Sessions | 
 | :----- | :---------------- | :-------- | 
+| April 2020| [Homepage](onrr.gov/) <br> [NYMEX](onrr.gov/valuation/nymex.htm)<br> [News Releases](https://www.onrr.gov/about/newsreleases.htm)  |12,068 <br>2,287<br>1,675|
 | March 2020| [Homepage](onrr.gov/) <br> [NYMEX](onrr.gov/valuation/nymex.htm)<br> [News Releases](https://www.onrr.gov/about/newsreleases.htm)  |13,114 <br>1,446<br>1,181|
 | February 2020|[Homepage](onrr.gov/) <br> [NYMEX](onrr.gov/valuation/nymex.htm)<br> [News Releases](https://www.onrr.gov/about/newsreleases.htm) |11,369<br>1,075<br>573|
 | January 2020|[Homepage](onrr.gov/) <br> [NYMEX](onrr.gov/valuation/nymex.htm)<br>[Royalty Reporting](onrr.gov/reportpay/royalty-reporting.htm)|12,385<br>1,316<br>952|
@@ -77,6 +79,7 @@ Oct 2018|Unavailable|
 ## Most Viewed Pages 
 | Month | Top Pages | Pageviews| 
 | :----- | :---------------- | :-------- | 
+| Apr 2020|[Homepage](onrr.gov/) <br> [NYMEX](onrr.gov/valuation/nymex.htm)<br> [Royalty Reporting](onrr.gov/reportpay/royalty-reporting.htm) |15,011 <br>2,946<br>1,686|
 | Mar 2020|[Homepage](onrr.gov/) <br> [NYMEX](onrr.gov/valuation/nymex.htm)<br> [Royalty Reporting](onrr.gov/reportpay/royalty-reporting.htm) |17,173 <br>2,216<br>1,908|
 | Feb 2020|[Homepage](onrr.gov/) <br> [NYMEX](onrr.gov/valuation/nymex.htm)<br> [Royalty Reporting](onrr.gov/reportpay/royalty-reporting.htm)|14,262<br>1,651<br>1,648|
 | Jan 2020|[Homepage](onrr.gov/) <br> [NYMEX](onrr.gov/valuation/nymex.htm)<br> [Royalty Reporting](onrr.gov/reportpay/royalty-reporting.htm)|16,015<br>1,902<br>1,733|
@@ -100,6 +103,7 @@ Oct 2018|Unavailable|
 ## Referrers
 | Month | Referrer | Sessions | 
 | :----- | :---------------- | :-------- | 
+| Apr 2020 |<br><br>|<br><br>| 
 | Mar 2020 |Direct<br>Google<br>Bing|11,223<br>5,362<br>3,836| 
 | Feb 2020 |Direct<br>Google<br>Bing|9,583<br>4,613<br>3,236|
 | Jan 2020 |Direct<br>Google<br>Bing|10,026<br>4,984<br>3,458|
@@ -124,6 +128,7 @@ Oct 2018|Unavailable|
 ## Devices
 | Month | Desktop | Tablet | Mobile | 
 | :----- | :------- | :------ | :------ | 
+| Apr 2020| % | % | % |  
 | Mar 2020| 83.97% | 7.96% | 8.07% |   
 | Feb 2020| 85.58% | 7.56% | 6.86% | 
 | Jan 2020| 85.21% | 7.29% | 7.50% |  
@@ -150,6 +155,7 @@ Percentages are percentages of total sessions.  Browsers used by 10% or more of 
 
 | Month | Desktop Browsers | Mobile Browsers | Tablet Browsers |
 | :---- | :--------------- | :-------------- | :-------------- | 
+| Apr 2020 |   |    |  |  
 | Mar 2020 | **Chrome (45.90%)** <br> **Internet Explorer (25.62%)** <br>Edge (8.02%)<br>Firefox (3.19%)<br> Safari(1.39%)  | Safari (3.73%)<br>Chrome (3.13%)   | Internet Explorer(6.42%) |  
 | Feb 2020 |  **Chrome (37.80%)** <br> **Internet Explorer (28.75%)** <br> Edge (8.06%) <br> Opera (6.41%) <br> Firefox (3.31%)<br> Safari (1.25%)  | Safari (3.33%)<br>Chrome(3.10%)   | Internet Explorer(6.33%) |
 | Jan 2020 |  **Chrome (38.46%)** <br> **Internet Explorer (31.60%)** <br> Edge (9.16%) <br> Firefox (3.01%)<br> Safari (1.59%)  | Safari (4.09%)<br>Chrome(3.32%)   | Internet Explorer(6.66%) |
@@ -173,6 +179,7 @@ Percentages are percentages of total sessions.  Browsers used by 10% or more of 
 ## Downloads
 | Month | Top Files | Downloads | 
 | :----- | :--------------------- | :--------- | 
+| Apr 2020|||  
 | Mar 2020|[EMARF Instructions](https://www.onrr.gov/reportpay/PDFDocs/EMARF_Instructions.pdf)<br>[Active Leases](https://www.onrr.gov/ReportPay/PDFDocs/ALwState.pdf)<br>[Royalty Reporting Contacts](https://www.onrr.gov/ReportPay/PDFDocs/royassign.pdf)|287<br>272<br>210|  
 | Feb 2020|[EMARF Instructions](https://www.onrr.gov/reportpay/PDFDocs/EMARF_Instructions.pdf)<br>[Active Leases](https://www.onrr.gov/ReportPay/PDFDocs/ALwState.pdf)<br>[Royalty Reporting Contacts](https://www.onrr.gov/ReportPay/PDFDocs/royassign.pdf)|343<br>327<br>195|
 | Jan 2020|[EMARF Instructions](https://www.onrr.gov/reportpay/PDFDocs/EMARF_Instructions.pdf)<br>[Active Leases](https://www.onrr.gov/ReportPay/PDFDocs/ALwState.pdf)<br>[Royalty Reporting Contacts](https://www.onrr.gov/ReportPay/PDFDocs/royassign.pdf)|369<br>338<br>243|
@@ -196,6 +203,7 @@ Percentages are percentages of total sessions.  Browsers used by 10% or more of 
 ## Outbound Links
 | Month | Top Links | Count | 
 | :----- | :--------------------- | :--------- | 
+| Apr 2020| || 
 | Mar 2020|[eCommerce](onrrreporting.onrr.gov)<br>[Data Warehouse](dwportal.onrr.gov)<br>[NRRD Portal](revenuedata.doi.gov) |8,623<br>3,247<br>359|  
 | Feb 2020|[eCommerce](onrrreporting.onrr.gov)<br>[Data Warehouse](dwportal.onrr.gov)<br>[NRRD Portal](revenuedata.doi.gov) |6,859<br>2,588<br>347|
 | Jan 2020|[eCommerce](onrrreporting.onrr.gov)<br>[Data Warehouse](dwportal.onrr.gov)<br>[NRRD Portal](revenuedata.doi.gov)|7,684<br>2,939<br>360|
@@ -219,6 +227,7 @@ Percentages are percentages of total sessions.  Browsers used by 10% or more of 
 ## Site Searches
 | Month | Total Unique Searches | Top Terms | 
 | :----- | :--------------------- | :--------- | 
+| Apr 2020|2,164|emarf(45), 4444(23), disposition codes(21)|  
 | Mar 2020|1,890|emarf(38), ecommerce(25), unbundling(20)|  
 | Feb 2020|1,736|emarf(41), unbundling(18), lease(15)|
 | Jan 2020|1,789|emarf(40), unbundling(22), change password(20)|
@@ -242,6 +251,7 @@ Percentages are percentages of total sessions.  Browsers used by 10% or more of 
 ## Locations
 | Month | Top U.S. Locations|Sessions|
 | :----- | :------------------ | :------------------ | 
+| Apr 2020|<br><br>|<br><br>|
 | Mar 2020|Houston<br>Lakewood<br>Denver|1,935<br>1,129<br>1,097|
 | Feb 2020|Denver<br>Houston<br>Lakewood|2,549<br>2,396<br>989 |
 | Jan 2020|Lakewood<br>Houston<br>Denver|2,592<br>2,435<br>1,373|
