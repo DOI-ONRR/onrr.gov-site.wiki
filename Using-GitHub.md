@@ -1,4 +1,4 @@
-We use github to manage our workflow and keep track of our updates to the website. While it might seem confusing at first, you will always be able to see any requests you've made and who is assigned to work on your issue. Please reach out to any team member if you need assistance in working with github via github or by email: onrrweb@onrr.gov
+We use github to manage our workflow and keep track of our updates to the website. While it might be a new tool for you, it helps us to organize and manage our work. You can always see requests you've made and who is assigned to work on your issue. Please reach out to any team member if you need assistance in working with GitHub via GitHub or by email: onrrweb@onrr.gov
 
 ### Step 1: Create an account
 Follow the directions on github to [create an account](https://github.com/join?source=header-home).
@@ -13,5 +13,5 @@ Once you create the issue, we will either make the requested change or reach out
 
 Once the change is made in the development site, we will comment on your issue with an @yourusername and the development site link.  
 
-You will receive an email that it is ready for your review so either respond to the email that you approve the change or comment back to us in github that you approve the change and then we will go live. We will close the issue once the change is live on onrr.gov.
+You will receive an email that it is ready for your review so either respond to the email that you approve the change or comment back to us in GitHub that you approve the change and then we will go live. We will close the issue once the change is live on onrr.gov.
 
