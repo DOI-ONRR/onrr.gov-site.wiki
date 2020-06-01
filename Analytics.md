@@ -8,7 +8,8 @@ Note: Starting in February 2020, Google Analytics dropped the ability to track s
 
 **Month**|**Total Page Views**|**Total Sessions**|**Total Users**|**Industry**|**DOI Users**|**Other Companies**|**State and County**|**Academics**|**Other Federal Gov**|**Media Companies**|**Congressional**|**NGOs**
 :-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:
-Apr 2020| 35,182| 19,708| 8,531 |||||||||
+May 2020|34,955|20,000|9,649|||||||||
+Apr 2020|35,182| 19,708|8,531|||||||||
 Mar 2020|36,102|19,808|8,390|||||||||
 Feb 2020|31,670|16,998|7,238|68|118|11|12|4|3|2|0|0
 Jan 2020|34,125|18,546|7,285|444|917|200|122|82|58|23|16|4
@@ -32,6 +33,7 @@ Oct 2018|33,620|17,562|7,212|481|965|148|118|115|66|12|24|6
 ## Monthly Dashboard Report
 **Month**|**Report**|
 :-----:|:-----:|
+May 2020|[May 2020 Dashboard](https://github.com/ONRR/research/blob/master/onnr-dot-gov-research/analytics/FY20/onrr.gov_2020_05.pdf)|
 Apr 2020|[Apr 2020 Dashboard](https://github.com/ONRR/research/blob/master/onnr-dot-gov-research/analytics/FY20/onrr.gov_2020_04.pdf)|
 Mar 2020|[Mar 2020 Dashboard](https://github.com/ONRR/research/blob/master/onnr-dot-gov-research/analytics/FY20/onrr.gov_2020_03.pdf)|
 Feb 2020|[Feb 2020 Dashboard](https://github.com/ONRR/research/blob/master/onnr-dot-gov-research/analytics/FY20/onrr.gov_2020_02.pdf)|
@@ -55,6 +57,7 @@ Oct 2018|Unavailable|
 ## Landing Pages 
 | Month | Top Landing Pages | Sessions | 
 | :----- | :---------------- | :-------- | 
+| May 2020| [Homepage](onrr.gov/) <br> [NYMEX](onrr.gov/valuation/nymex.htm)<br> [News Releases](https://www.onrr.gov/about/newsreleases.htm)  |11,289 <br>1,927<br>2,026|
 | April 2020| [Homepage](onrr.gov/) <br> [NYMEX](onrr.gov/valuation/nymex.htm)<br> [News Releases](https://www.onrr.gov/about/newsreleases.htm)  |12,068 <br>2,287<br>1,675|
 | March 2020| [Homepage](onrr.gov/) <br> [NYMEX](onrr.gov/valuation/nymex.htm)<br> [News Releases](https://www.onrr.gov/about/newsreleases.htm)  |13,114 <br>1,446<br>1,181|
 | February 2020|[Homepage](onrr.gov/) <br> [NYMEX](onrr.gov/valuation/nymex.htm)<br> [News Releases](https://www.onrr.gov/about/newsreleases.htm) |11,369<br>1,075<br>573|
@@ -79,7 +82,7 @@ Oct 2018|Unavailable|
 ## Most Viewed Pages 
 | Month | Top Pages | Pageviews| 
 | :----- | :---------------- | :-------- | 
-| Apr 2020|[Homepage](onrr.gov/) <br> [NYMEX](onrr.gov/valuation/nymex.htm)<br> [Royalty Reporting](onrr.gov/reportpay/royalty-reporting.htm) |15,011 <br>2,946<br>1,686|
+| Apr 2020|[Homepage](onrr.gov/) <br> [NYMEX](onrr.gov/valuation/nymex.htm)<br> [News Releases](https://www.onrr.gov/about/newsreleases.htm) |11,612 <br>1,825<br>2,022|
 | Mar 2020|[Homepage](onrr.gov/) <br> [NYMEX](onrr.gov/valuation/nymex.htm)<br> [Royalty Reporting](onrr.gov/reportpay/royalty-reporting.htm) |17,173 <br>2,216<br>1,908|
 | Feb 2020|[Homepage](onrr.gov/) <br> [NYMEX](onrr.gov/valuation/nymex.htm)<br> [Royalty Reporting](onrr.gov/reportpay/royalty-reporting.htm)|14,262<br>1,651<br>1,648|
 | Jan 2020|[Homepage](onrr.gov/) <br> [NYMEX](onrr.gov/valuation/nymex.htm)<br> [Royalty Reporting](onrr.gov/reportpay/royalty-reporting.htm)|16,015<br>1,902<br>1,733|
@@ -103,6 +106,7 @@ Oct 2018|Unavailable|
 ## Referrers
 | Month | Referrer | Sessions | 
 | :----- | :---------------- | :-------- | 
+| May 2020 |Direct<br>Google<br>Bing|10,793<br>4,970<br>3,266| 
 | Apr 2020 |Direct<br>Google<br>Bing|9,856<br>5,357<br>3,421| 
 | Mar 2020 |Direct<br>Google<br>Bing|11,223<br>5,362<br>3,836| 
 | Feb 2020 |Direct<br>Google<br>Bing|9,583<br>4,613<br>3,236|
@@ -128,6 +132,7 @@ Oct 2018|Unavailable|
 ## Devices
 | Month | Desktop | Tablet | Mobile | 
 | :----- | :------- | :------ | :------ | 
+| May 2020| 87.97% | 5.81% | 6.22% |  
 | Apr 2020| 84.63% | 7.83% | 7.55% |  
 | Mar 2020| 83.97% | 7.96% | 8.07% |   
 | Feb 2020| 85.58% | 7.56% | 6.86% | 
@@ -155,6 +160,7 @@ Percentages are percentages of total sessions.  Browsers used by 10% or more of 
 
 | Month | Desktop Browsers | Mobile Browsers | Tablet Browsers |
 | :---- | :--------------- | :-------------- | :-------------- | 
+| May 2020 |**Chrome (43.20%)** <br> **Internet Explorer (31.72%)** <br>Edge (8.31%)<br>Firefox (2.42%)<br> Safari(1.10%)  | Safari (1.88%)<br>Chrome (1.79%)   | Internet Explorer(7.94%) |
 | Apr 2020 |**Chrome (51.33%)** <br> **Internet Explorer (21.05%)** <br>Edge (8.05%)<br>Firefox (3.15%)<br> Safari(1.52%)  | Safari (3.57%)<br>Chrome (3.47%)   | Internet Explorer(6.16%) |
 | Mar 2020 | **Chrome (45.90%)** <br> **Internet Explorer (25.62%)** <br>Edge (8.02%)<br>Firefox (3.19%)<br> Safari(1.39%)  | Safari (3.73%)<br>Chrome (3.13%)   | Internet Explorer(6.42%) |  
 | Feb 2020 |  **Chrome (37.80%)** <br> **Internet Explorer (28.75%)** <br> Edge (8.06%) <br> Opera (6.41%) <br> Firefox (3.31%)<br> Safari (1.25%)  | Safari (3.33%)<br>Chrome(3.10%)   | Internet Explorer(6.33%) |
