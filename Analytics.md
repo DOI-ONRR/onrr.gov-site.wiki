@@ -185,6 +185,7 @@ Percentages are percentages of total sessions.  Browsers used by 10% or more of 
 ## Downloads
 | Month | Top Files | Downloads | 
 | :----- | :--------------------- | :--------- | 
+| May 2020|[EMARF Instructions](https://www.onrr.gov/reportpay/PDFDocs/EMARF_Instructions.pdf)<br>[Active Leases](https://www.onrr.gov/ReportPay/PDFDocs/ALwState.pdf)<br>[Royalty Reporting Contacts](https://www.onrr.gov/ReportPay/PDFDocs/royassign.pdf)|383<br>255<br>206| 
 | Apr 2020|[EMARF Instructions](https://www.onrr.gov/reportpay/PDFDocs/EMARF_Instructions.pdf)<br>[Active Leases](https://www.onrr.gov/ReportPay/PDFDocs/ALwState.pdf)<br>[Dear Reporter Letter](https://www.onrr.gov/PDFDocs/dear-reporter-letter-20-Nov-19.pdf)|344<br>309<br>187| 
 | Mar 2020|[EMARF Instructions](https://www.onrr.gov/reportpay/PDFDocs/EMARF_Instructions.pdf)<br>[Active Leases](https://www.onrr.gov/ReportPay/PDFDocs/ALwState.pdf)<br>[Royalty Reporting Contacts](https://www.onrr.gov/ReportPay/PDFDocs/royassign.pdf)|287<br>272<br>210|  
 | Feb 2020|[EMARF Instructions](https://www.onrr.gov/reportpay/PDFDocs/EMARF_Instructions.pdf)<br>[Active Leases](https://www.onrr.gov/ReportPay/PDFDocs/ALwState.pdf)<br>[Royalty Reporting Contacts](https://www.onrr.gov/ReportPay/PDFDocs/royassign.pdf)|343<br>327<br>195|
@@ -209,6 +210,7 @@ Percentages are percentages of total sessions.  Browsers used by 10% or more of 
 ## Outbound Links
 | Month | Top Links | Count | 
 | :----- | :--------------------- | :--------- | 
+| May 2020|[eCommerce](onrrreporting.onrr.gov)<br>[Data Warehouse](dwportal.onrr.gov)<br>[NRRD Portal](revenuedata.doi.gov) |6,700<br>2,778<br>298| 
 | Apr 2020|[eCommerce](onrrreporting.onrr.gov)<br>[Data Warehouse](dwportal.onrr.gov)<br>[NRRD Portal](revenuedata.doi.gov) |6,645<br>2,832<br>327| 
 | Mar 2020|[eCommerce](onrrreporting.onrr.gov)<br>[Data Warehouse](dwportal.onrr.gov)<br>[NRRD Portal](revenuedata.doi.gov) |8,623<br>3,247<br>359|  
 | Feb 2020|[eCommerce](onrrreporting.onrr.gov)<br>[Data Warehouse](dwportal.onrr.gov)<br>[NRRD Portal](revenuedata.doi.gov) |6,859<br>2,588<br>347|
@@ -257,6 +259,7 @@ Percentages are percentages of total sessions.  Browsers used by 10% or more of 
 ## Locations
 | Month | Top U.S. Locations|Sessions|
 | :----- | :------------------ | :------------------ | 
+| May 2020|Boardman<br>Houston<br>Lakewood|2,071<br>1,819<br>964|
 | Apr 2020|Houston<br>Lakewood<br>Oklahoma City|1,697<br>832<br>756|
 | Mar 2020|Houston<br>Lakewood<br>Denver|1,935<br>1,129<br>1,097|
 | Feb 2020|Denver<br>Houston<br>Lakewood|2,549<br>2,396<br>989 |
