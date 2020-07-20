@@ -34,7 +34,7 @@ For more about what we know about our users from user research see our [user typ
 * An allottee wants to attend an event or learn about what ONRR does for them.
 * A tribal leader wants to find out who to call with a problem they're having with one of their lessees.
 
-## Product Goals
+## Product goals
 * Industry can accurately report their production and pay their royalties due.
 * Industry is aware of laws, regulations, and policies that impact them.
 * Industry can get help troubleshooting problems they have when reporting or responding to compliance actions.
