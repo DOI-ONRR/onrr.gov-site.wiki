@@ -11,7 +11,7 @@ We communicate the role of the Office of Natural Resources Revenue and deliver t
 ## User types and scenarios
 For more about what we know about our users from user research see our [user types](https://github.com/ONRR/doi-extractives-data/blob/research/research/00_UserTypes/00_UserTypes.md).
 
-### New Reporter
+### New reporter
 * A new reporter comes to the site for the first time looking for how to get set up to start filing reports. They find a checklist of steps to take and the forms they need to fill out to gain system access. They also find a training class to sign up for and some videos to watch to get started.
 ### Production reporter
 * The reporter has a OGOR report that is due next Friday and needs to file, so they go to onrr.gov to file the report. They have a question about the report, so they look for the contact information of the production representative at ONRR to call them.
