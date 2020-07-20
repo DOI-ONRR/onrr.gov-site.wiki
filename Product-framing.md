@@ -35,12 +35,16 @@ For more about what we know about our users from user research see our [user typ
 * A tribal leader wants to find out who to call with a problem they're having with one of their lessees.
 
 ## Product Goals
-| Goal                                                                                                          | Outcome                                                                                                                                                                                                             | Relevant scenarios            |
-|---------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------|
-|                                                                      |                                                                                                                                                                                 |  |
-|                                              |                                                                                                                                                                   |             |
+* Industry can accurately report their production and pay their royalties due.
+* Industry is aware of laws, regulations, and policies that impact them.
+* Industry can get help troubleshooting problems they have when reporting or responding to compliance actions.
+* New industry reps can get help understanding how to report and pay.
+* Resource owners can ensure the trust responsibilities are being met.
+* Users can understand what ONRR does.
 
-## What we are _not_ trying to do
+## What we are not doing 
+* Addressing issues with ONRR systems that are linked to from onrr.gov, such as eCommerce and Data Warehouse.
+* Replicating any data that is available on the Natural Resources Revenue Data portal.
 
 <table class="table table-bordered table-hover table-condensed">
 <tbody>
