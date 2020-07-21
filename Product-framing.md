@@ -83,10 +83,46 @@ For more about what we know about our users from user research see our [user typ
 <td>Lack of IT support for in-house technology expertise, open source development, and agile/iterative processes.</td>
 <td><ul><li>Make sure our team is involved in other IT projects that affect our work (e.g. data governance)</li> <li>Continue building alliances and relationships across silos. </li> <li>Continue to seek creative compromises with IT. </li></ul></td>
 <td>Medium</td>
-
-
-<li> <li></li></ul></td>
-<td></td>
+</tr>
+<tr>
+<td>Data Display team is short staffed and being pulled in several directions/having a lot of other responsibilities.</td>
+<td><ul><li>Positions need to be back-filled.</li> <li>Taking on onrr.gov is taking resources from NRRD. </li> <li>Team could also be pulled away to support FACA committees and other special projects. </li></ul></td>
+<td>High</td>
+</tr>
+<tr>
+<td>Silos at ONRR make collaboration challenging and could reduce support for the project.</td>
+<td><ul><li>Find small, low-risk opportunities to collaborate and build trust, and build upon those (e.g. trainings/brown bags, joint user research, etc)</li> <li>Advocate to leadership for more collaboration opportunities across parts of the org. </li></ul></td>
+<td>Medium</td>
+</tr>
+<tr>
+<td>The site is not currently open source and on BSEE servers and needs to be moved to modern technology under ONRR control.</td>
+<td><ul><li>Make the site open source and get it in ONRR control. </li></ul></td>
+<td>Medium</td>
+</tr>
+<tr>
+<td>The site doesn’t currently support version control, which hinders stakeholders from being able to review changes before going live, making it easy for errors to end up on the live site.</td>
+<td><ul><li> Put the site on GitHub to get version control.</li></ul></td>
+<td>High</td>
+</tr>
+<tr>
+<td>Lack of version control makes it so that we can’t get historical states of the site, which puts the ability for FOIA requests to be fulfilled at risk.</td>
+<td><ul><li> Put the site on GitHub to get version control.</li></ul></td>
+<td>High</td>
+</tr>
+<tr>
+<td>User-centered design is challenging when it’s difficult to find users to participate in research when government legal requirements create barriers.</td>
+<td><ul><li> Constant cold emailing potential participants.</li><li> Finding groups where our potential users congregate to partner with.</li></ul></td>
+<td>Low</td>
+</tr>
+<tr>
+<td>Department and ONRR leadership priorities sometimes conflict with researched user needs, which affect design decisions.</td>
+<td><ul><li>Outreach and education about user-centered design.</li> <li>Find creative ways to design for both. </li> <li>Create content guide and review processes.</li></ul></td>
+<td>Medium</td>
+</tr>
+<tr>
+<td>We don’t have a consistent way for stakeholders to request changes to the site. They currently come in via email, ServiceNow, and GitHub.</td>
+<td><ul><li>Outreach about GitHub and communication as people send things through other channels.</li></ul></td>
+<td>low</td>
 </tr>
 <tr>
 </tr>
