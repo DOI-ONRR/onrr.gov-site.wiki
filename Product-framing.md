@@ -122,7 +122,7 @@ For more about what we know about our users from user research see our [user typ
 <tr>
 <td>We don’t have a consistent way for stakeholders to request changes to the site. They currently come in via email, ServiceNow, and GitHub.</td>
 <td><ul><li>Outreach about GitHub and communication as people send things through other channels.</li></ul></td>
-<td>low</td>
+<td>Low</td>
 </tr>
 <tr>
 </tr>
