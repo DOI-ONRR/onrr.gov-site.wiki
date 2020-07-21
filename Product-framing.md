@@ -46,20 +46,6 @@ For more about what we know about our users from user research see our [user typ
 * Addressing issues with ONRR systems that are linked to from onrr.gov, such as eCommerce and Data Warehouse.
 * Replicating any data that is available on the Natural Resources Revenue Data portal.
 
-<table class="table table-bordered table-hover table-condensed">
-<tbody>
-<tr>
-<th>We won’t try to...</td>
-<th>Because...</td>
-</tr>
-<tr>
-<td> <ul><li></li></td>
-<td></td>
-</tr>
-<tr>
-</tr>
-</tbody></table>
-
 ## Risks
 
 <table>
@@ -69,8 +55,37 @@ For more about what we know about our users from user research see our [user typ
 <th>Criticality</td>
 </tr>
 <tr>
-<td></td>
-<td><ul><li></li> <li> <li></li></ul></td>
+<td>The site is linked to eCommerce and Data Warehouse and we have no control over those systems.</td>
+<td><ul><li></li>Open lines of communication with people who control those systems and share the feedback we’re getting from users.</li></ul></td>
+<td>Low</td>
+</tr>
+<tr>
+<td>Stale, inaccurate content.</td>
+<td><ul><li>Form a structure and content team with people from throughout ONRR to help with maintaining the content.</li></ul></td>
+<td>High</td>
+</tr>
+<tr>
+<td>There are many people who are responsible for the content on the site and we need to ensure processes to keep the content up to date, consistent, accessible, and user-centered and to manage expectations for turnaround and vetting of content.</td>
+<td><ul><li>Create a content guide and review process.</li></ul></td>
+<td>High</td>
+</tr>
+<tr>
+<td>Users not being able to find what they need.</td>
+<td><ul><li>Redesign the site to meet user needs.</li></ul></td>
+<td>High</td>
+</tr>
+<tr>
+<td>A significant portion of the technical team members are term-limited or contractors, and the prospect of hiring new permanent, remote team members is unlikely.</td>
+<td><ul><li>Continue to train and pair with permanent ONRR team members to build their technical skills and confidence</li> <li>Devise a long-term plan for ad-hoc technical support (contractors, etc).</li> <li>Keep the scope of the site small but high-value, to minimize maintenance needs while demonstrating value to the org.</li>Continue to drive home the value of NRRD to help build support for funding and staff.</li> <li>Build the site to be sustainable and maintainable with minimal technical resources with a content management system.</li></ul></td>
+<td>High</td>
+</tr>
+<tr>
+<td>Lack of IT support for in-house technology expertise, open source development, and agile/iterative processes.</td>
+<td><ul><li>Make sure our team is involved in other IT projects that affect our work (e.g. data governance)</li> <li>Continue building alliances and relationships across silos. </li> <li>Continue to seek creative compromises with IT. </li></ul></td>
+<td>Medium</td>
+
+
+<li> <li></li></ul></td>
 <td></td>
 </tr>
 <tr>
