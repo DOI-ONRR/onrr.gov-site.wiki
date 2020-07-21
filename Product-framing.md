@@ -24,10 +24,11 @@ We communicate the role of the Office of Natural Resources Revenue and deliver t
 ### ONRR customer service rep
 * An internal employee from the Reference and Reporting Management (RRM) Production Team would like to prepare and conduct training for first time reporters. They use onrr.gov as a resource to guide reporters with instruction and other information.
 * A royalty team member gets a question from an industry reporter about how to report. The royalty team member goes to onrr.gov to find the answer and sends the reporter a link to the information.
-* A compliance representative notices an issue when conducting a review and notifies the reporter. Reporter contacts the rep and asks questions. Rep points the reporter to onrr.gov to information to answer the question
-###Inquisitor
+* A compliance representative notices an issue when conducting a review and notifies the reporter. Reporter contacts the rep and asks questions. Rep points the reporter to onrr.gov to information to answer the question.
+### Inquisitor
 * Potential employee goes to onrr.gov to learn about the agency.
-* Journalist goes to onrr.gov to find out who is the contact for public relations to get a quote for an article. Resource owner (tribe, IIMO):
+* Journalist goes to onrr.gov to find out who is the contact for public relations to get a quote for an article. 
+### Resource owner (tribe, IIMO)
 * An allottee wants to attend an event or learn about what ONRR does for them.
 * A tribal leader wants to find out who to call with a problem they're having with one of their lessees.
 
