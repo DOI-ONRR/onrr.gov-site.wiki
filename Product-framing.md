@@ -16,7 +16,7 @@ We communicate the role of the Office of Natural Resources Revenue and deliver t
 * The reporter receives a data request or an order to report and looks for procedures to respond to the letter and look at handbooks, well assignment lists, and their reports in Data Warehouse to determine whether they reported correctly.
 ### Royalty reporter/payor
 * The reporter has a 2014 report that is due next Friday and needs to file, so they go to onrr.gov to file the report. They have a question about the report, so they look for the contact information of the royalty representative at ONRR to call them.
-* The reporter needs to enter adjustments to a past 2014 for a different sales volume and sales value. They log onto the ONRR ecommerce portal to make these changes. The reporter refersto the reporting handbook and valuation guidance to review what the value should be and how to report correctly.
+* The reporter needs to enter adjustments to a past 2014 for a different sales volume and sales value. They log onto the ONRR ecommerce portal to make these changes. The reporter refers to the reporting handbook and valuation guidance to review what the value should be and how to report correctly.
 * A royalty reporter is looking for an Indian Major Portion Oil Price for last month, so they go to onrr.gov to find a table. They need the most up-to-date price to calculate the royalty owed for the month.
 ### Solids reporter/payor
 * The reporter has a P&R report that is due next Friday and needs to file, so they go to onrr.gov to file the report. They have a question about the report, so they look for the contact information of the royalty representative at ONRR to call them.
