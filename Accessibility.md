@@ -5,7 +5,7 @@
 - Try not to publish content in the form of PDF files if there's an alternative. The content in PDF documents is not predictably structured, since they can be generated from multiple source documents using various software. PDFs comprised of scanned pages are _not_ accessible, unless they have been processed with [text recognition](https://en.wikipedia.org/wiki/Optical_character_recognition). When it is necessary to publish a PDF on onrr.gov, it must be [Section 508](https://www.section508.gov/) compliant.
 
 # Creating accessible electronic documents
-If you are submitting electronic documents (PDF, Word document, Excel spreadsheet, or PowerPoint presentation) to be posted on ONRR.gov. They must be accessible, or we will not post them online. These resources can help you create accessible documents and audit your documents for accessibility errors. 
+If you are submitting electronic documents (PDFs, Word documents, Excel spreadsheets, or PowerPoint presentations, etc.) to be posted on ONRR.gov, they must be accessible, or we will not post them online. These resources can help you create accessible documents and audit your documents for accessibility errors. 
 ## Training and guidance
 -  [Department of the Interior training on creating Section 508 compliant electronic documents](https://www.doi.gov/ocio/508compliancetraining)
 ## Checking your documents
