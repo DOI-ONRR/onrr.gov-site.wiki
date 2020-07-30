@@ -12,8 +12,10 @@ If you are submitting electronic documents (PDFs, Word documents, Excel spreadsh
 - [Department of the Interior training on creating Section 508 compliant electronic documents](https://www.doi.gov/ocio/508compliancetraining)
 - [Department of the Interior training on creating Section 508 compliant Excel spreadsheets](https://www.doi.gov/ocio/section508/508-excel-creation)
 - [General Services Administration guidance on creating accessible electronic documents](https://www.section508.gov/create)
+- [General Services Administration guidance on creating accessible video, audio, and social media](General Services Administration guidance on creating accessible electronic documents](https://www.section508.gov/create)
 ### Checking your documents 
 - [General Services Administration resources testing electronic documents for accessibility](https://www.section508.gov/test/documents)
 - [PDF testing checklist](https://www.section508.gov/sites/default/files/PDF-Printable-Accessiblility-Checklist.docx)
-- [MS Word testing checklist](https://www.section508.gov/sites/default/files/MSWord2016-Printable-Accessiblility-Checklist.docx)
-- [MS Excel testing checklist](https://www.section508.gov/sites/default/files/MS%20Excel%202016%20Printable%20Accessibility%20Checklist-AED%20COP.doc)
+- [Microsoft Word testing checklist](https://www.section508.gov/sites/default/files/MSWord2016-Printable-Accessiblility-Checklist.docx)
+- [Microsoft Excel testing checklist](https://www.section508.gov/sites/default/files/MS%20Excel%202016%20Printable%20Accessibility%20Checklist-AED%20COP.doc)
+- [Microsoft PowerPoint testing checklist](https://www.section508.gov/sites/default/files/MS%20PowerPoint%202016%20Printable%20Accessibility%20Checklist-AED%20COP.docx)
