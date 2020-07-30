@@ -69,7 +69,7 @@ We communicate the role of the Office of Natural Resources Revenue and deliver t
 </tr>
 <tr>
 <td>A significant portion of the technical team members are term-limited or contractors, and the prospect of hiring new permanent, remote team members is unlikely.</td>
-<td><ul><li>Continue to train and pair with permanent ONRR team members to build their technical skills and confidence</li> <li>Devise a long-term plan for ad-hoc technical support (contractors, etc).</li> <li>Keep the scope of the site small but high-value, to minimize maintenance needs while demonstrating value to the org.</li> <li>Continue to drive home the value of NRRD to help build support for funding and staff.</li> <li>Build the site to be sustainable and maintainable with minimal technical resources with a content management system.</li></ul></td>
+<td><ul><li>Continue to train and pair with permanent ONRR team members to build their technical skills and confidence</li> <li>Devise a long-term plan for ad-hoc technical support (contractors, etc).</li> <li>Keep the scope of the site small but high-value, to minimize maintenance needs while demonstrating value to the org.</li> <li>Continue to drive home the value of ONRR.gov to help build support for funding and staff.</li> <li>Build the site to be sustainable and maintainable with minimal technical resources with a content management system.</li></ul></td>
 <td>High</td>
 </tr>
 <tr>
