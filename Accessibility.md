@@ -15,7 +15,7 @@ If you are submitting electronic documents (PDFs, Word documents, Excel spreadsh
 - [General Services Administration guidance on creating accessible video, audio, and social media](https://www.section508.gov/create)
 ### Checking your documents 
 - [General Services Administration resources on testing electronic documents for accessibility](https://www.section508.gov/test/documents)
-- [PDF testing checklist](https://www.section508.gov/sites/default/files/PDF-Printable-Accessiblility-Checklist.docx)
+- [PDF testing checklist (Word document)](https://www.section508.gov/sites/default/files/PDF-Printable-Accessiblility-Checklist.docx)
 - [Microsoft Word testing checklist (Word document)](https://www.section508.gov/sites/default/files/MSWord2016-Printable-Accessiblility-Checklist.docx)
 - [Microsoft Excel testing checklist (Word document)](https://www.section508.gov/sites/default/files/MS%20Excel%202016%20Printable%20Accessibility%20Checklist-AED%20COP.doc)
 - [Microsoft PowerPoint testing checklist (Word document)](https://www.section508.gov/sites/default/files/MS%20PowerPoint%202016%20Printable%20Accessibility%20Checklist-AED%20COP.docx)
