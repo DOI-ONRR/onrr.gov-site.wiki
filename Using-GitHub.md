@@ -1,4 +1,4 @@
-We use GitHub to manage our workflow and keep track of our updates to the website. While it might be a new tool for you, it helps us to organize and manage our work. You can always see requests you've made and who is assigned to work on your issue. Please reach out to any team member if you need assistance in working with GitHub via GitHub or by email: onrrweb@onrr.gov
+We use GitHub to manage our workflow and keep track of our updates to the website. While it might be a new tool for you, it helps us to organize and manage our work. You can always see requests you've made and who is assigned to work on your issue. Please reach out to any team member if you need assistance in working with GitHub via GitHub or by email at onrrweb@onrr.gov.
 
 ### Step 1: Create an account
 Follow the directions on github to [create an account](https://github.com/join?source=header-home).
