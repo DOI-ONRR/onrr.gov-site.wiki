@@ -24,7 +24,7 @@ Our team is comprised of:
 
 Our larger team includes data governance and data management specialists.
 
-We maintain a list of [current and past team members and contributors](https://github.com/ONRR/doi-extractives-data/blob/dev/humans.txt).
+We maintain a list of [current and past team members and contributors](https://github.com/ONRR/nrrd/blob/dev/humans.txt).
 
 We work in two-week sprints. You can track what we’re working on now by visiting our [milestones]( https://github.com/ONRR/onrr.gov-site/milestones).
 
