@@ -8,6 +8,7 @@ Note: Starting in February 2020, Google Analytics dropped the ability to track s
 
 **Month**|**Total Page Views**|**Total Sessions**|**Total Users**|**Industry**|**DOI Users**|**Other Companies**|**State and County**|**Academics**|**Other Federal Gov**|**Media Companies**|**Congressional**|**NGOs**
 :-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:
+Aug 2020|40,232|22,377|10,228|||||||||
 Jul 2020|36,377|20,288|9,317|||||||||
 Jun 2020|38,288|20,496|8,290|||||||||
 May 2020|34,955|20,000|9,649|||||||||
@@ -35,6 +36,7 @@ Oct 2018|33,620|17,562|7,212|481|965|148|118|115|66|12|24|6
 ## Monthly Dashboard Report
 **Month**|**Report**|
 :-----:|:-----:|
+Aug 2020|[Aug 2020 Dashboard](https://github.com/ONRR/research/blob/master/onnr-dot-gov-research/analytics/FY20/onrr.gov_2020_08.pdf)|
 Jul 2020|[Jul 2020 Dashboard](https://github.com/ONRR/research/blob/master/onnr-dot-gov-research/analytics/FY20/onrr.gov_2020_07.pdf)|
 Jun 2020|[Jun 2020 Dashboard](https://github.com/ONRR/research/blob/master/onnr-dot-gov-research/analytics/FY20/onrr.gov_2020_06.pdf)|
 May 2020|[May 2020 Dashboard](https://github.com/ONRR/research/blob/master/onnr-dot-gov-research/analytics/FY20/onrr.gov_2020_05.pdf)|
