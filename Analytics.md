@@ -281,6 +281,8 @@ Percentages are percentages of total sessions.  Browsers used by 10% or more of 
 ## Site Searches
 | Month | Total Unique Searches | Top Terms | 
 | :----- | :--------------------- | :--------- | 
+| **FY 2020 Totals**||emarf(583), unbundling (277), ecommerce (250)| 
+| Sep 2020|2,299|emarf(44), unbundling(31), product codes(21)| 
 | Aug 2020|1,908|emarf(103), unbundling (40), ecommerce (26)| 
 | Jul 2020|1,955|emarf(46), cross reference (30), ecommerce (22)| 
 | Jun 2020|2,259|emarf(45), ecommerce (43), cross reference (39)| 
