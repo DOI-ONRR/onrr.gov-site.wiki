@@ -126,6 +126,8 @@ Oct 2018|Unavailable|
 ## Referrers
 | Month | Referrer | Sessions | 
 | :----- | :---------------- | :-------- | 
+| **FY 2020 Totals** |Direct<br>Google<br>Bing|120,069<br>58,172<br>39,347|
+| Sep 2020 |Direct<br>Google<br>Bing|11,104<br>4,516<br>2,974|
 | Aug 2020 |Direct<br>Google<br>Bing|12,743<br>4,973<br>3,470|
 | Jul 2020 |Direct<br>Google<br>Bing|11,105<br>4,869<br>3,212|
 | Jun 2020 |Direct<br>Google<br>Bing|10,089<br>5,593<br>3,660|
@@ -156,6 +158,8 @@ Oct 2018|Unavailable|
 Percentage of users.
 | Month | Desktop | Tablet | Mobile | 
 | :----- | :------- | :------ | :------ |
+| **FY 2020 Totals**| 84.67% | 6.33% | 9.00% |  
+| Sep 2020| 88.84% | 5.81% | 5.34% |  
 | Aug 2020| 87.25% | 6.69% | 6.05% |  
 | Jul 2020| 88.30% | 6.08% | 5.62% |  
 | Jun 2020| 86.24% | 7.33% | 6.43% |  
@@ -187,6 +191,8 @@ Percentages are percentages of total sessions.  Browsers used by 10% or more of 
 
 | Month | Desktop Browsers | Mobile Browsers | Tablet Browsers |
 | :---- | :--------------- | :-------------- | :-------------- | 
+| **FY 2020 Totals** |**Chrome (38.64%)** <br> **Internet Explorer (35.79%)** <br>Edge (8.16%)<br>Firefox (2.58%)| Safari (2.00%)<br>Chrome (1.66%)   | Internet Explorer (8.43%) |
+| Sep 2020 |**Chrome (44.14%)** <br> **Internet Explorer (30.71%)** <br>Edge (8.65%)<br>Firefox (2.18%)| Safari (1.94%)<br>Chrome (1.44%)   | Internet Explorer (9.07%) |
 | Aug 2020 |**Chrome (40.26%)** <br> **Internet Explorer (33.74%)** <br>Edge (7.95%)<br>Firefox (2.19%)| Safari (2.03%)<br>Chrome (1.40%)   | Internet Explorer (9.75%) |
 | Jul 2020 |**Chrome (44.23%)** <br> **Internet Explorer (31.84%)** <br>Edge (8.47%)<br>Firefox (2.10%)| Safari (1.78%)<br>Chrome (1.18%)   | Internet Explorer(7.98%) |
 | Jun 2020 |**Chrome (43.03%)** <br> **Internet Explorer (33.26%)** <br>Edge (7.86%)<br>Firefox (2.22%)| Safari (1.71%)<br>Chrome (1.18%)   | Internet Explorer(8.70%) |
