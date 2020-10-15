@@ -8,7 +8,7 @@ Note: Starting in February 2020, Google Analytics dropped the ability to track s
 
 **Month**|**Total Page Views**|**Total Sessions**|**Total Users**|**Industry**|**DOI Users**|**Other Companies**|**State and County**|**Academics**|**Other Federal Gov**|**Media Companies**|**Congressional**|**NGOs**
 :-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:
-**FY 2020 Totals**|417,074|227,673|67,631|||||||||
+**FY 2020 Totals**|**417,074**|**227,673**|**67,631**|||||||||
 Sep 2020|34,805|19,509|9,134|||||||||
 Aug 2020|40,232|22,377|10,228|||||||||
 Jul 2020|36,377|20,288|9,317|||||||||
@@ -66,6 +66,8 @@ Oct 2018|Unavailable|
 ## Landing Pages 
 | Month | Top Landing Pages | Sessions | 
 | :----- | :---------------- | :-------- | 
+| **FY 2020 Totals**| [Homepage](onrr.gov/) <br> [NYMEX](onrr.gov/valuation/nymex.htm)<br> [News Releases](https://www.onrr.gov/about/newsreleases.htm)  |144,120<br>16,718<br>13,374|
+| September 2020| [Homepage](onrr.gov/) <br> [News Releases](https://www.onrr.gov/about/newsreleases.htm) <br> [NYMEX](onrr.gov/valuation/nymex.htm) |11,134<br>1,872<br>1,290|
 | August 2020| [Homepage](onrr.gov/) <br> [News Releases](https://www.onrr.gov/about/newsreleases.htm) <br> [NYMEX](onrr.gov/valuation/nymex.htm) |13,761<br>1,979<br>1,214|
 | July 2020| [Homepage](onrr.gov/) <br> [News Releases](https://www.onrr.gov/about/newsreleases.htm) <br> [NYMEX](onrr.gov/valuation/nymex.htm) |12,091 <br>2,084<br>1,188|
 | June 2020| [Homepage](onrr.gov/) <br> [News Releases](https://www.onrr.gov/about/newsreleases.htm) <br> [NYMEX](onrr.gov/valuation/nymex.htm) |13,058 <br>1,951<br>1,364|
@@ -94,6 +96,8 @@ Oct 2018|Unavailable|
 ## Most Viewed Pages 
 | Month | Top Pages | Pageviews| 
 | :----- | :---------------- | :-------- | 
+| **FY 2020 Totals**|[Homepage](onrr.gov/) <br>[News Releases](https://www.onrr.gov/about/newsreleases.htm) <br> [Royalty Reporting](onrr.gov/reportpay/royalty-reporting.htm)  |183,340 <br>22,885<br>21,055|
+| September 2020|[Homepage](onrr.gov/) <br>[News Releases](https://www.onrr.gov/about/newsreleases.htm) <br> [NYMEX](onrr.gov/valuation/nymex.htm)  |14,272 <br>1,906<br>1,858|
 | August 2020|[Homepage](onrr.gov/) <br>[News Releases](https://www.onrr.gov/about/newsreleases.htm) <br> [Royalty Reporting](onrr.gov/reportpay/royalty-reporting.htm) |18,128 <br>2,025<br>1,844|
 | July 2020|[Homepage](onrr.gov/) <br> [Royalty Reporting](onrr.gov/reportpay/royalty-reporting.htm)<br> [NYMEX](onrr.gov/valuation/nymex.htm) |15,515 <br>1,850<br>1,615|
 | June 2020|[Homepage](onrr.gov/) <br> [Royalty Reporting](onrr.gov/reportpay/royalty-reporting.htm)<br> [NYMEX](onrr.gov/valuation/nymex.htm) |16,914 <br>2,040<br>1,789|
