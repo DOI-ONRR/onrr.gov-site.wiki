@@ -221,6 +221,8 @@ Percentages are percentages of total sessions.  Browsers used by 10% or more of 
 ## Downloads
 | Month | Top Files | Downloads | 
 | :----- | :--------------------- | :--------- | 
+| **FY 2020 Totals**|[EMARF Instructions](https://www.onrr.gov/reportpay/PDFDocs/EMARF_Instructions.pdf)<br>[Active Leases](https://www.onrr.gov/ReportPay/PDFDocs/ALwState.pdf)<br>[Royalty Reporting Contacts](https://www.onrr.gov/ReportPay/PDFDocs/royassign.pdf)|3,938<br>3,647<br>2,564| 
+| Sep 2020|[Active Leases](https://www.onrr.gov/ReportPay/PDFDocs/ALwState.pdf)<br>[EMARF Instructions](https://www.onrr.gov/reportpay/PDFDocs/EMARF_Instructions.pdf)<br>[Royalty Reporting Contacts](https://www.onrr.gov/ReportPay/PDFDocs/royassign.pdf)|302<br>225<br>212| 
 | Aug 2020|[EMARF Instructions](https://www.onrr.gov/reportpay/PDFDocs/EMARF_Instructions.pdf)<br>[Active Leases](https://www.onrr.gov/ReportPay/PDFDocs/ALwState.pdf)<br>[EMARF Instructions (different capitalization)](https://www.onrr.gov/ReportPay/PDFDocs/EMARF_Instructions.pdf)|411<br>297<br>266| 
 | Jul 2020|[EMARF Instructions](https://www.onrr.gov/reportpay/PDFDocs/EMARF_Instructions.pdf)<br>[Active Leases](https://www.onrr.gov/ReportPay/PDFDocs/ALwState.pdf)<br>[Reporter Letter](https://www.onrr.gov/PDFDocs/dear-reporter-letter-30-june-2020.pdf)|298<br>275<br>207| 
 | Jun 2020|[Active Leases](https://www.onrr.gov/ReportPay/PDFDocs/ALwState.pdf)<br>[EMARF Instructions](https://www.onrr.gov/reportpay/PDFDocs/EMARF_Instructions.pdf)<br>[Royalty Reporting Contacts](https://www.onrr.gov/ReportPay/PDFDocs/royassign.pdf)|306<br>259<br>252| 
@@ -249,6 +251,8 @@ Percentages are percentages of total sessions.  Browsers used by 10% or more of 
 ## Outbound Links
 | Month | Top Links | Count | 
 | :----- | :--------------------- | :--------- | 
+| *FY 2020 Totals**|[eCommerce](onrrreporting.onrr.gov)<br>[Data Warehouse](dwportal.onrr.gov)<br>[NRRD Portal](revenuedata.doi.gov) |90,689<br>35,011<br>4,188|
+| Sep 2020|[eCommerce](onrrreporting.onrr.gov)<br>[Data Warehouse](dwportal.onrr.gov)<br>[NRRD Portal](revenuedata.doi.gov) |7,557<br>2,956<br>357|
 | Aug 2020|[eCommerce](onrrreporting.onrr.gov)<br>[Data Warehouse](dwportal.onrr.gov)<br>[NRRD Portal](revenuedata.doi.gov) |9,525<br>4,085<br>394|
 | Jul 2020|[eCommerce](onrrreporting.onrr.gov)<br>[Data Warehouse](dwportal.onrr.gov)<br>[NRRD Portal](revenuedata.doi.gov) |8,008<br>2,839<br>339| 
 | Jun 2020|[eCommerce](onrrreporting.onrr.gov)<br>[Data Warehouse](dwportal.onrr.gov)<br>[NRRD Portal](revenuedata.doi.gov) |8,376<br>2,910<br>296| 
@@ -304,7 +308,9 @@ Percentages are percentages of total sessions.  Browsers used by 10% or more of 
 
 ## Locations
 | Month | Top U.S. Locations|Sessions|
-| :----- | :------------------ | :------------------ | 
+| :----- | :------------------ | :------------------ |
+| **FY 2020 Totals**|Houston<br>Lakewood<br>Denver|26,109<br>16,783<br>14,731|
+| Sep 2020|Houston<br>Denver<br>Boardman|1,980<br>1,944<br>1,868| 
 | Aug 2020|Houston<br>Boardman<br>Denver|2,837<br>2,020<br>1,431|
 | Jul 2020|Houston<br>Boardman<br>Denver|2,267<br>1,439<br>1,141|
 | Jun 2020|Houston<br>Oklahoma City<br>Lakewood|2,424<br>996<br>973|
