@@ -45,3 +45,41 @@
 <td>Users can understand what ONRR does.</td> 
 <td><ul><li>Fewer contacts asking what ONRR does.</li></ul></td> 
 </tr> 
+
+# User Experience/Customer Service 
+1. Users come to the site when looking for information related to reporting and what ONRR does. 
+* Action: Track number of ONRR.gov users  
+2. Users can find the information on the site that they are looking for. (User experience) 
+* Usability testing/User interviews 
+    * Action: Track number of user interviews in each study
+* Number of confused emails to ONRR web email account or other ONRR teams (Royalty, Communications, etc.) 
+    * Action: Track emails or reports
+* Reduced use of search for things that can be easily found on the website 
+    * Action: Track search term usage 
+3. Users can understand the information presented on site (comprehension) 
+* Target reading grade level - 10   
+    * Action: Write site content to level 10 or lower 
+# Content
+4. Content that is accurate and not stale 
+* Action: Reduced number of open issues for inaccurate content 
+* Action: Reduced number of linked and unlinked documents 
+5. Zero section 508 (accessibility) errors (Technical/User experience) 
+* Action: Reduce number of 508 compliance errors on site and in linked documents 
+
+# Timely/Efficient Business and Technical Processes 
+6. Efficient, documented, replicable processes to update and maintain content on the website. (Business/technical) 
+* Amount of Data Display time used to update content and perform routine maintenance on site 
+    * Number of issues closed related to bugs vs. maintenance/data updates vs. enhancements? 
+        * Action: Track velocity categorization on spreadsheet 
+    * Amount of time it takes to update content after received from the content owner 
+        * Action: Track amount of time it takes to make updates 
+* Number of updates that are made on schedule--timeline from when request is submitted to when content is updated on website 
+    * Action: Track amount of time it takes to make updates 
+* Ability for more than all members of the Data Display team and content owners to make data updates (with ONRR furnished equipment) 
+    * Action: Implement a content management system 
+* Consistent documented process for content update reviews. 
+    * Action: Document and implement a process 
+* Load time (Technical/User experience) 
+    * Action: Track the time it takes to load the site 
+
+ 
