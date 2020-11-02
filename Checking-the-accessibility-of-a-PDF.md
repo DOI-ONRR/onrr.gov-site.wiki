@@ -1,12 +1,14 @@
-
+To check the accessibility of a PDF using Adobe Pro, open up the document and select Tools > Accessibility > “Full Check.” 
  
- 
-The new pdf version of the accessibility report will open up.  
-Save it, and send it to the requester (preferably through GitHub issue) to fix the errors.
 ![image](https://user-images.githubusercontent.com/30806839/97921251-a9d2e480-1d28-11eb-8db0-50c57eac494d.png)
 ![image](https://user-images.githubusercontent.com/30806839/97921554-19e16a80-1d29-11eb-8608-45a9b2cfb627.png)
+
+When the "Accessibility Checker Options" screen pops-up, choose where you want the accessibility report to be saved. Keep all of the check boxes selected, and press "Start Checking."
 ![image](https://user-images.githubusercontent.com/30806839/97921563-1fd74b80-1d29-11eb-8604-ff88daefe53b.png)
 ![image](https://user-images.githubusercontent.com/30806839/97921594-2665c300-1d29-11eb-9a6d-81a4b69e6290.png)
 ![image](https://user-images.githubusercontent.com/30806839/97921615-2c5ba400-1d29-11eb-84f3-2c50cd32a0be.png)
 ![image](https://user-images.githubusercontent.com/30806839/97921631-32518500-1d29-11eb-8fc5-9d30268737f5.png)
+
+The new pdf version of the accessibility report will open up. Save it, and send it to the requester (preferably through GitHub issue) to fix the errors.
 ![image](https://user-images.githubusercontent.com/30806839/97921642-37163900-1d29-11eb-9e75-4a24edec0670.png)
+
