@@ -1,3 +1,5 @@
+There are accessibility scan tools available online for free. For the sake of consistency in our report results, we use Adobe Pro to check for accessibility errors when we receive a request to update a PDF on the site. This is the process to follow to run the accessibility check and export the report to share with the requester if there are errors.
+
 To check the accessibility of a PDF using Adobe Pro, open up the document and select Tools > Accessibility > “Full Check.” 
  
 ![image](https://user-images.githubusercontent.com/30806839/97921251-a9d2e480-1d28-11eb-8db0-50c57eac494d.png)
