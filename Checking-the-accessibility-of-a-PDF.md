@@ -16,7 +16,7 @@ The results of the accessibility check will show in the panel on the left. If th
 ![image](https://user-images.githubusercontent.com/30806839/97921594-2665c300-1d29-11eb-9a6d-81a4b69e6290.png)
 
 
-To create a PDF version of the accessibility report, go to File > Create > "PDF from file."
+To create a PDF version of the accessibility report, go to File > Create > "PDF from File."
 
 ![image](https://user-images.githubusercontent.com/30806839/97921615-2c5ba400-1d29-11eb-84f3-2c50cd32a0be.png)
 
