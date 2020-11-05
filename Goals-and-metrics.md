@@ -66,7 +66,7 @@
 * Action: Reduced number of open issues for inaccurate content 
 * Action: Reduced number of linked and unlinked documents 
 5. Reduced section 508 (accessibility) errors (Technical/User experience) 
-* Action: Reduce number of 508 compliance errors on site and in linked documents 
+* Action: Reduce number of 508 compliance errors on site and in ONRR owned linked documents 
 
 # Timely/Efficient Business and Technical Processes 
 6. Efficient, documented, replicable processes to update and maintain content on the website. (Business/technical) 
