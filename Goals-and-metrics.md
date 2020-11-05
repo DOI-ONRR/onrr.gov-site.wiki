@@ -65,7 +65,7 @@
 4. Content that is accurate and not stale 
 * Action: Reduced number of open issues for inaccurate content 
 * Action: Reduced number of linked and unlinked documents 
-5. Zero section 508 (accessibility) errors (Technical/User experience) 
+5. Reduced section 508 (accessibility) errors (Technical/User experience) 
 * Action: Reduce number of 508 compliance errors on site and in linked documents 
 
 # Timely/Efficient Business and Technical Processes 
