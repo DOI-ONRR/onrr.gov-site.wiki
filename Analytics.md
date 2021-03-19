@@ -8,6 +8,7 @@ Note: Starting in February 2020, Google Analytics dropped the ability to track s
 
 **Month**|**Total Page Views**|**Total Sessions**|**Total Users**|**Industry**|**DOI Users**|**Other Companies**|**State and County**|**Academics**|**Other Federal Gov**|**Media Companies**|**Congressional**|**NGOs**
 :-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:
+Feb 2021|33,980|18,192|9,656|||||||||
 Jan 2021|33,694|19,189|9,984|||||||||
 Dec 2020|31,474|17,942|9,289|||||||||
 Nov 2020|30,784|17,190|8,885|||||||||
@@ -42,6 +43,7 @@ Oct 2018|33,620|17,562|7,212|481|965|148|118|115|66|12|24|6
 ## Monthly Dashboard Report
 **Month**|**Report**|
 :-----:|:-----:|
+Feb 2021|[Feb 2021 Dashboard](https://github.com/ONRR/research/blob/master/onnr-dot-gov-research/analytics/FY21/onrr.gov_2021_02.pdf)|
 Jan 2021|[Jan 2021 Dashboard](https://github.com/ONRR/research/blob/master/onnr-dot-gov-research/analytics/FY21/onrr.gov_2021_01.pdf)|
 Dec 2020|[Dec 2020 Dashboard](https://github.com/ONRR/research/blob/master/onnr-dot-gov-research/analytics/FY21/onrr.gov_2020_12.pdf)|
 Nov 2020|[Nov 2020 Dashboard](https://github.com/ONRR/research/blob/master/onnr-dot-gov-research/analytics/FY21/onrr.gov_2020_11.pdf)|
@@ -74,6 +76,7 @@ Oct 2018|Unavailable|
 ## Landing Pages 
 | Month | Top Landing Pages | Sessions | 
 | :----- | :---------------- | :-------- | 
+| February 2021| [Homepage](onrr.gov/) <br> [News Releases](https://www.onrr.gov/about/newsreleases.htm) <br> [NYMEX](onrr.gov/valuation/nymex.htm) |9,959<br>1,757<br>1,382|
 | January 2021| [Homepage](onrr.gov/) <br> [News Releases](https://www.onrr.gov/about/newsreleases.htm) <br> [NYMEX](onrr.gov/valuation/nymex.htm) |10,770<br>2,066<br>1,370|
 | December 2020| [Homepage](onrr.gov/) <br> [News Releases](https://www.onrr.gov/about/newsreleases.htm) <br> [NYMEX](onrr.gov/valuation/nymex.htm) |10,308<br>1,899<br>1,034|
 | November 2020| [Homepage](onrr.gov/) <br> [News Releases](https://www.onrr.gov/about/newsreleases.htm) <br> [NYMEX](onrr.gov/valuation/nymex.htm) |9,624<br>1,816<br>973|
@@ -108,6 +111,7 @@ Oct 2018|Unavailable|
 ## Most Viewed Pages 
 | Month | Top Pages | Pageviews| 
 | :----- | :---------------- | :-------- | 
+| February 2021|[Homepage](onrr.gov/) <br> [NYMEX](onrr.gov/valuation/nymex.htm)<br>[News Releases](https://www.onrr.gov/about/newsreleases.htm)   |13,033<br>2,003<br>1,797|
 | January 2021|[Homepage](onrr.gov/) <br>[News Releases](https://www.onrr.gov/about/newsreleases.htm) <br> [NYMEX](onrr.gov/valuation/nymex.htm)  |13,777<br>2,109<br>1,877|
 | December 2020|[Homepage](onrr.gov/) <br>[News Releases](https://www.onrr.gov/about/newsreleases.htm) <br> [Royalty Reporting](onrr.gov/reportpay/royalty-reporting.htm)  |13,317<br>2,007<br>1,475|
 | November 2020|[Homepage](onrr.gov/) <br>[News Releases](https://www.onrr.gov/about/newsreleases.htm) <br> [Royalty Reporting](onrr.gov/reportpay/royalty-reporting.htm)  |12,587<br>1,853<br>1,606|
