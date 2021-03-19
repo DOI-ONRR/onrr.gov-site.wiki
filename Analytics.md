@@ -146,6 +146,7 @@ Oct 2018|Unavailable|
 ## Referrers
 | Month | Referrer | Sessions | 
 | :----- | :---------------- | :-------- |
+| Feb 2021 |Direct<br>Google<br>Bing|10,933<br>4,065<br>2,180| 
 | Jan 2021 |Direct<br>Google<br>Bing|11,793<br>4,137<br>2,373| 
 | Dec 2020 |Direct<br>Google<br>Bing|10,968<br>3,891<br>2,271| 
 | Nov 2020 |Direct<br>Google<br>Bing|10,703<br>3,991<br>2,248|
@@ -182,6 +183,7 @@ Oct 2018|Unavailable|
 Percentage of users.
 | Month | Desktop | Tablet | Mobile | 
 | :----- | :------- | :------ | :------ |
+| Feb 2021| 91.50% | 4.26% | 4.24% | 
 | Jan 2021| 90.28% | 5.02% | 4.70% | 
 | Dec 2020| 89.91% | 4.40% | 5.69% |  
 | Nov 2020| 90.92% | 4.65% | 4.43% |  
@@ -219,6 +221,7 @@ Percentages are percentages of total sessions.  Browsers used by 10% or more of 
 
 | Month | Desktop Browsers | Mobile Browsers | Tablet Browsers |
 | :---- | :--------------- | :-------------- | :-------------- | 
+| Feb 2021 |**Chrome (50.82%)** <br> **Internet Explorer (25.12%)** <br>Edge (9.72%)<br>Firefox (2.33%)| Safari (1.79%)  | Internet Explorer (7.20%) |
 | Jan 2021 |**Chrome (47.98%)** <br> **Internet Explorer (27.45%)** <br>Edge (9.31%)<br>Firefox (2.22%)| Safari (2.01%)<br>Chrome (1.17%)   | Internet Explorer (7.68%) |
 | Dec 2020 |**Chrome (46.36%)** <br> **Internet Explorer (29.29%)** <br>Edge (8.88%)<br>Firefox (2.17%)| Safari (2.26%)<br>Chrome (1.22%)   | Internet Explorer (7.49%) |
 | Nov 2020 |**Chrome (47.68%)** <br> **Internet Explorer (30.63%)** <br>Edge (7.77%)<br>Firefox (1.85%)<br>Safari (1.05%)| Safari (1.31%)<br>Chrome (1.00%)   | Internet Explorer (7.68%) |
@@ -253,6 +256,7 @@ Percentages are percentages of total sessions.  Browsers used by 10% or more of 
 ## Downloads
 | Month | Top Files | Downloads | 
 | :----- | :--------------------- | :--------- | 
+| Feb 2021|[Active Leases](https://www.onrr.gov/ReportPay/PDFDocs/ALwState.pdf)<br>[FS Federal Company Assignments](https://www.onrr.gov/reportpay/PDFDocs/FSFederalCOAssignm.pdf)<br>[Royalty Reporting Contacts](https://www.onrr.gov/ReportPay/PDFDocs/royassign.pdf)|270<br>172<br>140| 
 | Jan 2021|[EMARF Instructions](https://www.onrr.gov/reportpay/PDFDocs/EMARF_Instructions.pdf)<br>[Active Leases](https://www.onrr.gov/ReportPay/PDFDocs/ALwState.pdf)<br>[Royalty Reporting Contacts](https://www.onrr.gov/ReportPay/PDFDocs/royassign.pdf)|365<br>341<br>165| 
 | Dec 2020|[EMARF Instructions](https://www.onrr.gov/reportpay/PDFDocs/EMARF_Instructions.pdf)<br>[Active Leases](https://www.onrr.gov/ReportPay/PDFDocs/ALwState.pdf)<br>[Royalty Reporting Contacts](https://www.onrr.gov/ReportPay/PDFDocs/royassign.pdf)|232<br>225<br>154| 
 | Nov 2020|[Active Leases](https://www.onrr.gov/ReportPay/PDFDocs/ALwState.pdf)<br>[EMARF Instructions](https://www.onrr.gov/reportpay/PDFDocs/EMARF_Instructions.pdf)<br>[Royalty Reporting Contacts](https://www.onrr.gov/ReportPay/PDFDocs/royassign.pdf)|300<br>263<br>141| 
@@ -287,6 +291,7 @@ Percentages are percentages of total sessions.  Browsers used by 10% or more of 
 ## Outbound Links
 | Month | Top Links | Count | 
 | :----- | :--------------------- | :--------- | 
+| Feb 2021|[eCommerce](onrrreporting.onrr.gov)<br>[Data Warehouse](dwportal.onrr.gov)<br>[NRRD Portal](revenuedata.doi.gov) |5,778<br>2,504<br>498|
 | Jan 2021|[eCommerce](onrrreporting.onrr.gov)<br>[Data Warehouse](dwportal.onrr.gov)<br>[NRRD Portal](revenuedata.doi.gov) |6,714<br>2,611<br>411|
 | Dec 2020|[eCommerce](onrrreporting.onrr.gov)<br>[Data Warehouse](dwportal.onrr.gov)<br>[NRRD Portal](revenuedata.doi.gov) |6,961<br>2,803<br>373|
 | Nov 2020|[eCommerce](onrrreporting.onrr.gov)<br>[Data Warehouse](dwportal.onrr.gov)<br>[NRRD Portal](revenuedata.doi.gov) |6,145<br>2,577<br>341|
@@ -321,6 +326,7 @@ Percentages are percentages of total sessions.  Browsers used by 10% or more of 
 ## Site Searches
 | Month | Total Unique Searches | Top Terms | 
 | :----- | :--------------------- | :--------- | 
+| Feb 2021|1,659|emarf(46), bddbhagf efdfvibcyf(27), web center portal(25)|
 | Jan 2021|1,810|emarf(40), ecommerce(18), uca(18)|
 | Dec 2020|1,593|emarf(42), bddbhagf efdfvibcyf(40), 4444(18)|
 | Nov 2020|1,710|bddbhagf efdfvibcyf(65), emarf(59), cross reference(25)| 
@@ -352,7 +358,10 @@ Percentages are percentages of total sessions.  Browsers used by 10% or more of 
 | Nov 2018|1,678|emarf(39), ecommerce(26), login(17)|
 | Oct 2018|1,862|emarf(39), lease (26), unbundling (24)|
 
-## Locations
+## No longer tracking
+We are no longer tracking the following analytics on a monthly basis because we are short staffed.
+
+### Locations
 | Month | Top U.S. Locations|Sessions|
 | :----- | :------------------ | :------------------ |
 | Jan 2021|Denver<br>Boardman<br>Houston|2,725<br>1,994<br>1,950| 
@@ -386,6 +395,6 @@ Percentages are percentages of total sessions.  Browsers used by 10% or more of 
 | Nov 2018|Houston<br>Denver<br>Lakewood|2,317<br>1,664<br>1,506|
 | Oct 2018|Houston<br>Denver<br>Lakewood|2,772<br>2,022<br>1,874|
 
-## Homepage clicks
+### Homepage clicks
 Report showing clicks from the homepage for FY19. https://6s1obm.axshare.com/
 
