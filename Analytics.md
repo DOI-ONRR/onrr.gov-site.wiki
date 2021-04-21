@@ -335,6 +335,7 @@ Percentages are percentages of total sessions.  Browsers used by 10% or more of 
 ## Site Searches
 | Month | Total Unique Searches | Top Terms | 
 | :----- | :--------------------- | :--------- | 
+| Mar 2021|2,279|emarf(52), ogor(24), product codes(20)|
 | Feb 2021|1,659|emarf(46), bddbhagf efdfvibcyf(27), web center portal(25)|
 | Jan 2021|1,810|emarf(40), ecommerce(18), uca(18)|
 | Dec 2020|1,593|emarf(42), bddbhagf efdfvibcyf(40), 4444(18)|
