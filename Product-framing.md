@@ -1,10 +1,10 @@
 ## Problem statement
-Companies that produce natural resources on federal and Indian lands need to easily access timely and accurate information that allows them to correctly report production and pay the required royalties or other revenues amount in order to meet the complex regulatory requirements.
+Companies pay to produce natural resources on federal lands, Indian lands, and the Outer Continental Shelf. They need to access timely and accurate information to meet complex regulatory requirements. These requirements include reporting production and paying the required royalties and other revenues.  The Office of Natural Resources Revenue collects, verifies, and disburses those revenues.  
 
-The Office of Natural Resources Revenue's responsibilities include collecting, verifying, and disbursing revenues for resource production on federal and Indian lands. To allow tribes, individual Indian mineral owners, and interested members of the public the ability to understand their revenues and ensure trust responsibilities are met, they need easy access to appropriate resources and clear communication.
+Native Americans and the public need to understand their revenues and ensure we meet our trust responsibilities. ONRR should provide access to resources and clear communication to help this understanding.
 
 ## Our vision
-We communicate the role of the Office of Natural Resources Revenue and deliver trusted and easy to use information and customer service to enable companies who lease federal and Indian lands to accurately report their production and pay their revenue due.
+We communicate the role of the Office of Natural Resources Revenue. We deliver trusted and easy to use information and customer service. This enables companies who lease federal and Indian lands to accurately report production and pay revenue due.
 
 ## User types and scenarios
 
