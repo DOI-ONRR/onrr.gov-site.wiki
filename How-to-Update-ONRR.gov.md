@@ -141,11 +141,11 @@ Because we do not use a version control software for .html files, we generally d
 This lets us keep the code so we don’t lose it, and can move it somewhere else or bring it back onto the page later. 
 
 To comment out HTML, use this format: 
-<!--<element to be commented out>--> 
+`<!--<element to be commented out>-->`
 
-To comment out a link, you’d add <!-- before and --> after the link.  That would look like this: 
+To comment out a link, you’d add `<!--` before and `-->` after the link.  That would look like this: 
 
-<!--<a href=”https://www.freecodecamp.org/”>Free Code Camp</a>--> 
+`<!--<a href=”https://www.freecodecamp.org/”>Free Code Camp</a>-->` 
 
 This link to Free Code Camp would not appear on a page, because it has been commented out. 
 
