@@ -106,9 +106,9 @@ This is a link:
 <a href="freecodeacademy.org">Free Code Academy</a>
 
 This is the HTML that makes up that link:
-'<a href="freecodeacademy.org">Free Code Academy</a>'
+`<a href="freecodeacademy.org">Free Code Academy</a>`
 
-If you are unfamiliar with what links are made of, spend some time doing some [HTML trainings](#abcd).
+If you are unfamiliar with what links are made of or would like to learn more about how they operate, spend some time doing some [HTML trainings](#abcd).
 
  
 
