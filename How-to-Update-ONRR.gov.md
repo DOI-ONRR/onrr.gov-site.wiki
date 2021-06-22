@@ -42,22 +42,13 @@ HTML elements are made of tags.  This is the HTML element for a link:
 
 This is a link to helloworld.com, where the link text says “Go to Helloworld.com”. 
 
- 
+If you are new to HTML, a great place to start is <a name="abcd">HTML training</a>.
+
 
 HTML documents look like this: 
 INSERT IMAGE AND ALT TEXT 
 
- 
 
-To gain a better understanding of how HTML operates, check out freecodecamp.org 
-
-Sign up with your GitHub account, and select “Start at the very beginning” or go to 
-
-https://www.freecodecamp.org/learn/responsive-web-design/basic-html-and-html5/say-hello-to-html-elements 
-
-Spend some time learning about HTML, the first five modules should take you a few hours and give you a workable understanding about how HTML works. 
-
- 
 
  
 
@@ -74,6 +65,8 @@ To update content in a page, you’ll update text or links, comment out code, an
 To update text, find the text you are replacing. This is easily done in the html doc with a Crtl+F search of the page for some of the text you are replacing.  Find the text, replace it, and save the file.  The dev site updates as soon as you save the file.  Once saved, check the dev site for your changes.  If the changes you implemented are correct, send the link to the dev site to the requestor for approval to post to the live site.  
 
 Once approved, copy and paste the file to the same location on the Z drive.  Once you’ve saved the file in the Z drive, confirm on the live site that the text is updated.  It will take about 30 minutes to show up on the live site.  After it’s confirmed that it’s live, note in the issue that it’s live and close the issue. 
+
+
 
  
 
@@ -103,29 +96,13 @@ Once approved, copy and paste the file to the same location on the Z drive.  Onc
 
  
 
-<span style="color:Blue">Blue</span>
 
-<span style="color:Purple">Purple</span>
-
-<span style="color:Yellow">Yellow</span>
 
 ## Updating Links 
 
-Link anatomy: 
+Links are made of text, a URL or web address, and HTML elements.
 
-**<a href=”**_https://www.freecodecamp.org/_**”>**<ins>Free Code Camp</ins>**</a>** 
-
-**Bold** denotes the HTML element in the tag.  In the first tag, the a href=” “ indicates the opening of the link.  The backslash before the a in the second tag closes the link.   
-
-_Italics_ denotes the destination for the link, which is always everything inside the quotation marks.  If you are updating where a link is going, you will update the text inside of the quotation marks.  Most of the time this will include replacing one web address with another. 
-
-The regular text denotes the text for the link.  The link above would present as:
-
-[Free Code Camp](freecodecamp.org) 
-
-When you are updating a link destination (https://www.freecodecamp.org), you’ll edit the portion made of italicized text. 
-
-When you are updating the text of the link (Free Code Camp), you’ll edit the portion made of regular text 
+If you are unfamiliar with what links are made of, spend some time doing some <a name="abcd">HTML training</a>.
 
  
 
@@ -171,6 +148,8 @@ To comment out a link, you’d add <!-- before and --> after the link.  That wou
 <!--<a href=”https://www.freecodecamp.org/”>Free Code Camp</a>--> 
 
 This link to Free Code Camp would not appear on a page, because it has been commented out. 
+
+If you are struggling with commenting out, doing some <a name="abcd">HTML training</a> is very helpful!
 
  
 
@@ -283,3 +262,14 @@ If you don’t already have it, this will show you a pathway to where the file i
 
 11. If the live site is correct, close the issue 
 
+
+
+## [Building Your HTML Proficiency](#abcd)
+
+To gain a better understanding of how HTML operates, check out freecodecamp.org 
+
+Sign up with your GitHub account, and select “Start at the very beginning” or go to 
+
+https://www.freecodecamp.org/learn/responsive-web-design/basic-html-and-html5/say-hello-to-html-elements 
+
+Spend some time learning about HTML, the first five modules should take you a few hours and give you a workable understanding about how HTML works. 
