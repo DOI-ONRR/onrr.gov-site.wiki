@@ -1,4 +1,4 @@
-How to Update ONRR.gov 
+## How to Update ONRR.gov 
 
  
 
@@ -6,7 +6,7 @@ So you need to update ONRR.gov.  Congratulations!  Before you know it, you’ll 
 
  
 
-Structure 
+## Structure 
 
 ONRR.gov is a website drawn from data stored in files that live in two different drives.  You may have them named differently on your machine, for our purposes we’ll refer to 
 
@@ -20,7 +20,7 @@ The Y drive is a pre-published version of the Z drive. Every file and folder on 
 
 To implement changes, make your changes in the Y drive and confirm them by looking at the dev site.  If changes are correct, contact the requestor and provide them a link to the appropriate page on the dev site.   Once they approve, copy the file from the Y drive and paste it over the contents of the same file in the Z drive.  This pushes dev updates to the live site.  Changes can take over 30 minutes to appear on the live site once files are saved in the Z drive. 
 
-Code 
+## Code 
 
 ONRR.gov is mostly built from files of three different programming languages: HTML, CSS and JavaScript.  
 
@@ -32,7 +32,7 @@ JavaScript is a script running language and has a wide variety of interactive us
 
  
 
-HTML 
+### HTML 
 
 HTML, or hypertext markup language, is a markup language used for web browsers.  It uses tags to create HTML elements.  Tags are written using angle brackets. <title> is a tag that defines the title of an HTML document. 
 
@@ -61,15 +61,15 @@ Spend some time learning about HTML, the first five modules should take you a fe
 
  
 
-Updating Pages 
+## Updating Pages 
 
-To update content in a page, you’ll either update text or links. 
-
- 
+To update content in a page, you’ll update text or links, comment out code, and run accessibility reports. 
 
  
 
-Updating Text 
+ 
+
+## Updating Text 
 
 To update text, find the text you are replacing. This is easily done in the html doc with a Crtl+F search of the page for some of the text you are replacing.  Find the text, replace it, and save the file.  The dev site updates as soon as you save the file.  Once saved, check the dev site for your changes.  If the changes you implemented are correct, send the link to the dev site to the requestor for approval to post to the live site.  
 
@@ -79,7 +79,7 @@ Once approved, copy and paste the file to the same location on the Z drive.  Onc
 
  
 
-Updating Text Checklist 
+### Updating Text Checklist 
 
 1. Open the issue on GitHub 
 
@@ -104,9 +104,12 @@ Updating Text Checklist
  
 
 <span style="color:Blue">Blue</span>
+
 <span style="color:Purple">Purple</span>
+
 <span style="color:Yellow">Yellow</span>
-Updating Links 
+
+## Updating Links 
 
 Link anatomy: 
 
@@ -128,7 +131,7 @@ When you are updating the text of the link (Free Code Camp), you’ll edit the y
 
  
 
-Updating Links Checklist 
+### Updating Links Checklist 
 
 1. Open the issue on GitHub 
 
@@ -152,7 +155,7 @@ Updating Links Checklist
 
  
 
-Commenting out HTML 
+## Commenting out HTML 
 
  
 
@@ -171,7 +174,7 @@ This link to Free Code Camp would not appear on a page, because it has been comm
 
  
 
-Commenting Out HTML Checklist 
+### Commenting Out HTML Checklist 
 
 1. Open the issue on GitHub 
 
@@ -193,9 +196,13 @@ Commenting Out HTML Checklist
 
 10. If the live site is correct, close the issue 
 
- 
+## Run an Accessibility Check
 
-Run an Accessibility Check Checklist 
+In 1998, Congress amended the Rehabilitation Act of 1973 to require Federal agencies to make their electronic and information technology (EIT) accessible to people with disabilities. The law (29 U.S.C § 794 (d)) applies to all Federal agencies when they develop, procure, maintain, or use electronic and information technology. Under Section 508, agencies must give disabled employees and members of the public access to information comparable to the access available to others.
+
+We check document accessibility to ensure that people of all ability levels are able to access the documents hosted on our site.   If documents are not accessible, we contact the document owner and request they update the document to become accessible.  Once we have an accessible version, we update it in the development site and contact the owner.  Once the owner has approved changes in the development site, we push to live.
+
+### Run an Accessibility Check Checklist 
 
 1. Open the .pdf file in Adobe Acrobat 
 
@@ -234,7 +241,7 @@ Nice work!  You’ve run an accessibility report and saved the report for later 
 
  
 
-IF FAILED 
+**IF FAILED** 
 
 Send the accessibility report to the requestor and ask them to correct the failures on the document. 
 
@@ -242,13 +249,13 @@ Alternatively, post the accessibility report(s) to the GitHub issue and tag the 
 
  
 
-IF PASSED 
+**IF PASSED** 
 
 Move on to replace the non-accessible document with an accessible version of the document. 
 
  
 
-Replace a Non-accessible Document with an Accessible Document Checklist 
+### Replace a Non-accessible Document with an Accessible Document Checklist 
 
 1. Find the file you are replacing and copy the file name 
 
@@ -276,16 +283,3 @@ If you don’t already have it, this will show you a pathway to where the file i
 
 11. If the live site is correct, close the issue 
 
- 
-
- 
-
- 
-
- 
-
- 
-
- 
-
- 
