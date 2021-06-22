@@ -113,7 +113,7 @@ Once approved, copy and paste the file to the same location on the Z drive.  Onc
 
 Link anatomy: 
 
-**<a h ref=”**_https://www.freecodecamp.org/_**”>**Free Code Camp**</a>** 
+**<a href=”**_https://www.freecodecamp.org/_**”>**<ins>Free Code Camp</ins>**</a>** 
 
 **Bold** denotes the HTML element in the tag.  In the first tag, the a href=” “ indicates the opening of the link.  The backslash before the a in the second tag closes the link.   
 
