@@ -113,15 +113,14 @@ Once approved, copy and paste the file to the same location on the Z drive.  Onc
 
 Link anatomy: 
 
-<a href=”https://www.freecodecamp.org/”>Free Code Camp</a> 
+**<a href=”**_https://www.freecodecamp.org/_**”>**Free Code Camp**</a>** 
 
-Purple denotes the HTML element in the tag.  In the first tag, the a href=” “ indicates the opening of the link.  The backslash before the a in the second tag closes the link.   
+**Bold** denotes the HTML element in the tag.  In the first tag, the a href=” “ indicates the opening of the link.  The backslash before the a in the second tag closes the link.   
 
-Blue everything inside the quotation marks is the destination for the link.  If you are updating where a link is going, you will update the text inside of the quotation marks.  Most of the time this will include replacing one web address with another. 
+_Italics_ denotes the destination for the link, which is always everything inside the quotation marks.  If you are updating where a link is going, you will update the text inside of the quotation marks.  Most of the time this will include replacing one web address with another. 
 
-Yellow denotes the text for the link.  The link above would present as: 
-
-Free Code Camp 
+The regular text denotes the text for the link.  The link above would present as:
+[Free Code Camp](freecodecamp.org) 
 
 When you are updating a link destination (https://www.freecodecamp.org), you’ll edit the blue highlighted text. 
 
