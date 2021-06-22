@@ -266,10 +266,10 @@ If you don’t already have it, this will show you a pathway to where the file i
 
 ## <a name="abcd">Building Your HTML Proficiency</a>
 
-To gain a better understanding of how HTML operates, check out freecodecamp.org 
+To gain a better understanding of how HTML operates, check out [Free Code Camp](freecodecamp.org) 
 
 Sign up with your GitHub account, and select “Start at the very beginning” or go to 
 
 https://www.freecodecamp.org/learn/responsive-web-design/basic-html-and-html5/say-hello-to-html-elements 
 
-Spend some time learning about HTML, the first five modules should take you a few hours and give you a workable understanding about how HTML works. 
+Spend some time learning about HTML, the first five modules should take you a few hours and give you a workable understanding about how HTML operates. 
