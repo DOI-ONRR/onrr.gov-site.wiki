@@ -42,7 +42,7 @@ HTML elements are made of tags.  This is the HTML element for a link:
 
 This is a link to helloworld.com, where the link text says “Go to Helloworld.com”. 
 
-If you are new to HTML, a great place to start is <a name="abcd">HTML training</a>.
+If you are new to HTML, a great place to start is [HTML trainings](#abcd).
 
 
 HTML documents look like this: 
@@ -102,7 +102,7 @@ Once approved, copy and paste the file to the same location on the Z drive.  Onc
 
 Links are made of text, a URL or web address, and HTML elements.
 
-If you are unfamiliar with what links are made of, spend some time doing some <a name="abcd">HTML training</a>.
+If you are unfamiliar with what links are made of, spend some time doing some [HTML trainings](#abcd).
 
  
 
@@ -149,7 +149,7 @@ To comment out a link, you’d add <!-- before and --> after the link.  That wou
 
 This link to Free Code Camp would not appear on a page, because it has been commented out. 
 
-If you are struggling with commenting out, doing some <a name="abcd">HTML training</a> is very helpful!
+If you are struggling with commenting out, doing some [HTML trainings](#abcd) is very helpful!
 
  
 
@@ -264,7 +264,7 @@ If you don’t already have it, this will show you a pathway to where the file i
 
 
 
-## [Building Your HTML Proficiency](#abcd)
+## <a name="abcd">Building Your HTML Proficiency</a>
 
 To gain a better understanding of how HTML operates, check out freecodecamp.org 
 
