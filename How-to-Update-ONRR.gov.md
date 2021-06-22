@@ -26,7 +26,7 @@ ONRR.gov is mostly built from files of three different programming languages: HT
 
 HTML documents place information on the page.  You’ll primarily work in .htm files of HTML. 
 
-CSS styles and organizes the information. http://www.csszengarden.com/ is a fun tool for exploring different ways CSS can style information on a page.   
+CSS styles and organizes the information. [CSS Zen Garden](http://www.csszengarden.com/) is a fun tool for exploring different ways CSS can style information on a page.   
 
 JavaScript is a script running language and has a wide variety of interactive uses; for our site we use a type of Java called JSON (JavaScript Object Notation) which helps with database interactions.  Don’t worry too much about CSS or Java, since you’re only updating content on the page, you’ll only work within HTML. 
 
@@ -38,7 +38,7 @@ HTML, or hypertext markup language, is a markup language used for web browsers. 
 
 HTML elements are made of tags.  This is the HTML element for a link: 
 
-<a href=”helloworld.com”>Go to HelloWorld.com</a> 
+`<a href=”helloworld.com”>Go to HelloWorld.com</a>`
 
 This is a link to helloworld.com, where the link text says “Go to Helloworld.com”. 
 
