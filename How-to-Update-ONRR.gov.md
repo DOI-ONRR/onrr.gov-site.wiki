@@ -46,7 +46,7 @@ If you are new to HTML, a great place to start is [HTML trainings](#abcd).
 
 
 HTML documents look like this: 
-INSERT IMAGE AND ALT TEXT 
+![HTML is a markup language that web browsers use to interpret and compose text, images, and other material into visual or audible web pages.  It uses lines of coded text to communicate.](https://github.com/ONRR/research/blob/master/assets/img/HTML-example.png)
 
 
 
