@@ -194,7 +194,7 @@ We check document accessibility to ensure that people of all ability levels are 
 1. Open the .pdf file in Adobe Acrobat 
 
 2. Navigate to “Tools” in the top left below the file tab, scroll down and select Accessibility on the right. (See below) 
-INSERT IMAGE & ALT TEXT
+![Navigate to Tools, and in the secondary menu select full check/accessibility check.](https://github.com/ONRR/research/blob/master/assets/img/AC-Check.png)
 
 
 3. On the far right sidebar, select “full check” 
@@ -204,7 +204,7 @@ This will prompt you to find a location to save the accessibility report to.
 4. Once you have selected your destination location, select “Start Checking” to run the accessibility check.  When the accessibility report runs, a left sidebar will open. 
 
 5. On the sidebar, select the box to the left of “Document” to see any accessibility errors. (See Below) 
-INSERT IMAGE & ALT TEXT
+![Once run, the accessibility report will show if there are accessibility issues.](https://github.com/ONRR/research/blob/master/assets/img/AC-issues.png)
  
 6. Determine if the document has passed or failed the accessibility check. 
 
@@ -251,7 +251,7 @@ Move on to replace the non-accessible document with an accessible version of the
 3. Find the File Column 
 
 4. Click on the downward arrow to find the filter search bar (see below) 
-INSERT IMAGE & ALT TEXT
+![To filter, navigate to the E column in the accessibility tracking spreadsheet and select Filter.](https://github.com/ONRR/research/blob/master/assets/img/AC-Filter.png)
  
 
 5. Paste the file name in the search bar and press search. 
