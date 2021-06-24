@@ -44,6 +44,8 @@ This is a link to helloworld.com, where the link text says “Go to Helloworld.c
 
 If you are new to HTML, a great place to start is [HTML trainings](#abcd).
 
+To edit HTML, open the file with Notepad.  HTML files can be edited with more complex HTML editor software, but to get started a simple text editor like Notepad works.  Notepad, text editors or HTML editing software are preferred because a browser will not read word processing documents. 
+
 
 HTML documents look like this: 
 ![HTML is a markup language that web browsers use to interpret and compose text, images, and other material into visual or audible web pages.  It uses lines of coded text to communicate.](https://github.com/ONRR/research/blob/master/assets/img/HTML-example.png)
@@ -76,7 +78,7 @@ Once approved, copy and paste the file to the same location on the Z drive.  Onc
 
 1. Open the issue on GitHub 
 
-2. Open the correct .htm file on the Y drive 
+2. Open the correct .htm file on the Y drive with Notepad
 
 3. Find text that needs to be replaced 
 
@@ -120,7 +122,7 @@ If you are unfamiliar with what links are made of or would like to learn more ab
 
 1. Open the issue on GitHub 
 
-2. Open the correct .htm file on the Y drive 
+2. Open the correct .htm file on the Y drive with Notepad
 
 3. Find the link that needs to be updated 
 
@@ -165,7 +167,7 @@ If you are struggling with commenting out, doing some [HTML trainings](#abcd) is
 
 1. Open the issue on GitHub 
 
-2. Open the correct .html file on the Y drive 
+2. Open the correct .html file on the Y drive with Notepad
 
 3. Find the element(s) that needs to be commented out 
 
@@ -183,13 +185,44 @@ If you are struggling with commenting out, doing some [HTML trainings](#abcd) is
 
 10. If the live site is correct, close the issue 
 
-## Run an Accessibility Check
+
+## Accessibility
 
 In 1998, Congress amended the Rehabilitation Act of 1973 to require Federal agencies to make their electronic and information technology (EIT) accessible to people with disabilities. The law (29 U.S.C § 794 (d)) applies to all Federal agencies when they develop, procure, maintain, or use electronic and information technology. Under Section 508, agencies must give disabled employees and members of the public access to information comparable to the access available to others.
 
+## Running Accessibility Checks
+
 We check document accessibility to ensure that people of all ability levels are able to access the documents hosted on our site.   If documents are not accessible, we contact the document owner and request they update the document to become accessible.  Once we have an accessible version, we update it in the development site and contact the owner.  Once the owner has approved changes in the development site, we push to live.
 
-### Run an Accessibility Check Checklist 
+
+
+
+### Checking the Accessibility of a PDF
+
+Here is a comprehensive guide to [conducting accessibility checks on a PDF](https://github.com/ONRR/onrr.gov-site/wiki/Checking-the-accessibility-of-a-PDF), with a checklist below.
+
+
+1. To check the accessibility of a PDF using Adobe Pro, open the document and select Tools > Accessibility > “Full Check.”
+
+2. When the "Accessibility Checker Options" screen pops-up, choose where you want the accessibility report to be saved. Keep all of the check boxes selected, and press "Start Checking."
+
+3. The results of the accessibility check will show in the panel on the left. If there aren't errors, you can post the document on the site. If there are errors, you will save the accessibility report in a PDF in order to share it with the requester.
+
+4. To create a PDF version of the accessibility report, go to File > Create > "PDF from File."
+
+5. Find the location you chose to save the accessibility report, and click on the html version of the accessibility report.
+
+6. The new pdf version of the accessibility report will open up. Save it, and send it to the requester (preferably through GitHub issue) to fix the errors.
+
+
+
+
+
+
+
+
+
+
 
 1. Open the .pdf file in Adobe Acrobat 
 
@@ -208,13 +241,11 @@ This will prompt you to find a location to save the accessibility report to.
  
 6. Determine if the document has passed or failed the accessibility check. 
 
-If issues require a manual check, conduct the manual check. 
+* If issues require a manual check, conduct the manual check. 
 
-If the document has 0 fails, it passes the accessibility check. 
+* If the document has 0 fails, it passes the accessibility check. 
 
-If there are 1 or more fails, the document fails the accessibility check. 
-
- 
+* If there are 1 or more fails, the document fails the accessibility check. 
 
 7. Go to File -> Create -> PDF from File 
 
