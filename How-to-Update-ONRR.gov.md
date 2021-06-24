@@ -126,24 +126,24 @@ If you are unfamiliar with what links are made of or would like to learn more ab
 
 2. Check the Content Audit tab of the Accessibility Tracking spreadsheet to identify the link's location and to see if the link needs to be updated in more than once place.
 
-3/
-2nthe correct .htm file on the Y drive with Notepad
+3. Find the correct. htm file on the Y drive with Notepad
 
-3. Find the link that needs to be updated 
+4.Find the link that needs to be updated 
 
-4. Replace with new link destination or update as needed 
+5. Replace with new link destination or update as needed
 
-5. Save file in the Y drive 
+6. Save file in the Y drive
 
-6. Confirm changes in Y drive on Dev site 
+7. Confirm changes in Y drive on Dev site
 
-7. Send the requestor a link to the dev site changes and request their approval 
+8. Send the requestor a link to the dev site changes and request their approval
 
-8. If approved, save the Y file over the file of the same name and location in the Z drive 
+9. If approved, save the Y file over the file of the same name and location in the Z drive
 
-9. Confirm changes in the Z drive on the live site 
+10. Confirm changes in the Z drive on the live site
 
-10. If the live site is correct, close the issue 
+11.  If live site is correct, post the address in GitHub and close the issue.
+
 
  
 
@@ -182,13 +182,15 @@ If you are struggling with commenting out, doing some [HTML trainings](#abcd) is
 
 6. Confirm changes in Y drive on Dev site 
 
-7. Send the requestor a link to the dev site changes and request their approval 
+7. If commenting out links or links to documents, update the Content Audit tab to reflect the change.
 
-8. If approved, save the Y file over the file of the same name and location in the Z drive 
+8. Send the requestor a link to the dev site changes and request their approval 
 
-9. Confirm changes in the Z drive on the live site 
+9. If approved, save the Y file over the file of the same name and location in the Z drive 
 
-10. If the live site is correct, close the issue 
+10. Confirm changes in the Z drive on the live site 
+
+11. If the live site is correct, close the issue 
 
 
 ## Accessibility
@@ -217,13 +219,15 @@ Here is a comprehensive guide to [conducting accessibility checks on a PDF](http
 
 5. Find the location you chose to save the accessibility report, and click on the html version of the accessibility report.
 
-6. The new pdf version of the accessibility report will open up. Save it, and send it to the requester (preferably through GitHub issue) to fix the errors.
+6. The new pdf version of the accessibility report will open up. Save it with the same filename as the not accessible document, and send it to the requester (preferably through a GitHub issue) to fix the errors.
 
 
 
 
 a.
+
 b.
+
 c.
 
 
