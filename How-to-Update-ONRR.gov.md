@@ -112,6 +112,8 @@ This is the HTML that makes up that link:
 
 `<a href="freecodeacademy.org">Free Code Academy</a>`
 
+If a link is being updated on ONRR.gov, it should be updated in the Content Audit tab in the Accessibility Tracking worksheet. This will amend the Content Audit to reflect the current state of the site.
+
 If you are unfamiliar with what links are made of or would like to learn more about how they operate, spend some time doing some [HTML trainings](#abcd).
 
  
@@ -122,7 +124,10 @@ If you are unfamiliar with what links are made of or would like to learn more ab
 
 1. Open the issue on GitHub 
 
-2. Open the correct .htm file on the Y drive with Notepad
+2. Check the Content Audit tab of the Accessibility Tracking spreadsheet to identify the link's location and to see if the link needs to be updated in more than once place.
+
+3/
+2nthe correct .htm file on the Y drive with Notepad
 
 3. Find the link that needs to be updated 
 
