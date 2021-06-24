@@ -122,13 +122,13 @@ If you are unfamiliar with what links are made of or would like to learn more ab
 
 ### Updating Links Checklist 
 
-1. Open the issue on GitHub 
+1. - [ ] Open the issue on GitHub 
 
 2. Check the Content Audit tab of the Accessibility Tracking spreadsheet to identify the link's location and to see if the link needs to be updated in more than once place.
 
 3. Find the correct. htm file on the Y drive with Notepad
 
-4.Find the link that needs to be updated 
+4. Find the link that needs to be updated 
 
 5. Replace with new link destination or update as needed
 
