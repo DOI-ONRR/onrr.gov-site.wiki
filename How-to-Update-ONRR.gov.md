@@ -223,7 +223,7 @@ Here is a comprehensive guide to [conducting accessibility checks on a PDF](http
 
 **More Resources for Checking Accessibility:**
 * [Accessibility Testing for Electronic Documents](https://www.section508.gov/test/documents)
-* PDF testing checklist (Word document)[PDF testing checklist (Word document)](https://www.section508.gov/sites/default/files/PDF-Printable-Accessiblility-Checklist.docx)
+* [PDF testing checklist (Word document)](https://www.section508.gov/sites/default/files/PDF-Printable-Accessiblility-Checklist.docx)
 * [Microsoft Word testing checklist (Word document)](https://www.section508.gov/sites/default/files/MSWord2016-Printable-Accessiblility-Checklist.docx)
 * [Microsoft Excel testing checklist (Word document)](https://www.section508.gov/sites/default/files/MS%20Excel%202016%20Printable%20Accessibility%20Checklist-AED%20COP.doc)
 * [Microsoft PowerPoint testing checklist (Word document)](https://www.section508.gov/sites/default/files/MS%20PowerPoint%202016%20Printable%20Accessibility%20Checklist-AED%20COP.docx)
@@ -233,31 +233,31 @@ Here is a comprehensive guide to [conducting accessibility checks on a PDF](http
 
 ### Replace a Non-accessible Document with an Accessible Document Checklist 
 
-1. Find the file you are replacing and copy the file name 
+- [ ] 1. Find the file you are replacing and copy the file name 
 
-2. Open the accessibility tracking excel file in excel (not a web browser!) 
+- [ ] 2. Open the accessibility tracking excel file in excel (not a web browser!) 
 
-3. Find the File Column 
+- [ ] 3. Find the File Column 
 
-4. Click on the downward arrow to find the filter search bar (see below) 
+- [ ] 4. Click on the downward arrow to find the filter search bar (see below) 
 ![To filter, navigate to the E column in the accessibility tracking spreadsheet and select Filter.](https://github.com/ONRR/research/blob/master/assets/img/AC-Filter.png)
  
 
-5. Paste the file name in the search bar and press search. 
+- [ ] 5. Paste the file name in the search bar and press search. 
 
-_If you don’t already have it, this will show you a pathway to where the file is housed on both the development and live site folders._
+If you don’t already have it, this will show you a pathway to where the file is housed on both the development and live site folders.
 
-6. Save the accessible PDF over the inaccessible PDF in the development drive. 
+- [ ] 6. Save the accessible PDF over the inaccessible PDF in the development drive. 
 
-7. In the Accessibility Tracking file, navigate to “Current Status” and change “Not Accessible” to “Accessible” 
+- [ ] 7. In the Accessibility Tracking file, navigate to “Current Status” and change “Not Accessible” to “Accessible” 
 
-8. Send the requestor a link to the dev site changes and request their approval 
+- [ ] 8. Send the requestor a link to the dev site changes and request their approval 
 
-9. If approved, save the PDF file you saved in the development drive in step 6 over the file of the same name and location in the live site drive 
+- [ ] 9. If approved, save the PDF file you saved in the development drive in step 6 over the file of the same name and location in the live site drive 
 
-10. Confirm changes in the live site drive on the live site 
+- [ ] 10. Confirm changes in the live site drive on the live site 
 
-11. If the live site is correct, close the issue 
+- [ ] 11. If the live site is correct, close the issue 
 
 
 
