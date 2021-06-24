@@ -60,13 +60,7 @@ HTML documents look like this:
 
 To update content in a page, you’ll update text or links, comment out code, and run accessibility reports.
 
-The lists provided on this page are for your reference; for ease of use, consider adding the appropriate list in your GitHub issue.  Adding check boxes like this:
- - [ ] Task Number One
-
-Or ` - [ ] ` in markdown, can help keep the (at times lengthy) process on track.
-
-
-
+The lists provided on this page are for your reference; for ease of use, consider adding the appropriate list in your GitHub issue.  To bring the check boxes over to your issue, click "Edit" and copy the text to paste onto your issue.  This will bring your issue an ordered list with check boxes, which can help keep the (at times lengthy) process on track.
  
 
  
@@ -81,29 +75,27 @@ Once approved, copy and paste the file to the same location on the Z drive.  Onc
 
  
 
- 
-
 ### Updating Text Checklist 
 
-1. Open the issue on GitHub 
+- [ ] 1. Open the issue on GitHub 
 
-2. Open the correct .htm file on the Y drive with Notepad
+- [ ] 2. Open the correct .htm file on the Y drive with Notepad
 
-3. Find text that needs to be replaced 
+- [ ] 3. Find text that needs to be replaced 
 
-4. Delete text 
+- [ ] 4. Delete text 
 
-5. Replace with approved copy 
+- [ ] 5. Replace with approved copy 
 
-6. Save file in the Y drive 
+- [ ] 6. Save file in the Y drive 
 
-7. Get approval from the requestor to push to the live site 
+- [ ] 7. Get approval from the requestor to push to the live site 
 
-8. If changes are effective, copy and paste the Y file over the file of the same name and location in the Z drive 
+- [ ] 8. If changes are effective, copy and paste the Y file over the file of the same name and location in the Z drive 
 
-9. Confirm changes in the Z drive on the live site.  You will likely have to clear your cache and wait 30 minutes or more for changes to appear. 
+- [ ] 9. Confirm changes in the Z drive on the live site.  You will likely have to clear your cache and wait 30 minutes or more for changes to appear. 
 
-10. If the live site is correct, Post the link to the live site in the issue then close the issue 
+- [ ] 10. If the live site is correct, Post the link to the live site in the issue then close the issue 
 
  
 
@@ -131,27 +123,27 @@ If you are unfamiliar with what links are made of or would like to learn more ab
 
 ### Updating Links Checklist 
 
-1. Open the issue on GitHub 
+- [ ] 1. Open the issue on GitHub 
 
-2. Check the Content Audit tab of the Accessibility Tracking spreadsheet to identify the link's location and to see if the link needs to be updated in more than once place.
+- [ ] 2. Check the Content Audit tab of the Accessibility Tracking spreadsheet to identify the link's location and to see if the link needs to be updated in more than once place.
 
-3. Find the correct. htm file on the Y drive with Notepad
+- [ ] 3. Find the correct. htm file on the Y drive with Notepad
 
-4. Find the link that needs to be updated 
+- [ ] 4. Find the link that needs to be updated 
 
-5. Replace with new link destination or update as needed
+- [ ] 5. Replace with new link destination or update as needed
 
-6. Save file in the Y drive
+- [ ] 6. Save file in the Y drive
 
-7. Confirm changes in Y drive on Dev site
+- [ ] 7. Confirm changes in Y drive on Dev site
 
-8. Send the requestor a link to the dev site changes and request their approval
+- [ ] 8. Send the requestor a link to the dev site changes and request their approval
 
-9. If approved, save the Y file over the file of the same name and location in the Z drive
+- [ ] 9. If approved, save the Y file over the file of the same name and location in the Z drive
 
-10. Confirm changes in the Z drive on the live site
+- [ ] 10. Confirm changes in the Z drive on the live site
 
-11.  If live site is correct, post the address in GitHub and close the issue.
+- [ ] 11.  If live site is correct, post the address in GitHub and close the issue.
 
 
  
@@ -179,28 +171,27 @@ If you are struggling with commenting out, doing some [HTML trainings](#abcd) is
 
 ### Commenting Out HTML Checklist 
 
-1. Open the issue on GitHub 
+- [ ] 1. Open the issue on GitHub 
 
-2. Open the correct .html file on the Y drive with Notepad
+- [ ] 2. Open the correct .html file on the Y drive with Notepad
 
-3. Find the element(s) that needs to be commented out 
+- [ ] 3. Find the element(s) that needs to be commented out 
 
-4. Update .html file as needed 
+- [ ] 4. Update .html file as needed 
 
-5. Save file in the Y drive 
+- [ ] 5. Save file in the Y drive 
 
-6. Confirm changes in Y drive on Dev site 
+- [ ] 6. Confirm changes in Y drive on Dev site 
 
-7. If commenting out links or links to documents, update the Content Audit tab to reflect the change.
+- [ ] 7. If commenting out links or links to documents, update the Content Audit tab to reflect the change.
 
-8. Send the requestor a link to the dev site changes and request their approval 
+- [ ] 8. Send the requestor a link to the dev site changes and request their approval 
 
-9. If approved, save the Y file over the file of the same name and location in the Z drive 
+- [ ] 9. If approved, save the Y file over the file of the same name and location in the Z drive 
 
-10. Confirm changes in the Z drive on the live site 
+- [ ] 10. Confirm changes in the Z drive on the live site 
 
-11. If the live site is correct, close the issue 
-
+- [ ] 11. If the live site is correct, close the issue 
 
 ## Accessibility
 
@@ -213,83 +204,30 @@ We check document accessibility to ensure that people of all ability levels are 
 
 
 
-### Checking the Accessibility of a PDF
+### Checking the Accessibility
 
 Here is a comprehensive guide to [conducting accessibility checks on a PDF](https://github.com/ONRR/onrr.gov-site/wiki/Checking-the-accessibility-of-a-PDF), with a checklist below.
 
 
-1. To check the accessibility of a PDF using Adobe Pro, open the document and select Tools > Accessibility > “Full Check.”
+- [ ] 1. To check the accessibility of a PDF using Adobe Pro, open the document and select Tools > Accessibility > “Full Check.”
 
-2. When the "Accessibility Checker Options" screen pops-up, choose where you want the accessibility report to be saved. Keep all of the check boxes selected, and press "Start Checking."
+- [ ] 2. When the "Accessibility Checker Options" screen pops-up, choose where you want the accessibility report to be saved. Keep all of the check boxes selected, and press "Start Checking."
 
-3. The results of the accessibility check will show in the panel on the left. If there aren't errors, you can post the document on the site. If there are errors, you will save the accessibility report in a PDF in order to share it with the requester.
+- [ ] 3. The results of the accessibility check will show in the panel on the left. If there aren't errors, you can post the document on the site. If there are errors, you will save the accessibility report in a PDF in order to share it with the requester.
 
-4. To create a PDF version of the accessibility report, go to File > Create > "PDF from File."
+- [ ] 4. To create a PDF version of the accessibility report, go to File > Create > "PDF from File."
 
-5. Find the location you chose to save the accessibility report, and click on the html version of the accessibility report.
+- [ ] 5. Find the location you chose to save the accessibility report, and click on the html version of the accessibility report.
 
-6. The new pdf version of the accessibility report will open up. Save it with the same filename as the not accessible document, and send it to the requester (preferably through a GitHub issue) to fix the errors.
+- [ ] 6. The new pdf version of the accessibility report will open up. Save it with the same filename as the not accessible document, and send it to the requester (preferably through a GitHub issue) to fix the errors.
 
+**More Resources for Checking Accessibility:**
+* [Accessibility Testing for Electronic Documents](https://www.section508.gov/test/documents)
+* PDF testing checklist (Word document)[PDF testing checklist (Word document)](https://www.section508.gov/sites/default/files/PDF-Printable-Accessiblility-Checklist.docx)
+* [Microsoft Word testing checklist (Word document)](https://www.section508.gov/sites/default/files/MSWord2016-Printable-Accessiblility-Checklist.docx)
+* [Microsoft Excel testing checklist (Word document)](https://www.section508.gov/sites/default/files/MS%20Excel%202016%20Printable%20Accessibility%20Checklist-AED%20COP.doc)
+* [Microsoft PowerPoint testing checklist (Word document)](https://www.section508.gov/sites/default/files/MS%20PowerPoint%202016%20Printable%20Accessibility%20Checklist-AED%20COP.docx)
 
-
-
-a.
-
-b.
-
-c.
-
-
-
-
-
-
-1. Open the .pdf file in Adobe Acrobat 
-
-2. Navigate to “Tools” in the top left below the file tab, scroll down and select Accessibility on the right. (See below) 
-![Navigate to Tools, and in the secondary menu select full check/accessibility check.](https://github.com/ONRR/research/blob/master/assets/img/AC-Check.png)
-
-
-3. On the far right sidebar, select “full check” 
-
-This will prompt you to find a location to save the accessibility report to. 
-
-4. Once you have selected your destination location, select “Start Checking” to run the accessibility check.  When the accessibility report runs, a left sidebar will open. 
-
-5. On the sidebar, select the box to the left of “Document” to see any accessibility errors. (See Below) 
-![Once run, the accessibility report will show if there are accessibility issues.](https://github.com/ONRR/research/blob/master/assets/img/AC-issues.png)
- 
-6. Determine if the document has passed or failed the accessibility check. 
-
-* If issues require a manual check, conduct the manual check. 
-
-* If the document has 0 fails, it passes the accessibility check. 
-
-* If there are 1 or more fails, the document fails the accessibility check. 
-
-7. Go to File -> Create -> PDF from File 
-
-8. Select the accessibility report from the location you saved it to in #3 
-
-This will create a PDF from the saved .pdf.acctreport file, which is a Chrome HTML document. 
-
-9. Save the PDF of the accessibility report in your desired location. 
-
-Nice work!  You’ve run an accessibility report and saved the report for later use. 
-
- 
-
-**IF FAILED** 
-
-Send the accessibility report to the requestor and ask them to correct the failures on the document. 
-
-Alternatively, post the accessibility report(s) to the GitHub issue and tag the requestor.  When they return the corrected to document to you, run an accessibility check again, just like you did here. 
-
- 
-
-**IF PASSED** 
-
-Move on to replace the non-accessible document with an accessible version of the document. 
 
  
 
