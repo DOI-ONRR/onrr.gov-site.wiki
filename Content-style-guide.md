@@ -11,7 +11,8 @@
     + [Numbers](#numbers)
     + [Punctuation](#punctuation)
     + [Subscript and superscript](#subscript-and-superscript)
-- [Specific words and phrases](#specific-words-and-phrases)
+- [Language use](#lanugage-use)
+    + [Specific words and phrases](#specific-words-and-phrases)
     + [Company names](#company-names)
 - [Glossary terms in markdown](#glossary-terms)
 - [Processes and checklists](#processes-and-checklists)
@@ -124,7 +125,12 @@ _Avoid using footnotes if another pattern can be used to achieve the same or sim
 
 - Use `<sub>` and `<sup>` tags for subscript and superscript when possible (e.g., **CO<sub>2</sub>**) _except_ when writing data documentation. In that case, represent the format the same way it's presented in the data (e.g., CO2).
 
-## Specific words and phrases
+## Language use
+
+- Pronoun usage and gender neutral options
+- Native American v Indigenous Peoples vs American Indian
+
+### Specific words and phrases
 
 **Alaska Native**, not Alaskan Native
 
