@@ -1,0 +1,52 @@
+# DAP templates
+If you have a DAP account, you can use these links to import our onrr.gov reports. Select DOI Agency Profile when prompted for a profile during the import process.
+
+## Dashboard
+https://analytics.google.com/analytics/web/template?uid=D1ZqT6y5SEmpRJrSjXvrrA
+
+## Custom reports
+ONRR.gov 1 (Page Views, Locations, Referring Pages, and Devices): https://analytics.google.com/analytics/web/template?uid=L1yyu17yTGu6pFA3nw7F1w
+<br><br>ONRR.gov 2 (Landing Pages, Screen Sizes, and Browsers): https://analytics.google.com/analytics/web/template?uid=nK_KhQO2RcOUvYzIIV3BZA
+
+## User segment
+ONRR.gov Users: https://analytics.google.com/analytics/web/template?uid=MtdwOtPATmqjkiimMyNwUQ
+
+## Requesting DAP access
+DAP access request form: https://docs.google.com/forms/d/e/1FAIpQLSc002Xp2hMjH0KxzilzfKG-ei8TzHLK-uady-qQbbAZms7jNQ/viewform
+
+# Instructions for updating the analytics page
+We update the analytics page monthly.
+
+## Page Views & Users
+Data is in the [ONRR.gov 1 report](https://analytics.google.com/analytics/web/template?uid=L1yyu17yTGu6pFA3nw7F1w), Page Views tab.  Chart is generated using the Page Views worksheet in [this spreadsheet (limited access)](https://doimspp-my.sharepoint.com/:x:/r/personal/mchargs_mms_gov/Documents/onrr.gov/Metrics/Analytics.xlsx?d=w9162dc59d2a64a75b60278bd6aa6865e&csf=1&web=1&e=ks8sWq).
+
+<br>Take a screenshot of the chart and save the file as PageViewsByUserType.png and upload it to the [analytics folder](https://github.com/ONRR/research/blob/master/onnr-dot-gov-research/analytics/) in the research repo. That will update the chart on the analytics page.
+<br><br>Then update the data in the markdown table on the page.
+
+## Monthly Dashboard Report
+Data is in the [Dashboard Report](https://analytics.google.com/analytics/web/template?uid=D1ZqT6y5SEmpRJrSjXvrrA).  Apply the [ONRR.gov Users Segment](https://analytics.google.com/analytics/web/template?uid=MtdwOtPATmqjkiimMyNwUQ) to the report and export it to pdf.  Then upload it to the [Analytics folder](https://github.com/ONRR/research/tree/master/onnr-dot-gov-research/analytics) in the research repo and add a row to the markdown table.
+
+## Landing Pages 
+Data is in the [ONRR.gov 2 report](https://analytics.google.com/analytics/web/template?uid=nK_KhQO2RcOUvYzIIV3BZA), Landing Pages tab. Add the top 3 landing pages for the month to the markdown table.
+
+## Most Viewed Pages
+Data is in the [ONRR.gov 1 report](https://analytics.google.com/analytics/web/template?uid=L1yyu17yTGu6pFA3nw7F1w), Page Views tab. 
+
+## Referrers
+Data is in the [ONRR.gov 1 report](https://analytics.google.com/analytics/web/template?uid=L1yyu17yTGu6pFA3nw7F1w), Referring Pages tab.  
+
+## Devices
+Data is in the [ONRR.gov 1 report](https://analytics.google.com/analytics/web/template?uid=L1yyu17yTGu6pFA3nw7F1ww), Devices tab.  Add a row with the percentages to the markdown table.
+
+## Browsers
+Data is in the [ONRR.gov 2 report](https://analytics.google.com/analytics/web/template?uid=nK_KhQO2RcOUvYzIIV3BZA), Browsers tab. Add Device Category as a Secondary Dimension (the control for this is in the table header). Add any browsers over 1% to the table and bold any over 10%.
+
+
+## Downloads
+This one's not in a report.  Add the [ONRR.gov Users Segment](https://analytics.google.com/analytics/web/template?uid=MtdwOtPATmqjkiimMyNwUQ). Then use the left nav to go to Behavior > Events > Overview > Event Category: Download - In the top of the display table, click on Event Label. Add the top three downloads to the table.
+
+## Outbound Links
+This one's not in a report.  Add the [ONRR.gov Users Segment](https://analytics.google.com/analytics/web/template?uid=MtdwOtPATmqjkiimMyNwUQ). Then use the left nav to go to Behavior > Events > Overview > Event Category: Outbound - In the top of the display table, click on Event Action. Add the top three links to the table.
+
+## Site Searches
+Data is available from search.gov. https://search.usa.gov/login, which you have to have an account for.
