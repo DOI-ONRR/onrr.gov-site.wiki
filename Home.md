@@ -17,10 +17,10 @@ Our team follows [user-centered design and development practices]( https://githu
 Our team is comprised of:
 
 - product manager (1)
-- developers (3)
+- developers (2)
 - user experience designer (1)
 - content strategist (1)
-- program analysts (3)
+- program analysts (2)
 
 Our larger team includes data governance and data management specialists.
 
