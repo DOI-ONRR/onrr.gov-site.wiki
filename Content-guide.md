@@ -298,9 +298,7 @@ There are 4 different variations of the markdown syntax that connects a word or 
 
 ## Processes and checklists
 
-- One
-- Two
-- Three
+[How to Update ONRR.gov](https://github.com/ONRR/onrr.gov-site/wiki/How-to-Update-ONRR.gov)
 
 ## Additional resources 
 - [The U.S. Government Printing Office style manual](https://www.gpo.gov/fdsys/pkg/GPO-STYLEMANUAL-2008/pdf/GPO-STYLEMANUAL-2008.pdf)
