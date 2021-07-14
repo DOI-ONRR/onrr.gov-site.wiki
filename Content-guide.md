@@ -1,10 +1,9 @@
 ## Table of contents
 - [Introduction](#introduction)
-    + [Inclusive design principles](#Inclusive-design-principles) 
-    + [Transparency](#Transparency) 
+    + [Inclusive design principles](#Inclusive-design-principles)
+    + [Accessibility](#accessibility)
 - [Style guidelines](#style-guidelines)
     + [Abbreviations and acronyms](#abbreviations-and-acronyms)
-    + [Accessibility](#accessibility) 
     + [Alt text](#alt-text)
     + [Bulleted lists](#bulleted-lists)
     + [Capitalization](#capitalization)
@@ -40,10 +39,15 @@ Reading level important because
 we use hemmingway to check it
 Goal is to have site reading level XYZ
 
+### Accessibility
 
-### Transparency
-
-- Lorem ipsum
+- Government websites are accessed by people with all backgrounds. It’s important to be inclusive in language and design. 
+- “See” and “view” assume sightedness. Many users read websites with screen readers. Instead, use words like “show,” and “open.” 
+- Avoid directional words like “above” and “below,” which hold no meaning to users reading on a screenreader.
+- Use descriptive links instead of 'click here' or 'read more.' People using screenreaders can survey just the links on the page, and could hear "Link, click here" over and over again. Use descriptive links instead, such as '[See this year's revenue data,](https://revenuedata.doi.gov/explore/#revenue)' instead of 'To see this year's revenue data, [click here](https://revenuedata.doi.gov/explore/#revenue).'
+- Use [semantic markup](https://accessibility.18f.gov/headings/) to create tables, flowcharts, and other site content, even if the original is an image. Text in images isn't accessible and often requires extensive `alt` text to make accessible.
+- Use `alt` text for all images that convey meaningful information. `Alt` text can be omitted in cases where images or icons are visually decorative and provide no meaningful information to the user (in those cases, you should ask if the image or icon is worth using at all).
+- Try not to publish content in the form of PDF files if there's an alternative. The content in PDF documents is not predictably structured, since they can be generated from multiple source documents using various software. PDFs comprised of scanned pages are _not_ accessible, unless they have been processed with [text recognition](https://en.wikipedia.org/wiki/Optical_character_recognition).
 
 ## General rules 
 - Avoid duplication. If another government agency or part of the NRRD site already has the information, link to it directly.
@@ -61,15 +65,6 @@ Goal is to have site reading level XYZ
 - Do not include the definite article ("the") in front of abbreviated government agencies (use _DOI_, not _the DOI_).
 - Try to limit the use of acronyms, especially several in a row. If you are writing in the voice of an agency or bureau – and the origin of that voice is obvious to users – write 'we' instead of the distant and formal acronym.
 
-### Accessibility
-
-- Government websites are accessed by people with all backgrounds. It’s important to be inclusive in language and design. 
-- “See” and “view” assume sightedness. Many users read websites with screen readers. Instead, use words like “show,” and “open.” 
-- Avoid directional words like “above” and “below,” which hold no meaning to users reading on a screenreader.
-- Use descriptive links instead of 'click here' or 'read more.' People using screenreaders can survey just the links on the page, and could hear "Link, click here" over and over again. Use descriptive links instead, such as '[See this year's revenue data,](https://revenuedata.doi.gov/explore/#revenue)' instead of 'To see this year's revenue data, [click here](https://revenuedata.doi.gov/explore/#revenue).'
-- Use [semantic markup](https://accessibility.18f.gov/headings/) to create tables, flowcharts, and other site content, even if the original is an image. Text in images isn't accessible and often requires extensive `alt` text to make accessible.
-- Use `alt` text for all images that convey meaningful information. `Alt` text can be omitted in cases where images or icons are visually decorative and provide no meaningful information to the user (in those cases, you should ask if the image or icon is worth using at all).
-- Try not to publish content in the form of PDF files if there's an alternative. The content in PDF documents is not predictably structured, since they can be generated from multiple source documents using various software. PDFs comprised of scanned pages are _not_ accessible, unless they have been processed with [text recognition](https://en.wikipedia.org/wiki/Optical_character_recognition).
 
 ### Alt text
 
@@ -118,7 +113,7 @@ For this behavior to work, the numbers cannot be separated by other elements. Th
 - In the phrase "individual Indian mineral owners," capitalize Indian because it is a proper noun, but do not capitalize the rest.
 - Capitalize the titles of taxes (e.g., Coal Excise Tax).
 - “Indian country” (one word capitalized) is the term for the area over which the federal government and tribes exercise primary jurisdiction. It is a term with a distinct meaning in legal and policy contexts.
-- “Indian Country” (both words capitalized) is a broader term used to refer more generally to tribal governments, Native communities, cultures, and peoples
+- “Indian Country” (both words capitalized) is a broader term used to refer more generally to tribal governments, Native communities, cultures, and peoples.
 
 
 ### Footnotes
