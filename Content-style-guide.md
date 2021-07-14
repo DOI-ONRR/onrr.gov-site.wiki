@@ -1,5 +1,8 @@
 ## Table of contents
 - [Introduction](#introduction)
+    + [Content principles and applicable regulations](#content-principles-and-applicable regulations)
+    + [Inclusive design principles](#Inclusive-design-principles) 
+    + [Transparency](#Transparency) 
 - [Style guidelines](#style-guidelines)
     + [Abbreviations and acronyms](#abbreviations-and-acronyms)
     + [Accessibility](#accessibility) 
@@ -14,12 +17,27 @@
 - [Language use](#lanugage-use)
     + [Specific words and phrases](#specific-words-and-phrases)
     + [Company names](#company-names)
+- [Writing for Search Engine Optimization](#writing-for-search-engine-optimization)
 - [Glossary terms in markdown](#glossary-terms)
 - [Processes and checklists](#processes-and-checklists)
 - [Additional resources](#additional-resources) 
 
 ## Introduction 
 - This content guide builds on the [18F Content Guide](https://content-guide.18f.gov/).
+
+### Content principles and applicable regulations
+
+- One
+- Two
+
+### Inclusive design principles 
+
+- One
+- Two
+
+### Transparency
+
+- Lorem ipsum
 
 ## General rules 
 - Avoid duplication. If another government agency or part of the NRRD site already has the information, link to it directly.
@@ -225,6 +243,11 @@ _Avoid using footnotes if another pattern can be used to achieve the same or sim
 - ExxonMobil Corporation
 - Freeport-McMoRan Inc.
 
+## Writing for Search Engine Optimization
+
+- One
+- Two
+- Three
 
 ## Glossary terms
 
