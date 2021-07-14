@@ -18,7 +18,6 @@
     + [Specific words and phrases](#specific-words-and-phrases)
     + [Use of gender](#Use-of-gender)
     + [Company names](#company-names)
-- [Writing for Search Engine Optimization](#writing-for-search-engine-optimization)
 - [Glossary terms in markdown](#glossary-terms)
 - [Processes and checklists](#processes-and-checklists)
 - [Additional resources](#additional-resources) 
@@ -162,9 +161,6 @@ _Avoid using footnotes if another pattern can be used to achieve the same or sim
 - Use `<sub>` and `<sup>` tags for subscript and superscript when possible (e.g., **CO<sub>2</sub>**) _except_ when writing data documentation. In that case, represent the format the same way it's presented in the data (e.g., CO2).
 
 ## Language use
-
-- Pronoun usage and gender neutral options
-- Native American v Indigenous Peoples vs American Indian
 
 ### Specific words and phrases
 
