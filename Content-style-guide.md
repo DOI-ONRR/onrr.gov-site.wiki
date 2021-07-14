@@ -115,7 +115,11 @@ For this behavior to work, the numbers cannot be separated by other elements. Th
 - Use sentence case for other titles, headings, and subheadings (`h2`–`h4`).
 - Unless starting a sentence, do not capitalize “the” before a proper noun. For example: the Department of the Interior.
 - Do not capitalize the words _federal_, _state_, _county_, or _borough_ unless part of a full proper name.
+- In the phrase "individual Indian mineral owners," capitalize Indian because it is a proper noun, but do not capitalize the rest.
 - Capitalize the titles of taxes (e.g., Coal Excise Tax).
+- “Indian country” (one word capitalized) is the term for the area over which the federal government and tribes exercise primary jurisdiction. It is a term with a distinct meaning in legal and policy contexts.
+- “Indian Country” (both words capitalized) is a broader term used to refer more generally to tribal governments, Native communities, cultures, and peoples
+
 
 ### Footnotes
 
