@@ -1,6 +1,6 @@
 ## Table of contents
 - [Introduction](#introduction)
-    + [Content principles and applicable regulations](#content-principles-and-applicable regulations)
+    + [Content principles and applicable regulations](#content-principles-and-applicable-regulations)
     + [Inclusive design principles](#Inclusive-design-principles) 
     + [Transparency](#Transparency) 
 - [Style guidelines](#style-guidelines)
