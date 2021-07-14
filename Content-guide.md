@@ -16,6 +16,7 @@
     + [Subscript and superscript](#subscript-and-superscript)
 - [Language use](#lanugage-use)
     + [Specific words and phrases](#specific-words-and-phrases)
+    + [Use of gender](#Use-of-gender)
     + [Company names](#company-names)
 - [Writing for Search Engine Optimization](#writing-for-search-engine-optimization)
 - [Glossary terms in markdown](#glossary-terms)
@@ -252,6 +253,20 @@ _Avoid using footnotes if another pattern can be used to achieve the same or sim
 **USEITI**: no periods or spaces
 
 **north, south, east, west**: Do not capitalize directions _except_ when referring to specific regions (e.g., "the West")
+
+
+### Use of gender
+
+It is the policy of the Office of Natural Resource Revenue to make products and services as inclusive and accessible as possible  To that end, it is our policy to minimize the use of gendered pronouns, "he, she, his, hers, etc." in official communication products.
+
+Instead, gender neutral options are preferred.  Options include:
+* Gender neutral vocabulary options:
+* one
+* they
+* reporter/the reporter
+* mineral owner/the mineral owner
+* individual/the individual
+
 
 ### Company names
 
