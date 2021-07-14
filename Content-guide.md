@@ -109,7 +109,7 @@ For this behavior to work, the numbers cannot be separated by other elements. Th
   - Tricky cases include "Revenue from Natural Resources on Native American Land." (← This is Chicago style, while AP style would capitalize "From" in the title.)
 - Use sentence case for other titles, headings, and subheadings (`h2`–`h4`).
 - Unless starting a sentence, do not capitalize “the” before a proper noun. For example: the Department of the Interior.
-- Do not capitalize the words _federal_, _state_, _county_, or _borough_ unless part of a full proper name.
+- Do not capitalize the words _federal_, _tribe_, _tribal_, _state_, _county_, or _borough_ unless part of a full proper name.
 - In the phrase "individual Indian mineral owners," capitalize Indian because it is a proper noun, but do not capitalize the rest.
 - Capitalize the titles of taxes (e.g., Coal Excise Tax).
 
