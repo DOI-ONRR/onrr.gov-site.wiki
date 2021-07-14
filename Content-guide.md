@@ -251,13 +251,13 @@ _Avoid using footnotes if another pattern can be used to achieve the same or sim
 It is the policy of the Office of Natural Resource Revenue to make products and services as inclusive and accessible as possible  To that end, it is our policy to minimize the use of gendered pronouns, "he, she, his, hers, etc." in official communication products.
 
 Instead, gender neutral options are preferred.  Options include:
-* Gender neutral vocabulary options:
-* one
-* they
 * reporter/the reporter
 * mineral owner/the mineral owner
 * individual/the individual
-
+* the company
+* we
+* one
+* they
 
 ### Company names
 
