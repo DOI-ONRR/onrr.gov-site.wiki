@@ -112,8 +112,6 @@ For this behavior to work, the numbers cannot be separated by other elements. Th
 - Do not capitalize the words _federal_, _state_, _county_, or _borough_ unless part of a full proper name.
 - In the phrase "individual Indian mineral owners," capitalize Indian because it is a proper noun, but do not capitalize the rest.
 - Capitalize the titles of taxes (e.g., Coal Excise Tax).
-- “Indian country” (one word capitalized) is the term for the area over which the federal government and tribes exercise primary jurisdiction. It is a term with a distinct meaning in legal and policy contexts.
-- “Indian Country” (both words capitalized) is a broader term used to refer more generally to tribal governments, Native communities, cultures, and peoples.
 
 
 ### Footnotes
@@ -162,8 +160,9 @@ _Avoid using footnotes if another pattern can be used to achieve the same or sim
 
 **Native American**, not American Indian, Indian, or tribal (unless the latter specifically refers to a tribe)
 
-- 'Native American' does not substitute for 'Alaska Native'
+- 'Indian' has specific legal 
 - 'Native American' does not substitute in the case of proper names of agencies (e.g., Bureau of Indian Affairs), programs, reports, or legislation (e.g., Indian Tribal Energy Development and Self-Determination Act)
+- 'Native American' does not substitute for 'Alaska Native'
 - [H.R. 4238](https://www.congress.gov/bill/114th-congress/house-bill/4238/text) provides legal guidance on terms
 
 **Alaska Native**, not Alaskan Native
@@ -203,6 +202,10 @@ _Avoid using footnotes if another pattern can be used to achieve the same or sim
 **hardrock minerals**, not hard rock minerals
 
 **Independent Administrator**: include glossary link on first mention, and avoid using IA unless it's mentioned many times on one page
+
+**Indian country** (one word capitalized) is the term for the area over which the federal government and tribes exercise primary jurisdiction. It is a term with a distinct meaning in legal and policy contexts.
+
+**Indian Country** (both words capitalized) is a broader term used to refer more generally to tribal governments, Native communities, cultures, and peoples.
 
 **lease holder**, not lessee
 
