@@ -27,17 +27,16 @@
 
 ### Inclusive design principles 
 
-We want to ensure ONRR.gov is accessible and welcoming to everyone who wants to use it.  To that end, we...
+Not all corners of the internet are accessible to everyone, and we design inclusively to communicate to every single one of our users that they matter.  It says a lot to someone with deteriorating eyesight when you go out of your way to include them.
 
-visual ease of use
+But what is inclusive design?
 
-Screen readers
-Colorblind individuals
+Our approach to inclusive design is simple:
+**We want to ensure ONRR.gov is accessible and welcoming to everyone who wants to use it.**
+
+To that end, we plan, structure, and build our content with inclusivity in mind through the whole process.  Visual ease of use is one area of focus, so we design for colorblindness as well as the full spectrum of visual impairment.  We also design with reading level in mind.  We use the free [Hemingway Editor](https://hemingwayapp.com/) to check reading levels before publishing, and if text is above a tenth-grade reading level we simplify it.  We also design with a focus on gender inclusion and avoid generally avoid specifically gendered words and phrases.
 
 
-Reading level important because
-we use hemmingway to check it
-Goal is to have site reading level XYZ
 
 ### Accessibility
 
@@ -68,9 +67,9 @@ Goal is to have site reading level XYZ
 
 ### Alt text
 
-one
-two
-three
+Alt text adds a caption or description of a photo.  This helps to add context and detail, and is especially helpful for users who are blind.  Alt text is picked up by screen reading software and communicates the description of the image out loud.
+
+Writing alt text is inclusive design, so be sure to keep the purpose of your alt text in mind.  Alt text should be simple, informative and concise, but does not need to be short.  It is alright to allow up to six or even eight sentences to describe the contents of an image.
 
 
 ### Bulleted lists
