@@ -267,11 +267,6 @@ Instead, gender neutral options are preferred.  Options include:
 - ExxonMobil Corporation
 - Freeport-McMoRan Inc.
 
-## Writing for Search Engine Optimization
-
-- One
-- Two
-- Three
 
 ## Glossary terms
 
