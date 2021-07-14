@@ -160,7 +160,7 @@ _Avoid using footnotes if another pattern can be used to achieve the same or sim
 
 **Native American**, not American Indian, Indian, or tribal (unless the latter specifically refers to a tribe)
 
-- 'Indian' has specific legal 
+- 'Indian' is a term with a distinct meaning in legal and policy contexts 
 - 'Native American' does not substitute in the case of proper names of agencies (e.g., Bureau of Indian Affairs), programs, reports, or legislation (e.g., Indian Tribal Energy Development and Self-Determination Act)
 - 'Native American' does not substitute for 'Alaska Native'
 - [H.R. 4238](https://www.congress.gov/bill/114th-congress/house-bill/4238/text) provides legal guidance on terms
