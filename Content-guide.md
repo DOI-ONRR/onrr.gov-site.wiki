@@ -35,7 +35,9 @@ Our approach to inclusive design is simple:
 
 **We want to ensure ONRR.gov is accessible and welcoming to everyone who wants to use it.**
 
-To that end, we plan, structure, and build our content with inclusivity in mind through the whole process.  Visual ease of use is one area of focus, so we design for colorblindness as well as the full spectrum of visual impairment.  We also design with reading level in mind.  We use the free [Hemingway Editor](https://hemingwayapp.com/) to check reading levels before publishing, and if text is above a tenth-grade reading level we simplify it.  We also design with a focus on gender inclusion and avoid generally avoid specifically gendered words and phrases.
+To that end, we plan, structure, and build our content with inclusivity in mind through the whole process.  Visual ease of use is one area of focus, so we design for colorblindness as well as the full spectrum of visual impairment.
+
+We also design with reading level in mind.  We use the free [Hemingway Editor](https://hemingwayapp.com/) to check reading levels before publishing, and if text is above a tenth-grade reading level we simplify it.  Additionally, we design with a focus on gender inclusion and generally avoid specifically gendered words and phrases.
 
 
 
