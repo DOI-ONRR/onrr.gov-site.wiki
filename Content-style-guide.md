@@ -32,8 +32,9 @@
 
 ### Inclusive design principles 
 
-- One
-- Two
+We want to ensure ONRR.gov is accessible and welcoming to everyone who wants to use it.  To that end, we...
+
+Reading level
 
 ### Transparency
 
