@@ -1,11 +1,11 @@
 ## Table of contents
 - [Introduction](#introduction)
-    + [Content principles and applicable regulations](#content-principles-and-applicable-regulations)
     + [Inclusive design principles](#Inclusive-design-principles) 
     + [Transparency](#Transparency) 
 - [Style guidelines](#style-guidelines)
     + [Abbreviations and acronyms](#abbreviations-and-acronyms)
     + [Accessibility](#accessibility) 
+    + [Alt text](#alt-text)
     + [Bulleted lists](#bulleted-lists)
     + [Capitalization](#capitalization)
     + [Footnotes](#footnotes)
@@ -25,16 +25,21 @@
 ## Introduction 
 - This content guide builds on the [18F Content Guide](https://content-guide.18f.gov/).
 
-### Content principles and applicable regulations
-
-- One
-- Two
 
 ### Inclusive design principles 
 
 We want to ensure ONRR.gov is accessible and welcoming to everyone who wants to use it.  To that end, we...
 
-Reading level
+visual ease of use
+
+Screen readers
+Colorblind individuals
+
+
+Reading level important because
+we use hemmingway to check it
+Goal is to have site reading level XYZ
+
 
 ### Transparency
 
@@ -65,6 +70,13 @@ Reading level
 - Use [semantic markup](https://accessibility.18f.gov/headings/) to create tables, flowcharts, and other site content, even if the original is an image. Text in images isn't accessible and often requires extensive `alt` text to make accessible.
 - Use `alt` text for all images that convey meaningful information. `Alt` text can be omitted in cases where images or icons are visually decorative and provide no meaningful information to the user (in those cases, you should ask if the image or icon is worth using at all).
 - Try not to publish content in the form of PDF files if there's an alternative. The content in PDF documents is not predictably structured, since they can be generated from multiple source documents using various software. PDFs comprised of scanned pages are _not_ accessible, unless they have been processed with [text recognition](https://en.wikipedia.org/wiki/Optical_character_recognition).
+
+### Alt text
+
+one
+two
+three
+
 
 ### Bulleted lists
 
