@@ -125,7 +125,7 @@ To do this:
 * Text #2 is blue and bolded `#00008B`
 * Text #3 is dark green and italicized `#006400`
 
-We use blue and dark green for two reasons.  Firstly, there is sufficient contrast from black text to both blue and dark green for most people to see the difference.  Secondly, there are two types of colorblindness: red/green and blue/yellow.  Using green and blue prevents overlapping both types of colorblindness, and helps more people will access and understand the text.  
+We use blue and dark green for two reasons.  Firstly, there is sufficient contrast from black text to both blue and dark green for most people to see the difference.  Secondly, there are two types of colorblindness: red/green and blue/yellow.  Using green and blue prevents overlapping both types of colorblindness, and helps more people access and understand the text.  
 
 ### Footnotes
 
