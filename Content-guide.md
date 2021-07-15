@@ -58,7 +58,7 @@ We also design with reading level in mind.  We use the free [Hemingway Editor](h
 
 - For annual reports or frequently changing content, try to find landing pages instead of linking to a specific year's report
 
-- Content in the [How it works](https://revenuedata.doi.gov/how-it-works/) section of the site should be mostly static explanatory or contextual narrative. With few exceptions, the 'How it works' section should not contain content that requires routine manual updates. In some cases, it may make sense to place variables within the content that automatically pull in data, but those figures should be reviewed for accuracy when the site data is updated.
+- Content in the '[How it works](https://revenuedata.doi.gov/how-it-works/)' section of the site should be mostly static explanatory or contextual narrative. With few exceptions, the 'How it works' section should not contain content that requires routine manual updates. In some cases, it may make sense to place variables within the content that automatically pull in data, but those figures should be reviewed for accuracy when the site data is updated.
 
 ## Style guidelines 
 
