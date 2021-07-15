@@ -29,7 +29,7 @@ We generally follow the [Chicago Manual of Style](https://www.chicagomanualofsty
 
 ### Inclusive design principles 
 
-Not all corners of the internet are accessible to everyone, and we design inclusively to communicate to every single one of our users that they matter.  It says a lot to someone with deteriorating eyesight when you go out of your way to include them.
+Not all corners of the internet are accessible to everyone. We design inclusively to communicate to users that we want them to be able to use our services regardless of ability level.  It says a lot to someone with deteriorating eyesight when you go out of your way to include them.
 
 But what is inclusive design?
 
