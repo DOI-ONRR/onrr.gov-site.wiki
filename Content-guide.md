@@ -7,6 +7,7 @@
     + [Alt text](#alt-text)
     + [Bulleted lists](#bulleted-lists)
     + [Capitalization](#capitalization)
+    + [Differentiating text](#Differentiating text)
     + [Footnotes](#footnotes)
     + [Glossary items](#glossary-items)
     + [Hyperlinks](#hyperlinks)
@@ -121,8 +122,10 @@ On occasion, you will need to differentiate text within a paragraph.  One exampl
 
 To do this:
 * Text #1, the main text, is kept as regular text.  It is not bold or italic and is black in color.
-* Text #2 is blue and bolded
-* Text #3 is dark green and italicized    
+* Text #2 is blue and bolded `#00008B`
+* Text #3 is dark green and italicized `#006400`
+
+We use blue and dark green for two reasons.  Firstly, there is sufficient contrast from black text to both blue and dark green for most people to see the difference.  Secondly, there are two types of colorblindness: red/green and blue/yellow.  Using green and blue prevents overlapping both types of colorblindness, and helps more people will access and understand the text.  
 
 ### Footnotes
 
@@ -154,7 +157,7 @@ _Avoid using footnotes if another pattern can be used to achieve the same or sim
 
 ### Punctuation
 
-- Use the oxford comma.
+- Use the Oxford comma. The Oxford comma differentiates between items in a list and has legal application.  For example, "resources, lands and waters" has a different meaning than "resources, lands, and waters."
 - Avoid using ampersands and slashes. Only use an ampersand when it is part of a proper noun or official name.  
 - Add a single space after each period.
 - Punctuate imperative sentences (e.g., 'Help us improve this website.'), _unless_ the imperative sentence is a call-to-action link ('Learn more about this thing →'). Punctuation on imperative links can appear stylistically messy and be [perceived as unnecessarily demanding or rude](https://newrepublic.com/article/115726/period-our-simplest-punctuation-mark-has-become-sign-anger) by users.
