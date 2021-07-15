@@ -7,7 +7,7 @@
     + [Alt text](#alt-text)
     + [Bulleted lists](#bulleted-lists)
     + [Capitalization](#capitalization)
-    + [Differentiating text](#Differentiating text)
+    + [Differentiating text](#Differentiating-text)
     + [Footnotes](#footnotes)
     + [Glossary items](#glossary-items)
     + [Hyperlinks](#hyperlinks)
