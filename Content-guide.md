@@ -164,7 +164,7 @@ _Avoid using footnotes if another pattern can be used to achieve the same or sim
 
 ### Subscript and superscript
 
-- Use `<sub>` and `<sup>` tags for subscript and superscript when possible (e.g., **CO<sub>2</sub>**) _except_ when writing data documentation. In that case, represent the format the same way it's presented in the data (e.g., CO2).
+Use `<sub>` and `<sup>` tags for subscript and superscript when possible (e.g., **CO<sub>2</sub>**) _except_ when writing data documentation. In that case, represent the format the same way it's presented in the data (e.g., CO2).
 
 ## Language use
 
