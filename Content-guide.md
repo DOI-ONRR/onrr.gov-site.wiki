@@ -24,6 +24,7 @@
 
 ## Introduction 
 This content guide builds on the [18F Content Guide](https://content-guide.18f.gov/) and the [Conscious Style Guide](https://www.consciousstyleguide.com/).
+
 We generally follow the [Chicago Manual of Style](https://www.chicagomanualofstyle.org/book/ed17/frontmatter/toc.html).
 
 ### Inclusive design principles 
