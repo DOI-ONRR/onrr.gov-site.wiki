@@ -115,6 +115,14 @@ For this behavior to work, the numbers cannot be separated by other elements. Th
 - In the phrase "individual Indian mineral owners," capitalize Indian because it is a proper noun, but do not capitalize the rest.
 - Capitalize the titles of taxes (e.g., Coal Excise Tax).
 
+### Differentiating text
+
+On occasion, you will need to differentiate text within a paragraph.  One example of this is a bill's regular text, along with amendments and corrections (for example, the [updates to FOGRMA](https://www.onrr.gov/Laws_R_D/PubLaws/PL97451.htm)).
+
+To do this:
+* Text #1, the main text, is kept as regular text.  It is not bold or italic and is black in color.
+* Text #2 is blue and bolded
+* Text #3 is dark green and italicized    
 
 ### Footnotes
 
