@@ -18,7 +18,6 @@
     + [Specific words and phrases](#specific-words-and-phrases)
     + [Use of gender](#Use-of-gender)
     + [Company names](#company-names)
-- [Glossary terms in markdown](#glossary-terms)
 - [Processes and checklists](#processes-and-checklists)
 - [Additional resources](#additional-resources) 
 
@@ -281,36 +280,6 @@ To that end, it is our policy to minimize the use of gendered pronouns, "he, she
 - ExxonMobil Corporation
 - Freeport-McMoRan Inc.
 
-
-## Glossary terms
-
-### Glossary terms in GatsbyJS
-
-Definitions are stored in `src/data/terms.yml`.
-
-To reference a glossary term in markdown, use this format: 
-
-`<glossary-term>term</glossary-term>`
-
-If your referenced term in your markdown file is a variation of the term in `terms.yml` (for example, "bonuses" versus "bonus"), and you still want to reference the glossary definition, you can call the `term.key`:
-
-`<glossary-term term.key="term">variation of term</glossary-term>`
-
-#### Notes on the glossary in GatsbyJS
-`GlossaryTerm` is a React component, located in `src/components/utils/glossary-term.js`. The glossary's state is managed in a separate component, located at `src/components/utils/Glossary.js`.
-
-In order for React components to be used in markdown, they must be included in `hast-react-renderer.js` utility. This utility is located at `src/js/hast-react-renderer.js`.
-
-### Glossary terms in Jekyll
-
-Definitions are stored in `/_data/terms.yml`.
-
-There are 4 different variations of the markdown syntax that connects a word or phrase to the glossary:
-
-- If displayed text exactly matches the glossary term: `{{ "text" | term }}`
-- If displayed text differs from the glossary term: `{{ "text" | term:"different text" }}`
-- If displayed text exactly matches the glossary term AND is followed by punctuation: `{{ "text" | term_end }}.` (this corrects the spacing so there isn't a strange gap)
-- If displayed text differs from the glossary term AND is followed by punctuation: `{{ "text" | term_end:"different text" }}.`
 
 ## Processes and checklists
 
