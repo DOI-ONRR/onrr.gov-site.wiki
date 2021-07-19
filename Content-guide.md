@@ -172,13 +172,6 @@ Use `<sub>` and `<sup>` tags for subscript and superscript when possible (e.g., 
 ### Specific words and phrases
 
 
-**Native American**, not American Indian, Indian, or tribal (unless the latter specifically refers to a tribe)
-
-- 'Indian' is a term with a distinct meaning in legal and policy contexts.  When referring to groups of people, Native American or Indigenous People is preferred.
-- 'Native American' does not substitute in the case of proper names of agencies (e.g., Bureau of Indian Affairs), programs, reports, or legislation (e.g., Indian Tribal Energy Development and Self-Determination Act).
-- 'Native American' does not substitute for 'Alaska Native' or 'Native Hawaiian'.
-- [H.R. 4238](https://www.congress.gov/bill/114th-congress/house-bill/4238/text) provides legal guidance on terms.
-
 **Alaska Native**, not Alaskan Native
 
 **Congress** and U.S. Congress, capitalize when used as a proper noun, do not capitalize "congressional"
@@ -226,6 +219,10 @@ Use `<sub>` and `<sup>` tags for subscript and superscript when possible (e.g., 
 **Margin of Variance**
 
 **Multi-Stakeholder Group** (MSG): always spell out on first use
+
+
+**Native American**, not American Indian, Indian, or tribal (unless the latter specifically refers to a tribe)
+- [H.R. 4238](https://www.congress.gov/bill/114th-congress/house-bill/4238/text) provides legal guidance on terms.
 
 **natural resource**, not resource, sector, or extractive
 
