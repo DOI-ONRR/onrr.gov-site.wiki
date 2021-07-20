@@ -53,11 +53,6 @@ We also design with reading level in mind.  We use the free [Hemingway Editor](h
 - Use `alt` text for all images that convey meaningful information. `Alt` text can be omitted in cases where images or icons are visually decorative and provide no meaningful information to the user (in those cases, you should ask if the image or icon is worth using at all).
 - Try not to publish content in the form of PDF files if there's an alternative. The content in PDF documents is not predictably structured, since they can be generated from multiple source documents using various software. PDF's comprised of scanned pages are _not_ accessible, unless they have been processed with [text recognition](https://en.wikipedia.org/wiki/Optical_character_recognition).
 
-## General rules 
-- Avoid duplication. If another government agency or part of the NRRD site already has the information, link to it directly.
-
-- For annual reports or frequently changing content, try to find landing pages instead of linking to a specific year's report
-
 
 
 ### Plain Language
