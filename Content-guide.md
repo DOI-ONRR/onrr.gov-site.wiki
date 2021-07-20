@@ -5,6 +5,7 @@
 - [Style guidelines](#style-guidelines)
     + [Abbreviations and acronyms](#abbreviations-and-acronyms)
     + [Alt text](#alt-text)
+    + [Active voice](#active-voice)
     + [Bulleted lists](#bulleted-lists)
     + [Capitalization](#capitalization)
     + [Differentiating text](#Differentiating-text)
@@ -57,7 +58,25 @@ We also design with reading level in mind.  We use the free [Hemingway Editor](h
 
 - For annual reports or frequently changing content, try to find landing pages instead of linking to a specific year's report
 
-- Content in the '[How it works](https://revenuedata.doi.gov/how-it-works/)' section of the site should be mostly static explanatory or contextual narrative. With few exceptions, the 'How it works' section should not contain content that requires routine manual updates. In some cases, it may make sense to place variables within the content that automatically pull in data, but those figures should be reviewed for accuracy when the site data is updated.
+
+
+### Plain Language
+ - A core part of accessibility is plain language.  We follow the [federal plain language guidelines](https://www.plainlanguage.gov/guidelines/), some of which are listed below.  Take some time to read through the guidelines, and keep them in mind as you write.
+
+ -  Write for your audience. The first rule of plain language is: write for your audience. Use language your audience understands and feels comfortable with.  Know the expertise and interest of your average reader, and write to that person.  We aim for a grade ten reading level on revenuedata.doi.gov.
+
+ - Organize the information. Organization is key. Start by stating your purpose and the bottom line. Lay things out in a logical order. Use lists for visual clarity.  Put the most important information at the beginning and include background information (when necessary) toward the end.
+
+ - Choose your words carefully. Words matter. They are the most basic building blocks of written and spoken communication. Don’t complicate things by using jargon, technical terms, or abbreviations without a full title. Choose your words carefully and be consistent in your writing style.
+
+Word choice is an important part of communicating clearly. While there is generally no problem with being expressive, most federal writing has no place for literary flair. People do not curl up in front of the fire with a federal regulation to have a relaxing read.  Keep your words short and your writing simple and familiar.
+
+ - Be concise.
+ 
+ - Keep it conversational. Verbs are the fuel of writing. They give your sentences power and direction. They enliven your writing and make it more interesting. Verbs tell your audience what to do. Make sure it’s clear who does what.
+
+ - Design for reading. We want our writing to help people get information, comply with requirements, and conduct research with the least possible burden. Dense, cluttered writing deters people from taking the time to read.
+
 
 ## Style guidelines 
 
@@ -68,6 +87,20 @@ We also design with reading level in mind.  We use the free [Hemingway Editor](h
 - Do not include the definite article ("the") in front of abbreviated government agencies (use _DOI_, not _the DOI_).
 - Try to limit the use of acronyms, especially several in a row. If you are writing in the voice of an agency or bureau – and the origin of that voice is obvious to users – write 'we' instead of the distant and formal acronym.
 
+
+### Active voice
+
+Active voice makes it clear who is supposed to do what. It eliminates ambiguity about responsibilities. Passive voice obscures who is responsible for what and is one of the biggest problems with government writing. Don’t confuse passive voice with past tense.
+
+In an active sentence, the person or agency that’s acting is the subject of the sentence. In a passive sentence, the person or item that is acted upon is the subject of the sentence. Passive sentences often do not identify who is performing the action.
+
+| Active voice     | Passive voice |
+| ----------- | ----------- |
+| The company polluted the lake.	    | The lake was polluted by the company.	       |
+| The House Rules Committee recommended new regulations.   | New regulations were recommended.        |
+| Our state office must approve your permit.     | The permit must be approved by the agency’s state office.       |
+
+More than any other writing technique, using active voice and specifying who is performing an action will change the character of your writing.
 
 ### Alt text
 
