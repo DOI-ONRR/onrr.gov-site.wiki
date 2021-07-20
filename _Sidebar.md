@@ -25,7 +25,7 @@
 * [User research plans & findings](https://github.com/ONRR/research/tree/master/onnr-dot-gov-research)
 
 #### Writing & content management
-* [Content style guide](Content-style-guide)
+* [Content style guide](Content-guide)
 * [Content review process](Content-review-process)
 * [Accessibility](Accessibility)
 
