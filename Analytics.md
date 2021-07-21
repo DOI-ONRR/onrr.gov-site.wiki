@@ -160,6 +160,7 @@ Oct 2018|Unavailable|
 ## Referrers
 | Month | Referrer | Sessions | 
 | :----- | :---------------- | :-------- |
+| Jun 2021 |Direct<br>Google<br>Bing|11,541<br>4,486<br>2,528| 
 | May 2021 |Direct<br>Google<br>Bing|10,642<br>4,151<br>2,248| 
 | Apr 2021 |Direct<br>Google<br>Bing|10,372<br>4,607<br>2,178| 
 | Mar 2021 |Direct<br>Google<br>Bing|13,050<br>4,959<br>2,525| 
