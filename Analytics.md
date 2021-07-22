@@ -323,7 +323,7 @@ Percentages are percentages of total sessions.  Browsers used by 10% or more of 
 ## Outbound Links
 | Month | Top Links | Count | 
 | :----- | :--------------------- | :--------- | 
-| Jun 2021|[eCommerce](onrrreporting.onrr.gov)<br>[WebCenter Portal](portal.onrr.gov)<br>[NRRD Portal](revenuedata.doi.gov) |1,266<br>808<br>97|
+| Jun 2021|[eCommerce](onrrreporting.onrr.gov)<br>[WebCenter Portal](portal.onrr.gov)<br>[NRRD Portal](revenuedata.doi.gov) |6,867<br>3,600<br>506|
 | May 2021|[eCommerce](onrrreporting.onrr.gov)<br>[WebCenter Portal](portal.onrr.gov)<br>[NRRD Portal](revenuedata.doi.gov) |5,967<br>3,112<br>443|
 | Apr 2021|[eCommerce](onrrreporting.onrr.gov)<br>[WebCenter Portal](portal.onrr.gov)<br>[NRRD Portal](revenuedata.doi.gov) |5,592<br>2,691<br>487|
 | Mar 2021|[eCommerce](onrrreporting.onrr.gov)<br>[WebCenter Portal](portal.onrr.gov)<br>[Data Warehouse](dwportal.onrr.gov) |7,288<br>3,134<br>634|
