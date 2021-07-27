@@ -248,6 +248,7 @@ Use `<sub>` and `<sup>` tags for subscript and superscript when possible (e.g., 
 
 **Native American**, not American Indian, Indian, or tribal (unless the latter specifically refers to a tribe)
 - [H.R. 4238](https://www.congress.gov/bill/114th-congress/house-bill/4238/text) provides legal guidance on terms.
+- Indian is a term with specific legal and policy meanings.  ONRR.gov uses the term Indian to refer to specific policies and regulations, but prefers  Native American, Native Hawaiian, Native Alaskan or Indigenous People when writing about people.
 
 **natural resource**, not resource, sector, or extractive
 
