@@ -235,10 +235,6 @@ Use `<sub>` and `<sup>` tags for subscript and superscript when possible (e.g., 
 
 **Independent Administrator**: include glossary link on first mention, and avoid using IA unless it's mentioned many times on one page
 
-**Indian country** (one word capitalized) is the term for the area over which the federal government and tribes exercise primary jurisdiction. It is a term with a distinct meaning in legal and policy contexts.
-
-**Indian Country** (both words capitalized) is a broader term used to refer more generally to tribal governments, Native communities, cultures, and peoples.
-
 **lease holder**, not lessee
 
 **Margin of Variance**
