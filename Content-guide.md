@@ -235,7 +235,7 @@ Use `<sub>` and `<sup>` tags for subscript and superscript when possible (e.g., 
 
 **Independent Administrator**: include glossary link on first mention, and avoid using IA unless it's mentioned many times on one page
 
-** Indian is a term with specific legal and policy meanings.  ONRR.gov uses the term Indian to refer to specific policies, regulations, committees, etc. 
+**Indian** is a term with specific legal and policy meanings.  ONRR.gov uses the term Indian to refer to specific policies, regulations, committees, etc. 
 
 **lease holder**, not lessee
 
