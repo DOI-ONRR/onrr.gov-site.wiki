@@ -46,7 +46,7 @@ We make the requested changes in the development site first. We then notify the 
 
 ### Uploading Indian Major Portion Gas monthly prices
 1. A MSA team member will create an issue in GitHub requesting that we add in the new months Indian Major Portion Gas prices on ONRR.gov
-1. Copy prices for the most recent month from the  shared spreadsheet from the IndianMajorPortionGas tab:
+1. Copy prices for the most recent month from the shared spreadsheet from the IndianMajorPortionGas tab:
    * Note: you may need to request access to the document if this is your first time updating the prices. Maroya will provide access and the link to the spreadsheet.
 1. Navigate to Y(iondeniisp01):\assets and open up the “IndianMajorPortionGasPrices” excel file
 1. Paste the prices copied from the shared spreadsheet in step 2 into the “IndianMajorPortionGasPrices” spreadsheet in step 3.
@@ -63,7 +63,7 @@ We make the requested changes in the development site first. We then notify the 
 
 ### Uploading Indian Oil Index Based Major Portion (IBMP) monthly prices
 1. A MSA team member will create an issue in GitHub requesting that we add in the new months IBMP prices on ONRR.gov
-1. Copy prices for the most recent month from the following shared spreadsheet from the IBMP tab:
+1. Copy prices for the most recent month from the shared spreadsheet from the IBMP tab:
    * Note: you may need to request access to the document if this is your first time updating the prices. Maroya will provide access and the link to the spreadsheet.
 1. Navigate to Y(iondeniisp01):\assets and open up the “IBMP” excel file
 1. Paste the prices copied from the shared spreadsheet in step 2 into the “IBMP” spreadsheet in step 3.
