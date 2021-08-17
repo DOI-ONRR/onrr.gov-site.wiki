@@ -8,6 +8,7 @@ Note: Starting in February 2020, Google Analytics dropped the ability to track s
 
 **Month**|**Total Page Views**|**Total Sessions**|**Total Users**|**Industry**|**DOI Users**|**Other Companies**|**State and County**|**Academics**|**Other Federal Gov**|**Media Companies**|**Congressional**|**NGOs**
 :-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:
+Jul 2021|30,372|18,016|9,349|||||||||
 Jun 2021|34,252|19,449|9,566|||||||||
 May 2021|31,223|18,080|9,084|||||||||
 Apr 2021|32,744|18,202|8,482|||||||||
@@ -84,6 +85,7 @@ Oct 2018|Unavailable|
 ## Landing Pages 
 | Month | Top Landing Pages | Sessions | 
 | :----- | :---------------- | :-------- | 
+| July 2021| [Homepage](onrr.gov/) <br> [News Releases](https://www.onrr.gov/about/newsreleases.htm) <br> [NYMEX](onrr.gov/valuation/nymex.htm) |9,743<br>2,729<br>1,069|
 | June 2021| [Homepage](onrr.gov/) <br> [News Releases](https://www.onrr.gov/about/newsreleases.htm) <br> [NYMEX](onrr.gov/valuation/nymex.htm) |10,947<br>1,906<br>950|
 | May 2021| [Homepage](onrr.gov/) <br> [News Releases](https://www.onrr.gov/about/newsreleases.htm) <br> [NYMEX](onrr.gov/valuation/nymex.htm) |9,812<br>1,175<br>1,001|
 | April 2021| [Homepage](onrr.gov/) <br> [News Releases](https://www.onrr.gov/about/newsreleases.htm) <br> [NYMEX](onrr.gov/valuation/nymex.htm) |10,221<br>1,741<br>1,421|
@@ -123,6 +125,7 @@ Oct 2018|Unavailable|
 ## Most Viewed Pages 
 | Month | Top Pages | Pageviews| 
 | :----- | :---------------- | :-------- | 
+| July 2021|[Homepage](onrr.gov/) <br>[News Releases](https://www.onrr.gov/about/newsreleases.htm) <br>[Royalty Reporting](onrr.gov/reportpay/royalty-reporting.htm)   |11,482<br>2,217<br>1,757|
 | June 2021|[Homepage](onrr.gov/) <br>[News Releases](https://www.onrr.gov/about/newsreleases.htm) <br>[Royalty Reporting](onrr.gov/reportpay/royalty-reporting.htm)   |13,060<br>2,151<br>1,943|
 | May 2021|[Homepage](onrr.gov/) <br>[News Releases](https://www.onrr.gov/about/newsreleases.htm) <br>[Royalty Reporting](onrr.gov/reportpay/royalty-reporting.htm)   |11,671<br>2,230<br>1,842|
 | April 2021|[Homepage](onrr.gov/) <br> [NYMEX](onrr.gov/valuation/nymex.htm)<br>[News Releases](https://www.onrr.gov/about/newsreleases.htm)   |12,163<br>2,100<br>1,797|
@@ -162,6 +165,7 @@ Oct 2018|Unavailable|
 ## Referrers
 | Month | Referrer | Sessions | 
 | :----- | :---------------- | :-------- |
+| Jul 2021 |Direct<br>Google<br>Bing|10,379<br>4,139<br>2,536|
 | Jun 2021 |Direct<br>Google<br>Bing|11,541<br>4,486<br>2,528| 
 | May 2021 |Direct<br>Google<br>Bing|10,642<br>4,151<br>2,248| 
 | Apr 2021 |Direct<br>Google<br>Bing|10,372<br>4,607<br>2,178| 
@@ -203,6 +207,7 @@ Oct 2018|Unavailable|
 Percentage of users.
 | Month | Desktop | Tablet | Mobile | 
 | :----- | :------- | :------ | :------ |
+| Jul 2021| 91.24% | 3.94% | 4.82% |
 | Jun 2021| 91.07% | 5.03% | 3.90% | 
 | May 2021| 90.08% | 4.14% | 5.78% | 
 | Apr 2021| 90.83% | 4.33% | 4.84% | 
@@ -245,6 +250,7 @@ Percentages are percentages of total sessions.  Browsers used by 10% or more of 
 
 | Month | Desktop Browsers | Mobile Browsers | Tablet Browsers |
 | :---- | :--------------- | :-------------- | :-------------- | 
+| July 2021 |**Chrome (52.62%)** <br> **Internet Explorer (24.82%)** <br>**Edge (13.02%)**<br>Safari (2.78%)<br>Firefox (2.11%)| Safari (1.88%)<br>Chrome (1.19%)  | Internet Explorer (5.54%) |
 | June 2021 |**Chrome (49.63%)** <br> **Internet Explorer (24.86%)** <br>**Edge (12.67%)**<br>Firefox (2.04%)<br>Safari (.94%)| Safari (1.88%)<br>Chrome (1.19%)  | Internet Explorer (5.54%) |
 | May 2021 |**Chrome (51.69%)** <br> **Internet Explorer (30.39%)** <br>**Edge (11.42%)**<br>Safari (2.99%)<br>Firefox (2.06%)| Safari (1.82%)<br>Chrome (1.19%)  | Internet Explorer (6.07%) |
 | Apr 2021 |**Chrome (50.29%)** <br> **Internet Explorer (24.08%)** <br>**Edge (11.42%)**<br>Firefox (2.05%)<br>Safari (1.08%)| Safari (1.82%)<br>Chrome (1.19%)  | Internet Explorer (6.07%) |
@@ -363,6 +369,7 @@ Percentages are percentages of total sessions.  Browsers used by 10% or more of 
 ## Site Searches
 | Month | Total Unique Searches | Top Terms | 
 | :----- | :--------------------- | :--------- | 
+| Jul 2021|1,764|unbundling(35), emarf(30), ecommerce(19)|
 | Jun 2021|1,764|emarf(20), ecommerce(17), unbundling(17)|
 | May 2021|1,764|emarf(36), unbundling(26), 4444(17)|
 | Apr 2021|1,754|emarf(35), unbundling(25), 4444(17)|
