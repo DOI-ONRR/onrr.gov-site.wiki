@@ -297,6 +297,7 @@ Percentages are percentages of total sessions.  Browsers used by 10% or more of 
 ## Downloads
 | Month | Top Files | Downloads | 
 | :----- | :--------------------- | :--------- | 
+| Aug 2021|[Active Leases](https://www.onrr.gov/ReportPay/PDFDocs/ALwState.xlsx)<br>[August 2021 Lease Agreements](https://www.onrr.gov/reportpay/PDFDocs/August.2021.Lease.Agreement.XREF.txt)<br>[Cross Referenced Lease and Agreement Numbers](https://www.onrr.gov/reportpay/PDFDocs/CRLNumber.xlsx)<br>|312<br>185<br>178|
 | Jul 2021|[Active Leases](https://www.onrr.gov/ReportPay/PDFDocs/ALwState.xlsx)<br>[Cross Referenced Lease and Agreement Numbers](https://www.onrr.gov/reportpay/PDFDocs/CRLNumber.xlsx)<br>[Active Leases by State](https://www.onrr.gov/reportpay/PDFDocs/saaname.xlsx)|322<br>146<br>119| 
 | Jun 2021|[Active Leases](https://www.onrr.gov/ReportPay/PDFDocs/ALwState.xlsx)<br>[Cross Referenced Lease and Agreement Numbers](https://www.onrr.gov/reportpay/PDFDocs/CRLNumber.xlsx)<br>[Active Leases by State](https://www.onrr.gov/reportpay/PDFDocs/saaname.xlsx)|322<br>209<br>162| 
 | May 2021|[Active Leases](https://www.onrr.gov/ReportPay/PDFDocs/ALwState.xlsx)<br>[Onshore Production Contacts](https://www.onrr.gov/reportpay/PDFDocs/OnshoreProductionContacts.pdf)<br>[2014](https://www.onrr.gov/reportpay/PDFDocs/2014.pdf)|218<br>107<br>104| 
