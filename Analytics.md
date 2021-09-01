@@ -48,6 +48,7 @@ Oct 2018|33,620|17,562|7,212|481|965|148|118|115|66|12|24|6
 ## Monthly Dashboard Report
 **Month**|**Report**|
 :-----:|:-----:|
+Aug 2021|[Aug 2021 Dashboard](https://github.com/ONRR/research/blob/master/onnr-dot-gov-research/analytics/FY21/onrr.gov_2021_08.pdf)|
 Jul 2021|[Jul 2021 Dashboard](https://github.com/ONRR/research/blob/master/onnr-dot-gov-research/analytics/FY21/onrr.gov_2021_07.pdf)|
 Jun 2021|[Jun 2021 Dashboard](https://github.com/ONRR/research/blob/master/onnr-dot-gov-research/analytics/FY21/onrr.gov_2021_06.pdf)|
 May 2021|[May 2021 Dashboard](https://github.com/ONRR/research/blob/master/onnr-dot-gov-research/analytics/FY21/onrr.gov_2021_05.pdf)|
