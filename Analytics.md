@@ -87,6 +87,7 @@ Oct 2018|Unavailable|
 ## Landing Pages 
 | Month | Top Landing Pages | Sessions | 
 | :----- | :---------------- | :-------- | 
+| August 2021| [Homepage](onrr.gov/) <br> [News Releases](https://www.onrr.gov/about/newsreleases.htm) <br> [NYMEX](onrr.gov/valuation/nymex.htm) |10,318<br>2,131<br>1,199|
 | July 2021| [Homepage](onrr.gov/) <br> [News Releases](https://www.onrr.gov/about/newsreleases.htm) <br> [NYMEX](onrr.gov/valuation/nymex.htm) |9,743<br>2,729<br>1,069|
 | June 2021| [Homepage](onrr.gov/) <br> [News Releases](https://www.onrr.gov/about/newsreleases.htm) <br> [NYMEX](onrr.gov/valuation/nymex.htm) |10,947<br>1,906<br>950|
 | May 2021| [Homepage](onrr.gov/) <br> [News Releases](https://www.onrr.gov/about/newsreleases.htm) <br> [NYMEX](onrr.gov/valuation/nymex.htm) |9,812<br>1,175<br>1,001|
