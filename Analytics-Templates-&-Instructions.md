@@ -50,3 +50,4 @@ This one's not in a report.  Add the [ONRR.gov Users Segment](https://analytics.
 
 ## Site Searches
 Data is available from search.gov. https://search.usa.gov/login, which you have to have an account for.
+For total searches, login to search.gov and go Analytics -> set month -> generate report
