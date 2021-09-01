@@ -128,6 +128,7 @@ Oct 2018|Unavailable|
 ## Most Viewed Pages 
 | Month | Top Pages | Pageviews| 
 | :----- | :---------------- | :-------- | 
+| August 2021|[Homepage](onrr.gov/) <br>[Royalty Reporting](onrr.gov/reportpay/royalty-reporting.htm)<br>[News Releases](https://www.onrr.gov/about/newsreleases.htm) <br> [NYMEX](onrr.gov/valuation/nymex.htm)   |12,057<br>1,747<br>1,478|
 | July 2021|[Homepage](onrr.gov/) <br>[News Releases](https://www.onrr.gov/about/newsreleases.htm) <br>[Royalty Reporting](onrr.gov/reportpay/royalty-reporting.htm)   |11,482<br>2,217<br>1,757|
 | June 2021|[Homepage](onrr.gov/) <br>[News Releases](https://www.onrr.gov/about/newsreleases.htm) <br>[Royalty Reporting](onrr.gov/reportpay/royalty-reporting.htm)   |13,060<br>2,151<br>1,943|
 | May 2021|[Homepage](onrr.gov/) <br>[News Releases](https://www.onrr.gov/about/newsreleases.htm) <br>[Royalty Reporting](onrr.gov/reportpay/royalty-reporting.htm)   |11,671<br>2,230<br>1,842|
