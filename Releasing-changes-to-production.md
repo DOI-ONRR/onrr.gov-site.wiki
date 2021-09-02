@@ -13,6 +13,7 @@ We make the requested changes in the development site first. We then notify the 
    * calendar month average, 
    * NYMEX roll, and
    * the name of the excel file in steps1-3
+   * NOTE: this information is in the "Monthly Summary" tab of the “NYMEXMMYY” excel
 1. Once this data is added to the “NYMEX” excel, save and close the document
 1. Check the dev site to make sure the most recent month is updated
 1. Once verifying that the dev site is updated, send the following link to the MSA team member for review.  http://2017onrr/valuation/NYMEX.htm
