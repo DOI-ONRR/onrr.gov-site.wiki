@@ -89,7 +89,7 @@ Once approved, copy and paste the file to the same location on the Z drive.  Onc
 
 - [ ] 6. Save file in the Y drive 
 
-- [ ] 7. Get approval from the requestor to push to the live site 
+- [ ] 7. Get approval from the requestor to push to the live site. **Do not push live unless you have verbal or written confirmation that everything on the dev site is accurate and there's no additional changes needed.**
 
 - [ ] 8. If changes are effective, copy and paste the Y file over the file of the same name and location in the Z drive 
 
@@ -137,7 +137,7 @@ If you are unfamiliar with what links are made of or would like to learn more ab
 
 - [ ] 7. Confirm changes in Y drive on Dev site
 
-- [ ] 8. Send the requestor a link to the dev site changes and request their approval
+- [ ] 8. Send the requestor a link to the dev site changes and request their approval. **Do not push live unless you have verbal or written confirmation that everything on the dev site is accurate and there's no additional changes needed.**
 
 - [ ] 9. If approved, save the Y file over the file of the same name and location in the Z drive
 
@@ -185,7 +185,7 @@ If you are struggling with commenting out, doing some [HTML trainings](#abcd) is
 
 - [ ] 7. If commenting out links or links to documents, update the Content Audit tab to reflect the change.
 
-- [ ] 8. Send the requestor a link to the dev site changes and request their approval 
+- [ ] 8. Send the requestor a link to the dev site changes and request their approval. **Do not push live unless you have verbal or written confirmation that everything on the dev site is accurate and there's no additional changes needed.**
 
 - [ ] 9. If approved, save the Y file over the file of the same name and location in the Z drive 
 
