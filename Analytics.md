@@ -353,6 +353,7 @@ Percentages are percentages of total sessions.  Browsers used by 10% or more of 
 ## Outbound Links
 | Month | Top Links | Count | 
 | :----- | :--------------------- | :--------- | 
+| **FY 2021 Totals**|[eCommerce](onrrreporting.onrr.gov)<br>[Data Warehouse](portal.onrr.gov)<br>[NRRD Portal](revenuedata.doi.gov) |76,840<br>22,505<br>14,147|
 | Sep 2021|[eCommerce](onrrreporting.onrr.gov)<br>[WebCenter Portal](portal.onrr.gov)<br>[NRRD Portal](revenuedata.doi.gov) |6,005<br>3,147<br>433|
 | Aug 2021|[eCommerce](onrrreporting.onrr.gov)<br>[WebCenter Portal](portal.onrr.gov)<br>[NRRD Portal](revenuedata.doi.gov) |6,459<br>3,495<br>432|
 | Jul 2021|[eCommerce](onrrreporting.onrr.gov)<br>[WebCenter Portal](portal.onrr.gov)<br>[NRRD Portal](revenuedata.doi.gov) |6,182<br>3,326<br>465|
@@ -365,7 +366,7 @@ Percentages are percentages of total sessions.  Browsers used by 10% or more of 
 | Dec 2020|[eCommerce](onrrreporting.onrr.gov)<br>[Data Warehouse](dwportal.onrr.gov)<br>[NRRD Portal](revenuedata.doi.gov) |6,961<br>2,803<br>373|
 | Nov 2020|[eCommerce](onrrreporting.onrr.gov)<br>[Data Warehouse](dwportal.onrr.gov)<br>[NRRD Portal](revenuedata.doi.gov) |6,145<br>2,577<br>341|
 | Oct 2020|[eCommerce](onrrreporting.onrr.gov)<br>[Data Warehouse](dwportal.onrr.gov)<br>[NRRD Portal](revenuedata.doi.gov) |6,882<br>2,948<br>399|
-| *FY 2020 Totals**|[eCommerce](onrrreporting.onrr.gov)<br>[Data Warehouse](dwportal.onrr.gov)<br>[NRRD Portal](revenuedata.doi.gov) |90,689<br>35,011<br>4,188|
+| **FY 2020 Totals**|[eCommerce](onrrreporting.onrr.gov)<br>[Data Warehouse](dwportal.onrr.gov)<br>[NRRD Portal](revenuedata.doi.gov) |90,689<br>35,011<br>4,188|
 | Sep 2020|[eCommerce](onrrreporting.onrr.gov)<br>[Data Warehouse](dwportal.onrr.gov)<br>[NRRD Portal](revenuedata.doi.gov) |7,557<br>2,956<br>357|
 | Aug 2020|[eCommerce](onrrreporting.onrr.gov)<br>[Data Warehouse](dwportal.onrr.gov)<br>[NRRD Portal](revenuedata.doi.gov) |9,525<br>4,085<br>394|
 | Jul 2020|[eCommerce](onrrreporting.onrr.gov)<br>[Data Warehouse](dwportal.onrr.gov)<br>[NRRD Portal](revenuedata.doi.gov) |8,008<br>2,839<br>339| 
