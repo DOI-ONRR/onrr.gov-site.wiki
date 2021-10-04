@@ -50,6 +50,7 @@ Oct 2018|33,620|17,562|7,212|481|965|148|118|115|66|12|24|6
 ## Monthly Dashboard Report
 **Month**|**Report**|
 :-----:|:-----:|
+Sep 2021|[Sep 2021 Dashboard](https://github.com/ONRR/research/blob/master/onnr-dot-gov-research/analytics/FY21/onrr.gov_2021_09.pdf)|
 Aug 2021|[Aug 2021 Dashboard](https://github.com/ONRR/research/blob/master/onnr-dot-gov-research/analytics/FY21/onrr.gov_2021_08.pdf)|
 Jul 2021|[Jul 2021 Dashboard](https://github.com/ONRR/research/blob/master/onnr-dot-gov-research/analytics/FY21/onrr.gov_2021_07.pdf)|
 Jun 2021|[Jun 2021 Dashboard](https://github.com/ONRR/research/blob/master/onnr-dot-gov-research/analytics/FY21/onrr.gov_2021_06.pdf)|
@@ -89,6 +90,7 @@ Oct 2018|Unavailable|
 ## Landing Pages 
 | Month | Top Landing Pages | Sessions | 
 | :----- | :---------------- | :-------- | 
+| September 2021| [Homepage](onrr.gov/) <br> [News Releases](https://www.onrr.gov/about/newsreleases.htm) <br> [NYMEX](onrr.gov/valuation/nymex.htm) |9,725<br>1,642<br>969|
 | August 2021| [Homepage](onrr.gov/) <br> [News Releases](https://www.onrr.gov/about/newsreleases.htm) <br> [NYMEX](onrr.gov/valuation/nymex.htm) |10,318<br>2,131<br>1,199|
 | July 2021| [Homepage](onrr.gov/) <br> [News Releases](https://www.onrr.gov/about/newsreleases.htm) <br> [NYMEX](onrr.gov/valuation/nymex.htm) |9,743<br>2,729<br>1,069|
 | June 2021| [Homepage](onrr.gov/) <br> [News Releases](https://www.onrr.gov/about/newsreleases.htm) <br> [NYMEX](onrr.gov/valuation/nymex.htm) |10,947<br>1,906<br>950|
@@ -261,6 +263,7 @@ Percentages are percentages of total sessions.  Browsers used by 10% or more of 
 
 | Month | Desktop Browsers | Mobile Browsers | Tablet Browsers |
 | :---- | :--------------- | :-------------- | :-------------- | 
+| Sep 2021 |**Chrome (48.41%)** <br> **Internet Explorer (22.14%)** <br>**Edge (16.36%)**<br>Firefox (1.93%)| Safari (2.55%)<br>Chrome (1.36%)  | Internet Explorer (5.09%) |
 | Aug 2021 |**Chrome (49.91%)** <br> **Internet Explorer (22.81%)** <br>**Edge (15.06%)**<br>Firefox (1.67%)| Safari (2.06%)<br>Chrome (1.23%)  | Internet Explorer (5.42%) |
 | Jul 2021 |**Chrome (51.28%)** <br> **Internet Explorer (23.15%)** <br>**Edge (13.02%)**<br>Firefox (2.09%)| Safari (1.88%)<br>Chrome (1.24%)  | Internet Explorer (5.29%) |
 | Jun 2021 |**Chrome (49.63%)** <br> **Internet Explorer (24.86%)** <br>**Edge (12.67%)**<br>Firefox (2.04%)<br>Safari (.94%)| Safari (1.88%)<br>Chrome (1.19%)  | Internet Explorer (5.54%) |
