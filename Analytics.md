@@ -8,6 +8,7 @@ Note: Starting in February 2020, Google Analytics dropped the ability to track s
 
 **Month**|**Total Page Views**|**Total Sessions**|**Total Users**|**Industry**|**DOI Users**|**Other Companies**|**State and County**|**Academics**|**Other Federal Gov**|**Media Companies**|**Congressional**|**NGOs**
 :-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:
+**FY 2021 Totals**|**0000**|**0000**|**0000**|||||||||
 Sep 2021|29,456|16,927|8,035|||||||||
 Aug 2021|29,277|16,696|7,296|||||||||
 Jul 2021|30,372|18,016|9,349|||||||||
@@ -90,6 +91,7 @@ Oct 2018|Unavailable|
 ## Landing Pages 
 | Month | Top Landing Pages | Sessions | 
 | :----- | :---------------- | :-------- | 
+| **FY 2021 Totals**| [Homepage](onrr.gov/) [News Releases](https://www.onrr.gov/about/newsreleases.htm)<br> [NYMEX](onrr.gov/valuation/nymex.htm)<br>  |124,808<br>23,677<br>14,051|
 | September 2021| [Homepage](onrr.gov/) <br> [News Releases](https://www.onrr.gov/about/newsreleases.htm) <br> [NYMEX](onrr.gov/valuation/nymex.htm) |9,725<br>1,642<br>969|
 | August 2021| [Homepage](onrr.gov/) <br> [News Releases](https://www.onrr.gov/about/newsreleases.htm) <br> [NYMEX](onrr.gov/valuation/nymex.htm) |10,318<br>2,131<br>1,199|
 | July 2021| [Homepage](onrr.gov/) <br> [News Releases](https://www.onrr.gov/about/newsreleases.htm) <br> [NYMEX](onrr.gov/valuation/nymex.htm) |9,743<br>2,729<br>1,069|
@@ -132,6 +134,7 @@ Oct 2018|Unavailable|
 ## Most Viewed Pages 
 | Month | Top Pages | Pageviews| 
 | :----- | :---------------- | :-------- | 
+| **FY 2021 Totals**|[Homepage](onrr.gov/) <br>[News Releases](https://www.onrr.gov/about/newsreleases.htm) <br> [Royalty Reporting](onrr.gov/reportpay/royalty-reporting.htm)  |154,467<br>21,417<br>21,011|
 | September 2021|[Homepage](onrr.gov/) <br>[Royalty Reporting](onrr.gov/reportpay/royalty-reporting.htm)<br>[News Releases](https://www.onrr.gov/about/newsreleases.htm)   |11,415<br>1,829<br>1,457|
 | August 2021|[Homepage](onrr.gov/) <br>[Royalty Reporting](onrr.gov/reportpay/royalty-reporting.htm)<br>[NYMEX](onrr.gov/valuation/nymex.htm)   |12,057<br>1,747<br>1,478|
 | July 2021|[Homepage](onrr.gov/) <br>[News Releases](https://www.onrr.gov/about/newsreleases.htm) <br>[Royalty Reporting](onrr.gov/reportpay/royalty-reporting.htm)   |11,482<br>2,217<br>1,757|
@@ -174,6 +177,7 @@ Oct 2018|Unavailable|
 ## Referrers
 | Month | Referrer | Sessions | 
 | :----- | :---------------- | :-------- |
+| **FY 2021 Totals** |Direct<br>Google<br>Bing|129,600<br>50,993<br>28,858|
 | Sep 2021 |Direct<br>Google<br>Bing|9,527<br>4,095<br>2,405|
 | Aug 2021 |Direct<br>Google<br>Bing|8,844<br>4,213<br>2,676|
 | Jul 2021 |Direct<br>Google<br>Bing|10,379<br>4,139<br>2,536|
@@ -218,6 +222,7 @@ Oct 2018|Unavailable|
 Percentage of users.
 | Month | Desktop | Tablet | Mobile | 
 | :----- | :------- | :------ | :------ |
+| **FY 2021 Totals**| 90.16% | 3.55% | 6.29% |  
 | Sep 2021| 89.38% | 4.27% | 6.35% |
 | Aug 2021| 89.22% | 4.54% | 6.24% |
 | Jul 2021| 91.24% | 3.94% | 4.82% |
@@ -263,6 +268,7 @@ Percentages are percentages of total sessions.  Browsers used by 10% or more of 
 
 | Month | Desktop Browsers | Mobile Browsers | Tablet Browsers |
 | :---- | :--------------- | :-------------- | :-------------- | 
+| **FY 2020 Totals** |**Chrome (X%)** <br> **Internet Explorer (X%)** <br>Edge (X%)<br>Firefox (X%)| Safari (X%)<br>Chrome (X%)   | Internet Explorer (X%) |
 | Sep 2021 |**Chrome (48.41%)** <br> **Internet Explorer (22.14%)** <br>**Edge (16.36%)**<br>Firefox (1.93%)| Safari (2.55%)<br>Chrome (1.36%)  | Internet Explorer (5.09%) |
 | Aug 2021 |**Chrome (49.91%)** <br> **Internet Explorer (22.81%)** <br>**Edge (15.06%)**<br>Firefox (1.67%)| Safari (2.06%)<br>Chrome (1.23%)  | Internet Explorer (5.42%) |
 | Jul 2021 |**Chrome (51.28%)** <br> **Internet Explorer (23.15%)** <br>**Edge (13.02%)**<br>Firefox (2.09%)| Safari (1.88%)<br>Chrome (1.24%)  | Internet Explorer (5.29%) |
