@@ -397,7 +397,7 @@ Percentages are percentages of total sessions.  Browsers used by 10% or more of 
 ## Site Searches
 | Month | Total Unique Searches | Top Terms | 
 | :----- | :--------------------- | :--------- | 
-| **FY 2021 Totals**||emarf(496), bddbhagf efdfvibcyf (239), unbundling (225)| 
+| **FY 2021 Totals**|21,192|emarf(496), bddbhagf efdfvibcyf (239), unbundling (225)| 
 | Sep 2021|1,608|emarf(45), messageway (15), unbundling(15)|
 | Aug 2021|1,608|emarf(23), change password (20), 4444(19)|
 | Jul 2021|1,603|unbundling(35), emarf(30), ecommerce(19)|
@@ -410,7 +410,7 @@ Percentages are percentages of total sessions.  Browsers used by 10% or more of 
 | Dec 2020|1,593|emarf(42), bddbhagf efdfvibcyf(40), 4444(18)|
 | Nov 2020|1,710|bddbhagf efdfvibcyf(65), emarf(59), cross reference(25)| 
 | Oct 2020|2,040|emarf(63), cross reference(31), unbundling(23)| 
-| **FY 2020 Totals**||emarf(583), unbundling (277), ecommerce (250)| 
+| **FY 2020 Totals**|23,251|emarf(583), unbundling (277), ecommerce (250)| 
 | Sep 2020|2,299|emarf(44), unbundling(31), product codes(21)| 
 | Aug 2020|1,908|emarf(103), unbundling (40), ecommerce (26)| 
 | Jul 2020|1,955|emarf(46), cross reference (30), ecommerce (22)| 
