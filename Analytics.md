@@ -311,7 +311,8 @@ Percentages are percentages of total sessions.  Browsers used by 10% or more of 
 ## Downloads
 | Month | Top Files | Downloads | 
 | :----- | :--------------------- | :--------- | 
-| Sep 2021|[Active Leases](https://www.onrr.gov/ReportPay/PDFDocs/ALwState.xlsx)<br>[Cross Referenced Lease and Agreement Numbers](https://www.onrr.gov/reportpay/PDFDocs/CRLNumber.xlsx)<br>[Active Leases by State](https://www.onrr.gov/reportpay/PDFDocs/saaname.xlsx)<br>|312<br>185<br>178|
+| **FY 2020 Totals**|[Active Leases](https://www.onrr.gov/ReportPay/PDFDocs/ALwState.pdf)<br>[EMARF Instructions](https://www.onrr.gov/reportpay/PDFDocs/EMARF_Instructions.pdf)<br><br>[2014](https://www.onrr.gov/reportpay/PDFDocs/2014.pdf)|3,938<br>3,647<br>2,564| 
+| Sep 2021|[Active Leases](https://www.onrr.gov/ReportPay/PDFDocs/ALwState.xlsx)<br>[Cross Referenced Lease and Agreement Numbers](https://www.onrr.gov/reportpay/PDFDocs/CRLNumber.xlsx)<br>[Active Leases by State](https://www.onrr.gov/reportpay/PDFDocs/saaname.xlsx)<br>|3,432<br>1173<br>1158|
 | Aug 2021|[Active Leases](https://www.onrr.gov/ReportPay/PDFDocs/ALwState.xlsx)<br>[XREF.txt](https://www.onrr.gov/reportpay/PDFDocs/August.2021.Lease.Agreement.XREF.txt)<br>[Cross Referenced Lease and Agreement Numbers](https://www.onrr.gov/reportpay/PDFDocs/CRLNumber.xlsx)<br>|312<br>185<br>178|
 | Jul 2021|[Active Leases](https://www.onrr.gov/ReportPay/PDFDocs/ALwState.xlsx)<br>[Cross Referenced Lease and Agreement Numbers](https://www.onrr.gov/reportpay/PDFDocs/CRLNumber.xlsx)<br>[Active Leases by State](https://www.onrr.gov/reportpay/PDFDocs/saaname.xlsx)|322<br>146<br>119| 
 | Jun 2021|[Active Leases](https://www.onrr.gov/ReportPay/PDFDocs/ALwState.xlsx)<br>[Cross Referenced Lease and Agreement Numbers](https://www.onrr.gov/reportpay/PDFDocs/CRLNumber.xlsx)<br>[Active Leases by State](https://www.onrr.gov/reportpay/PDFDocs/saaname.xlsx)|322<br>209<br>162| 
