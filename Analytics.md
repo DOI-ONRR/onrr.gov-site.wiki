@@ -397,6 +397,7 @@ Percentages are percentages of total sessions.  Browsers used by 10% or more of 
 ## Site Searches
 | Month | Total Unique Searches | Top Terms | 
 | :----- | :--------------------- | :--------- | 
+| **FY 2021 Totals**||emarf(496), bddbhagf efdfvibcyf (239), unbundling (225)| 
 | Sep 2021|1,608|emarf(45), messageway (15), unbundling(15)|
 | Aug 2021|1,608|emarf(23), change password (20), 4444(19)|
 | Jul 2021|1,603|unbundling(35), emarf(30), ecommerce(19)|
