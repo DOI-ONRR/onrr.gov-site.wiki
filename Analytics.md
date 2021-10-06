@@ -423,7 +423,7 @@ Percentages are percentages of total sessions.  Browsers used by 10% or more of 
 | Dec 2019|1,708|change password(39), emarf(32), ecommerce(21)|
 | Nov 2019|1,692|emarf(55), training(25), change password(21)| 
 | Oct 2019|1,838|emarf(42), unbundling(30), reporting on plant products(19)|
-| **FY 2019 Totals**| **12,516** | **emarf(508), unbundling(251), contacts(215)** |
+| **FY 2019 Totals**| **21,449** | **emarf(508), unbundling(251), contacts(215)** |
 | Sep 2019|1,751|emarf(34), unbundling(34), how to calculate mnop(19)|
 | Aug 2019|1,909|emarf(41), contacts(31), unbundling(22)|
 | Jul 2019|1,878|emarf(45), contact(40), indian distribution dates(29)|
