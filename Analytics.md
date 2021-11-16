@@ -92,6 +92,7 @@ Oct 2018|Unavailable|
 ## Landing Pages 
 | Month | Top Landing Pages | Sessions | 
 | :----- | :---------------- | :-------- | 
+| October 2021| [Homepage](onrr.gov/) <br> [News Releases](https://www.onrr.gov/about/newsreleases.htm) <br> [NYMEX](onrr.gov/valuation/nymex.htm) |9,205<br>1,701<br>1,156|
 | **FY 2021 Totals**| [Homepage](onrr.gov/)<br> [News Releases](https://www.onrr.gov/about/newsreleases.htm)<br> [NYMEX](onrr.gov/valuation/nymex.htm)<br>  |124,808<br>23,677<br>14,051|
 | September 2021| [Homepage](onrr.gov/) <br> [News Releases](https://www.onrr.gov/about/newsreleases.htm) <br> [NYMEX](onrr.gov/valuation/nymex.htm) |9,725<br>1,642<br>969|
 | August 2021| [Homepage](onrr.gov/) <br> [News Releases](https://www.onrr.gov/about/newsreleases.htm) <br> [NYMEX](onrr.gov/valuation/nymex.htm) |10,318<br>2,131<br>1,199|
@@ -269,6 +270,7 @@ Percentages are percentages of total sessions.  Browsers used by 10% or more of 
 
 | Month | Desktop Browsers | Mobile Browsers | Tablet Browsers |
 | :---- | :--------------- | :-------------- | :-------------- | 
+| Oct 2021 |**Chrome (49.02%)** <br> **Internet Explorer (22.05%)** <br>**Edge (16.34%)**<br>Firefox (1.91%)<br>Safari (1.17%)| Safari (2.09%)<br>Chrome (1.25%)  | Internet Explorer (4.71%) |
 | **FY 2021 Totals** |**Chrome (48.87%)** <br> **Internet Explorer (26.03%)** <br>**Edge (11.17%)**<br>Firefox (2.06%) <br> Safari (1.05%)| Safari (1.90%)<br>Chrome (1.21%)   | Internet Explorer (6.53%) |
 | Sep 2021 |**Chrome (48.41%)** <br> **Internet Explorer (22.14%)** <br>**Edge (16.36%)**<br>Firefox (1.93%)| Safari (2.55%)<br>Chrome (1.36%)  | Internet Explorer (5.09%) |
 | Aug 2021 |**Chrome (49.91%)** <br> **Internet Explorer (22.81%)** <br>**Edge (15.06%)**<br>Firefox (1.67%)| Safari (2.06%)<br>Chrome (1.23%)  | Internet Explorer (5.42%) |
