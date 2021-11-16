@@ -8,6 +8,7 @@ Note: Starting in February 2020, Google Analytics dropped the ability to track s
 
 **Month**|**Total Page Views**|**Total Sessions**|**Total Users**|**Industry**|**DOI Users**|**Other Companies**|**State and County**|**Academics**|**Other Federal Gov**|**Media Companies**|**Congressional**|**NGOs**
 :-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:
+Oct 2021|29,494|16,506|7,972|||||||||
 **FY 2021 Totals**|**391,943**|**220,960**|**157,302**|||||||||
 Sep 2021|29,456|16,927|8,035|||||||||
 Aug 2021|29,277|16,696|7,296|||||||||
@@ -136,6 +137,7 @@ Oct 2018|Unavailable|
 ## Most Viewed Pages 
 | Month | Top Pages | Pageviews| 
 | :----- | :---------------- | :-------- | 
+| October 2021|[Homepage](onrr.gov/) <br>[News Releases](https://www.onrr.gov/about/newsreleases.htm) <br>[Royalty Reporting](onrr.gov/reportpay/royalty-reporting.htm)  |11,060<br>1,744<br>1,635|
 | **FY 2021 Totals**|[Homepage](onrr.gov/) <br>[News Releases](https://www.onrr.gov/about/newsreleases.htm) <br> [Royalty Reporting](onrr.gov/reportpay/royalty-reporting.htm)  |154,467<br>21,417<br>21,011|
 | September 2021|[Homepage](onrr.gov/) <br>[Royalty Reporting](onrr.gov/reportpay/royalty-reporting.htm)<br>[News Releases](https://www.onrr.gov/about/newsreleases.htm)   |11,415<br>1,829<br>1,457|
 | August 2021|[Homepage](onrr.gov/) <br>[Royalty Reporting](onrr.gov/reportpay/royalty-reporting.htm)<br>[NYMEX](onrr.gov/valuation/nymex.htm)   |12,057<br>1,747<br>1,478|
@@ -179,6 +181,7 @@ Oct 2018|Unavailable|
 ## Referrers
 | Month | Referrer | Sessions | 
 | :----- | :---------------- | :-------- |
+| Oct 2021 |Direct<br>Google<br>Bing|9,339<br>3,956<br>2,165|
 | **FY 2021 Totals** |Direct<br>Google<br>Bing|129,600<br>50,993<br>28,858|
 | Sep 2021 |Direct<br>Google<br>Bing|9,527<br>4,095<br>2,405|
 | Aug 2021 |Direct<br>Google<br>Bing|8,844<br>4,213<br>2,676|
@@ -224,6 +227,7 @@ Oct 2018|Unavailable|
 Percentage of users.
 | Month | Desktop | Tablet | Mobile | 
 | :----- | :------- | :------ | :------ |
+| Oct 2021| 90.91% | 3.92% | 5.17% |
 | **FY 2021 Totals**| 90.16% | 3.55% | 6.29% |  
 | Sep 2021| 89.38% | 4.27% | 6.35% |
 | Aug 2021| 89.22% | 4.54% | 6.24% |
@@ -314,6 +318,7 @@ Percentages are percentages of total sessions.  Browsers used by 10% or more of 
 ## Downloads
 | Month | Top Files | Downloads | 
 | :----- | :--------------------- | :--------- | 
+| Oct 2021|[Active Leases](https://www.onrr.gov/ReportPay/PDFDocs/ALwState.xlsx)<br>[XREF](https://www.onrr.gov/reportpay/PDFDocs/XREF.txt)<br>[Royalty Reporting Contacts](https://www.onrr.gov/ReportPay/PDFDocs/royassign.pdf)<br>|263<br>165<br>135|
 | **FY 2020 Totals**|[Active Leases](https://www.onrr.gov/ReportPay/PDFDocs/ALwState.pdf)<br>[EMARF Instructions](https://www.onrr.gov/reportpay/PDFDocs/EMARF_Instructions.pdf)<br>[2014](https://www.onrr.gov/reportpay/PDFDocs/2014.pdf)|3,938<br>3,647<br>2,564| 
 | Sep 2021|[Active Leases](https://www.onrr.gov/ReportPay/PDFDocs/ALwState.xlsx)<br>[Cross Referenced Lease and Agreement Numbers](https://www.onrr.gov/reportpay/PDFDocs/CRLNumber.xlsx)<br>[Active Leases by State](https://www.onrr.gov/reportpay/PDFDocs/saaname.xlsx)<br>|274<br>162<br>137|
 | Aug 2021|[Active Leases](https://www.onrr.gov/ReportPay/PDFDocs/ALwState.xlsx)<br>[XREF.txt](https://www.onrr.gov/reportpay/PDFDocs/August.2021.Lease.Agreement.XREF.txt)<br>[Cross Referenced Lease and Agreement Numbers](https://www.onrr.gov/reportpay/PDFDocs/CRLNumber.xlsx)<br>|312<br>185<br>178|
