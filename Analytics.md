@@ -8,6 +8,7 @@ Note: Starting in February 2020, Google Analytics dropped the ability to track s
 
 **Month**|**Total Page Views**|**Total Sessions**|**Total Users**|**Industry**|**DOI Users**|**Other Companies**|**State and County**|**Academics**|**Other Federal Gov**|**Media Companies**|**Congressional**|**NGOs**
 :-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:
+Nov 2021|26,623|15,504|7,478|||||||||
 Oct 2021|29,494|16,506|7,972|||||||||
 **FY 2021 Totals**|**391,943**|**220,960**|**157,302**|||||||||
 Sep 2021|29,456|16,927|8,035|||||||||
@@ -52,6 +53,7 @@ Oct 2018|33,620|17,562|7,212|481|965|148|118|115|66|12|24|6
 ## Monthly Dashboard Report
 **Month**|**Report**|
 :-----:|:-----:|
+Nov 2021|[Nov 2021 Dashboard](https://github.com/ONRR/research/blob/master/onnr-dot-gov-research/analytics/FY21/onrr.gov_2021_11.pdf)|
 Oct 2021|[Oct 2021 Dashboard](https://github.com/ONRR/research/blob/master/onnr-dot-gov-research/analytics/FY21/onrr.gov_2021_10.pdf)|
 Sep 2021|[Sep 2021 Dashboard](https://github.com/ONRR/research/blob/master/onnr-dot-gov-research/analytics/FY21/onrr.gov_2021_09.pdf)|
 Aug 2021|[Aug 2021 Dashboard](https://github.com/ONRR/research/blob/master/onnr-dot-gov-research/analytics/FY21/onrr.gov_2021_08.pdf)|
@@ -93,6 +95,7 @@ Oct 2018|Unavailable|
 ## Landing Pages 
 | Month | Top Landing Pages | Sessions | 
 | :----- | :---------------- | :-------- | 
+| November 2021| [Homepage](onrr.gov/) <br> [News Releases](https://www.onrr.gov/about/newsreleases.htm) <br> [NYMEX](onrr.gov/valuation/nymex.htm) |8,939<br>1,506<br>985|
 | October 2021| [Homepage](onrr.gov/) <br> [News Releases](https://www.onrr.gov/about/newsreleases.htm) <br> [NYMEX](onrr.gov/valuation/nymex.htm) |9,205<br>1,701<br>1,156|
 | **FY 2021 Totals**| [Homepage](onrr.gov/)<br> [News Releases](https://www.onrr.gov/about/newsreleases.htm)<br> [NYMEX](onrr.gov/valuation/nymex.htm)<br>  |124,808<br>23,677<br>14,051|
 | September 2021| [Homepage](onrr.gov/) <br> [News Releases](https://www.onrr.gov/about/newsreleases.htm) <br> [NYMEX](onrr.gov/valuation/nymex.htm) |9,725<br>1,642<br>969|
@@ -137,6 +140,7 @@ Oct 2018|Unavailable|
 ## Most Viewed Pages 
 | Month | Top Pages | Pageviews| 
 | :----- | :---------------- | :-------- | 
+| November 2021|[Homepage](onrr.gov/) <br>[News Releases](https://www.onrr.gov/about/newsreleases.htm) <br>[Royalty Reporting](onrr.gov/reportpay/royalty-reporting.htm)  |10,657<br>1,599<br>1,446|
 | October 2021|[Homepage](onrr.gov/) <br>[News Releases](https://www.onrr.gov/about/newsreleases.htm) <br>[Royalty Reporting](onrr.gov/reportpay/royalty-reporting.htm)  |11,060<br>1,744<br>1,635|
 | **FY 2021 Totals**|[Homepage](onrr.gov/) <br>[News Releases](https://www.onrr.gov/about/newsreleases.htm) <br> [Royalty Reporting](onrr.gov/reportpay/royalty-reporting.htm)  |154,467<br>21,417<br>21,011|
 | September 2021|[Homepage](onrr.gov/) <br>[Royalty Reporting](onrr.gov/reportpay/royalty-reporting.htm)<br>[News Releases](https://www.onrr.gov/about/newsreleases.htm)   |11,415<br>1,829<br>1,457|
@@ -181,6 +185,7 @@ Oct 2018|Unavailable|
 ## Referrers
 | Month | Referrer | Sessions | 
 | :----- | :---------------- | :-------- |
+| Nov 2021 |Direct<br>Google<br>Bing|9,038<br>3,458<br>2,074|
 | Oct 2021 |Direct<br>Google<br>Bing|9,339<br>3,956<br>2,165|
 | **FY 2021 Totals** |Direct<br>Google<br>Bing|129,600<br>50,993<br>28,858|
 | Sep 2021 |Direct<br>Google<br>Bing|9,527<br>4,095<br>2,405|
@@ -227,6 +232,7 @@ Oct 2018|Unavailable|
 Percentage of users.
 | Month | Desktop | Tablet | Mobile | 
 | :----- | :------- | :------ | :------ |
+| Nov 2021| 91.01% | 3.79% | 5.20% |
 | Oct 2021| 90.91% | 3.92% | 5.17% |
 | **FY 2021 Totals**| 90.16% | 3.55% | 6.29% |  
 | Sep 2021| 89.38% | 4.27% | 6.35% |
@@ -274,6 +280,7 @@ Percentages are percentages of total sessions.  Browsers used by 10% or more of 
 
 | Month | Desktop Browsers | Mobile Browsers | Tablet Browsers |
 | :---- | :--------------- | :-------------- | :-------------- | 
+| Nov 2021 |**Chrome (48.09%)** <br> **Internet Explorer (22.92%)** <br>**Edge (17.14%)**<br>Firefox (1.85%)<br>Safari (1.12%)| Safari (2.31%)<br>Chrome (1.33%)  | Internet Explorer (4.07%) |
 | Oct 2021 |**Chrome (49.02%)** <br> **Internet Explorer (22.05%)** <br>**Edge (16.34%)**<br>Firefox (1.91%)<br>Safari (1.17%)| Safari (2.09%)<br>Chrome (1.25%)  | Internet Explorer (4.71%) |
 | **FY 2021 Totals** |**Chrome (48.87%)** <br> **Internet Explorer (26.03%)** <br>**Edge (11.17%)**<br>Firefox (2.06%) <br> Safari (1.05%)| Safari (1.90%)<br>Chrome (1.21%)   | Internet Explorer (6.53%) |
 | Sep 2021 |**Chrome (48.41%)** <br> **Internet Explorer (22.14%)** <br>**Edge (16.36%)**<br>Firefox (1.93%)| Safari (2.55%)<br>Chrome (1.36%)  | Internet Explorer (5.09%) |
@@ -318,6 +325,7 @@ Percentages are percentages of total sessions.  Browsers used by 10% or more of 
 ## Downloads
 | Month | Top Files | Downloads | 
 | :----- | :--------------------- | :--------- | 
+| Nov 2021|[Active Leases](https://www.onrr.gov/ReportPay/PDFDocs/ALwState.xlsx)<br>[Cross-Reference Lease to Agreement Number](https://www.onrr.gov/reportpay/PDFDocs/XREF.txt)<br>[Onshore Production Contacts](https://www.onrr.gov/reportpay/PDFDocs/OnshoreProductionContacts.pdf)<br>|184<br>134<br>114|
 | Oct 2021|[Active Leases](https://www.onrr.gov/ReportPay/PDFDocs/ALwState.xlsx)<br>[Cross-Reference Lease to Agreement Number](https://www.onrr.gov/reportpay/PDFDocs/XREF.txt)<br>[Royalty Reporting Contacts](https://www.onrr.gov/ReportPay/PDFDocs/royassign.pdf)<br>|263<br>165<br>135|
 | **FY 2020 Totals**|[Active Leases](https://www.onrr.gov/ReportPay/PDFDocs/ALwState.pdf)<br>[EMARF Instructions](https://www.onrr.gov/reportpay/PDFDocs/EMARF_Instructions.pdf)<br>[2014](https://www.onrr.gov/reportpay/PDFDocs/2014.pdf)|3,938<br>3,647<br>2,564| 
 | Sep 2021|[Active Leases](https://www.onrr.gov/ReportPay/PDFDocs/ALwState.xlsx)<br>[Cross Referenced Lease and Agreement Numbers](https://www.onrr.gov/reportpay/PDFDocs/CRLNumber.xlsx)<br>[Active Leases by State](https://www.onrr.gov/reportpay/PDFDocs/saaname.xlsx)<br>|274<br>162<br>137|
@@ -362,6 +370,7 @@ Percentages are percentages of total sessions.  Browsers used by 10% or more of 
 ## Outbound Links
 | Month | Top Links | Count | 
 | :----- | :--------------------- | :--------- | 
+| Nov 2021|[eCommerce](onrrreporting.onrr.gov)<br>[WebCenter Portal](portal.onrr.gov)<br>[NRRD Portal](revenuedata.doi.gov) |5,891<br>2,996<br>324|
 | Oct 2021|[eCommerce](onrrreporting.onrr.gov)<br>[WebCenter Portal](portal.onrr.gov)<br>[NRRD Portal](revenuedata.doi.gov) |5,931<br>3,418<br>364|
 | **FY 2021 Totals**|[eCommerce](onrrreporting.onrr.gov)<br>[Data Warehouse](portal.onrr.gov)<br>[DataWarehouse Portal](dwportal.onrr.gov) |76,840<br>22,505<br>14,147|
 | Sep 2021|[eCommerce](onrrreporting.onrr.gov)<br>[WebCenter Portal](portal.onrr.gov)<br>[NRRD Portal](revenuedata.doi.gov) |6,005<br>3,147<br>433|
