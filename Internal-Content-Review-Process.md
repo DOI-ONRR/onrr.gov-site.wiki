@@ -30,7 +30,7 @@ So you’re helping out with some content on [ONRR.gov](https://onrr.gov/). Awes
 # For person reviewing newly added content: 
 
 * Make sure content matches wireframe 
-* Use [Content Tracking Sheet](https://doimspp.sharepoint.com/:x:/r/sites/NRRD/_layouts/15/Doc.aspx?sourcedoc=%7B74B27B02-72BC-4CEE-92B0-A1280895CB73%7D&file=ContentTracking.xlsx&action=default&mobileredirect=true) and update the following columns; 
+* Use [Content Tracking Sheet](https://doimspp.sharepoint.com/:x:/r/sites/NRRD/_layouts/15/Doc.aspx?sourcedoc=%7B74B27B02-72BC-4CEE-92B0-A1280895CB73%7D&file=ContentTracking.xlsx&action=default&mobileredirect=true) and update the following columns: 
   * Add your name to column **F** 
 
 * Check for the following: 
