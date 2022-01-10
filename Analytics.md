@@ -188,6 +188,7 @@ Oct 2018|Unavailable|
 ## Referrers
 | Month | Referrer | Sessions | 
 | :----- | :---------------- | :-------- |
+| Dec 2021 |Direct<br>Google<br>Bing|9,501<br>3,477<br>2,152|
 | Nov 2021 |Direct<br>Google<br>Bing|9,038<br>3,458<br>2,074|
 | Oct 2021 |Direct<br>Google<br>Bing|9,339<br>3,956<br>2,165|
 | **FY 2021 Totals** |Direct<br>Google<br>Bing|129,600<br>50,993<br>28,858|
