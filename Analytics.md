@@ -236,6 +236,7 @@ Oct 2018|Unavailable|
 Percentage of users.
 | Month | Desktop | Tablet | Mobile | 
 | :----- | :------- | :------ | :------ |
+| Dec 2021| 91.45% | 3.26% | 5.29% |
 | Nov 2021| 91.01% | 3.79% | 5.20% |
 | Oct 2021| 90.91% | 3.92% | 5.17% |
 | **FY 2021 Totals**| 90.16% | 3.55% | 6.29% |  
