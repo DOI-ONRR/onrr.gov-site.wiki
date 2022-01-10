@@ -98,35 +98,35 @@ Oct 2018|Unavailable|
 | Month | Top Landing Pages | Sessions | 
 | :----- | :---------------- | :-------- | 
 | December 2021| [Homepage](onrr.gov/) <br> [News Releases](https://www.onrr.gov/about/newsreleases.htm) <br> [Royalty Reporting](https://www.onrr.gov/reportpay/royalty-reporting.htm) |10,706<br>1,739<br>1,608|
-| November 2021| [Homepage](onrr.gov/) <br> [News Releases](https://www.onrr.gov/about/newsreleases.htm) <br> [NYMEX](onrr.gov/valuation/nymex.htm) |8,939<br>1,506<br>985|
-| October 2021| [Homepage](onrr.gov/) <br> [News Releases](https://www.onrr.gov/about/newsreleases.htm) <br> [NYMEX](onrr.gov/valuation/nymex.htm) |9,205<br>1,701<br>1,156|
-| **FY 2021 Totals**| [Homepage](onrr.gov/)<br> [News Releases](https://www.onrr.gov/about/newsreleases.htm)<br> [NYMEX](onrr.gov/valuation/nymex.htm)<br>  |124,808<br>23,677<br>14,051|
-| September 2021| [Homepage](onrr.gov/) <br> [News Releases](https://www.onrr.gov/about/newsreleases.htm) <br> [NYMEX](onrr.gov/valuation/nymex.htm) |9,725<br>1,642<br>969|
-| August 2021| [Homepage](onrr.gov/) <br> [News Releases](https://www.onrr.gov/about/newsreleases.htm) <br> [NYMEX](onrr.gov/valuation/nymex.htm) |10,318<br>2,131<br>1,199|
-| July 2021| [Homepage](onrr.gov/) <br> [News Releases](https://www.onrr.gov/about/newsreleases.htm) <br> [NYMEX](onrr.gov/valuation/nymex.htm) |9,743<br>2,729<br>1,069|
-| June 2021| [Homepage](onrr.gov/) <br> [News Releases](https://www.onrr.gov/about/newsreleases.htm) <br> [NYMEX](onrr.gov/valuation/nymex.htm) |10,947<br>1,906<br>950|
-| May 2021| [Homepage](onrr.gov/) <br> [News Releases](https://www.onrr.gov/about/newsreleases.htm) <br> [NYMEX](onrr.gov/valuation/nymex.htm) |9,812<br>1,175<br>1,001|
-| April 2021| [Homepage](onrr.gov/) <br> [News Releases](https://www.onrr.gov/about/newsreleases.htm) <br> [NYMEX](onrr.gov/valuation/nymex.htm) |10,221<br>1,741<br>1,421|
-| March 2021| [Homepage](onrr.gov/) <br> [News Releases](https://www.onrr.gov/about/newsreleases.htm) <br> [NYMEX](onrr.gov/valuation/nymex.htm) |12,502<br>1,943<br>1,393|
-| February 2021| [Homepage](onrr.gov/) <br> [News Releases](https://www.onrr.gov/about/newsreleases.htm) <br> [NYMEX](onrr.gov/valuation/nymex.htm) |9,959<br>1,757<br>1,382|
-| January 2021| [Homepage](onrr.gov/) <br> [News Releases](https://www.onrr.gov/about/newsreleases.htm) <br> [NYMEX](onrr.gov/valuation/nymex.htm) |10,770<br>2,066<br>1,370|
-| December 2020| [Homepage](onrr.gov/) <br> [News Releases](https://www.onrr.gov/about/newsreleases.htm) <br> [NYMEX](onrr.gov/valuation/nymex.htm) |10,308<br>1,899<br>1,034|
-| November 2020| [Homepage](onrr.gov/) <br> [News Releases](https://www.onrr.gov/about/newsreleases.htm) <br> [NYMEX](onrr.gov/valuation/nymex.htm) |9,624<br>1,816<br>973|
-| October 2020| [Homepage](onrr.gov/) <br> [News Releases](https://www.onrr.gov/about/newsreleases.htm) <br> [NYMEX](onrr.gov/valuation/nymex.htm) |10,829<br>1,912<br>1,290|
-| **FY 2020 Totals**| [Homepage](onrr.gov/) <br> [NYMEX](onrr.gov/valuation/nymex.htm)<br> [News Releases](https://www.onrr.gov/about/newsreleases.htm)  |144,120<br>16,718<br>13,374|
-| September 2020| [Homepage](onrr.gov/) <br> [News Releases](https://www.onrr.gov/about/newsreleases.htm) <br> [NYMEX](onrr.gov/valuation/nymex.htm) |11,134<br>1,872<br>1,290|
-| August 2020| [Homepage](onrr.gov/) <br> [News Releases](https://www.onrr.gov/about/newsreleases.htm) <br> [NYMEX](onrr.gov/valuation/nymex.htm) |13,761<br>1,979<br>1,214|
-| July 2020| [Homepage](onrr.gov/) <br> [News Releases](https://www.onrr.gov/about/newsreleases.htm) <br> [NYMEX](onrr.gov/valuation/nymex.htm) |12,091 <br>2,084<br>1,188|
-| June 2020| [Homepage](onrr.gov/) <br> [News Releases](https://www.onrr.gov/about/newsreleases.htm) <br> [NYMEX](onrr.gov/valuation/nymex.htm) |13,058 <br>1,951<br>1,364|
-| May 2020| [Homepage](onrr.gov/) <br> [NYMEX](onrr.gov/valuation/nymex.htm)<br> [News Releases](https://www.onrr.gov/about/newsreleases.htm)  |11,289 <br>1,927<br>2,026|
-| April 2020| [Homepage](onrr.gov/) <br> [NYMEX](onrr.gov/valuation/nymex.htm)<br> [News Releases](https://www.onrr.gov/about/newsreleases.htm)  |12,068 <br>2,287<br>1,675|
-| March 2020| [Homepage](onrr.gov/) <br> [NYMEX](onrr.gov/valuation/nymex.htm)<br> [News Releases](https://www.onrr.gov/about/newsreleases.htm)  |13,114 <br>1,446<br>1,181|
-| February 2020|[Homepage](onrr.gov/) <br> [NYMEX](onrr.gov/valuation/nymex.htm)<br> [News Releases](https://www.onrr.gov/about/newsreleases.htm) |11,369<br>1,075<br>573|
-| January 2020|[Homepage](onrr.gov/) <br> [NYMEX](onrr.gov/valuation/nymex.htm)<br>[Royalty Reporting](onrr.gov/reportpay/royalty-reporting.htm)|12,385<br>1,316<br>952|
-| December 2019 |[Homepage](onrr.gov/) <br> [NYMEX](onrr.gov/valuation/nymex.htm)<br>[Royalty Reporting](onrr.gov/reportpay/royalty-reporting.htm)|10,928<br>1,079<br>299|
-| November 2019 |[Homepage](onrr.gov/) <br> [NYMEX](onrr.gov/valuation/nymex.htm)<br>[Royalty Reporting](onrr.gov/reportpay/royalty-reporting.htm)|10,526<br>1,177<br>323|
-| October 2019 |[Homepage](onrr.gov/) <br> [NYMEX](onrr.gov/valuation/nymex.htm)<br> [Royalty Reporting](onrr.gov/reportpay/royalty-reporting.htm)|12,397<br>1,355<br>390|
-| **FY 2019 Totals**| [Homepage](onrr.gov/) <br> [NYMEX](onrr.gov/valuation/nymex.htm)<br> [Royalty Reporting](onrr.gov/reportpay/royalty-reporting.htm)|132,980<br>15,621<br>4,201|
+| November 2021| [Homepage](onrr.gov/) <br> [News Releases](https://www.onrr.gov/about/newsreleases.htm) <br> [NYMEX](https://www.onrr.gov/valuation/nymex.htm) |8,939<br>1,506<br>985|
+| October 2021| [Homepage](onrr.gov/) <br> [News Releases](https://www.onrr.gov/about/newsreleases.htm) <br> [NYMEX](https://www.onrr.gov/valuation/nymex.htm) |9,205<br>1,701<br>1,156|
+| **FY 2021 Totals**| [Homepage](onrr.gov/)<br> [News Releases](https://www.onrr.gov/about/newsreleases.htm)<br> [NYMEX](https://www.onrr.gov/valuation/nymex.htm)<br>  |124,808<br>23,677<br>14,051|
+| September 2021| [Homepage](onrr.gov/) <br> [News Releases](https://www.onrr.gov/about/newsreleases.htm) <br> [NYMEX](https://www.onrr.gov/valuation/nymex.htm) |9,725<br>1,642<br>969|
+| August 2021| [Homepage](onrr.gov/) <br> [News Releases](https://www.onrr.gov/about/newsreleases.htm) <br> [NYMEX](https://www.onrr.gov/valuation/nymex.htm) |10,318<br>2,131<br>1,199|
+| July 2021| [Homepage](onrr.gov/) <br> [News Releases](https://www.onrr.gov/about/newsreleases.htm) <br> [NYMEX](https://www.onrr.gov/valuation/nymex.htm) |9,743<br>2,729<br>1,069|
+| June 2021| [Homepage](onrr.gov/) <br> [News Releases](https://www.onrr.gov/about/newsreleases.htm) <br> [NYMEX](https://www.onrr.gov/valuation/nymex.htm) |10,947<br>1,906<br>950|
+| May 2021| [Homepage](onrr.gov/) <br> [News Releases](https://www.onrr.gov/about/newsreleases.htm) <br> [NYMEX](https://www.onrr.gov/valuation/nymex.htm) |9,812<br>1,175<br>1,001|
+| April 2021| [Homepage](onrr.gov/) <br> [News Releases](https://www.onrr.gov/about/newsreleases.htm) <br> [NYMEX](https://www.onrr.gov/valuation/nymex.htm) |10,221<br>1,741<br>1,421|
+| March 2021| [Homepage](onrr.gov/) <br> [News Releases](https://www.onrr.gov/about/newsreleases.htm) <br> [NYMEX](https://www.onrr.gov/valuation/nymex.htm) |12,502<br>1,943<br>1,393|
+| February 2021| [Homepage](onrr.gov/) <br> [News Releases](https://www.onrr.gov/about/newsreleases.htm) <br> [NYMEX](https://www.onrr.gov/valuation/nymex.htm) |9,959<br>1,757<br>1,382|
+| January 2021| [Homepage](onrr.gov/) <br> [News Releases](https://www.onrr.gov/about/newsreleases.htm) <br> [NYMEX](https://www.onrr.gov/valuation/nymex.htm) |10,770<br>2,066<br>1,370|
+| December 2020| [Homepage](onrr.gov/) <br> [News Releases](https://www.onrr.gov/about/newsreleases.htm) <br> [NYMEX](https://www.onrr.gov/valuation/nymex.htm) |10,308<br>1,899<br>1,034|
+| November 2020| [Homepage](onrr.gov/) <br> [News Releases](https://www.onrr.gov/about/newsreleases.htm) <br> [NYMEX](https://www.onrr.gov/valuation/nymex.htm) |9,624<br>1,816<br>973|
+| October 2020| [Homepage](onrr.gov/) <br> [News Releases](https://www.onrr.gov/about/newsreleases.htm) <br> [NYMEX](https://www.onrr.gov/valuation/nymex.htm) |10,829<br>1,912<br>1,290|
+| **FY 2020 Totals**| [Homepage](onrr.gov/) <br> [NYMEX](https://www.onrr.gov/valuation/nymex.htm)<br> [News Releases](https://www.onrr.gov/about/newsreleases.htm)  |144,120<br>16,718<br>13,374|
+| September 2020| [Homepage](onrr.gov/) <br> [News Releases](https://www.onrr.gov/about/newsreleases.htm) <br> [NYMEX](https://www.onrr.gov/valuation/nymex.htm) |11,134<br>1,872<br>1,290|
+| August 2020| [Homepage](onrr.gov/) <br> [News Releases](https://www.onrr.gov/about/newsreleases.htm) <br> [NYMEX](https://www.onrr.gov/valuation/nymex.htm) |13,761<br>1,979<br>1,214|
+| July 2020| [Homepage](onrr.gov/) <br> [News Releases](https://www.onrr.gov/about/newsreleases.htm) <br> [NYMEX](https://www.onrr.gov/valuation/nymex.htm) |12,091 <br>2,084<br>1,188|
+| June 2020| [Homepage](onrr.gov/) <br> [News Releases](https://www.onrr.gov/about/newsreleases.htm) <br> [NYMEX](https://www.onrr.gov/valuation/nymex.htm) |13,058 <br>1,951<br>1,364|
+| May 2020| [Homepage](onrr.gov/) <br> [NYMEX](https://www.onrr.gov/valuation/nymex.htm)<br> [News Releases](https://www.onrr.gov/about/newsreleases.htm)  |11,289 <br>1,927<br>2,026|
+| April 2020| [Homepage](onrr.gov/) <br> [NYMEX](https://www.onrr.gov/valuation/nymex.htm)<br> [News Releases](https://www.onrr.gov/about/newsreleases.htm)  |12,068 <br>2,287<br>1,675|
+| March 2020| [Homepage](onrr.gov/) <br> [NYMEX](https://www.onrr.gov/valuation/nymex.htm)<br> [News Releases](https://www.onrr.gov/about/newsreleases.htm)  |13,114 <br>1,446<br>1,181|
+| February 2020|[Homepage](onrr.gov/) <br> [NYMEX](https://www.onrr.gov/valuation/nymex.htm)<br> [News Releases](https://www.onrr.gov/about/newsreleases.htm) |11,369<br>1,075<br>573|
+| January 2020|[Homepage](onrr.gov/) <br> [NYMEX](https://www.onrr.gov/valuation/nymex.htm)<br>[Royalty Reporting](https://www.onrr.gov/reportpay/royalty-reporting.htm)|12,385<br>1,316<br>952|
+| December 2019 |[Homepage](onrr.gov/) <br> [NYMEX](https://www.onrr.gov/valuation/nymex.htm)<br>[Royalty Reporting](https://www.onrr.gov/reportpay/royalty-reporting.htm)|10,928<br>1,079<br>299|
+| November 2019 |[Homepage](onrr.gov/) <br> [NYMEX](https://www.onrr.gov/valuation/nymex.htm)<br>[Royalty Reporting](https://www.onrr.gov/reportpay/royalty-reporting.htm)|10,526<br>1,177<br>323|
+| October 2019 |[Homepage](onrr.gov/) <br> [NYMEX](https://www.onrr.gov/valuation/nymex.htm)<br> [Royalty Reporting](https://www.onrr.gov/reportpay/royalty-reporting.htm)|12,397<br>1,355<br>390|
+| **FY 2019 Totals**| [Homepage](onrr.gov/) <br> [NYMEX](https://www.onrr.gov/valuation/nymex.htm)<br> [Royalty Reporting](https://www.onrr.gov/reportpay/royalty-reporting.htm)|132,980<br>15,621<br>4,201|
 | Sep 2019|[Homepage](onrr.gov/) <br> [NYMEX](onrr.gov/valuation/nymex.htm)<br> [Royalty Reporting](onrr.gov/reportpay/royalty-reporting.htm)|11,624<br>1,104<br>352|
 | Aug 2019|[Homepage](onrr.gov/) <br> [NYMEX](onrr.gov/valuation/nymex.htm)<br> [Royalty Reporting](onrr.gov/reportpay/royalty-reporting.htm)|11,878<br>1,244<br>378|
 | Jul 2019| [Homepage](onrr.gov/) <br> [NYMEX](onrr.gov/valuation/nymex.htm)<br> [Training](onrr.gov/reportpay/training/index.htm)|12,243<br>1,246<br>426|
