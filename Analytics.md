@@ -423,6 +423,7 @@ Percentages are percentages of total sessions.  Browsers used by 10% or more of 
 ## Site Searches
 | Month | Total Unique Searches | Top Terms | 
 | :----- | :--------------------- | :--------- | 
+| Dec 2021|1,289|emarf(35), ecommerce (15), change password (14)|
 | Nov 2021|1,170|emarf(29), leases (13), unbundling (11)|
 | Oct 2021|1,834|emarf(32), ecommerce (22), portal (15)|
 | **FY 2021 Totals**|21,192|emarf(496), bddbhagf efdfvibcyf (239), unbundling (225)| 
@@ -466,7 +467,7 @@ Percentages are percentages of total sessions.  Browsers used by 10% or more of 
 | Oct 2018|1,862|emarf(39), lease (26), unbundling (24)|
 
 ## No longer tracking
-We are no longer tracking the following analytics on a monthly basis because we are short staffed.
+We are no longer tracking the below analytics on a monthly basis.
 
 ### Locations
 | Month | Top U.S. Locations|Sessions|
