@@ -30,6 +30,9 @@
 * [Content review process](Content-review-process)
 * [Accessibility](Accessibility)
 
+#### Content Management System (CMS)
+* [Adding content internal checklist](Adding content internal checklist)
+
 #### Design & user research processes
 * [User centered design process](User-Centered-Design-Process)
 * [Research norms and processes](Research-norms-and-processes) 
