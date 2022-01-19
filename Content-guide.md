@@ -137,7 +137,8 @@ For this behavior to work, the numbers cannot be separated by other elements. Th
   - Generally follow the [Chicago Manual of Style](https://www.chicagomanualofstyle.org/book/ed17/frontmatter/toc.html) for its [title case guidance](https://www.chicagomanualofstyle.org/qanda/data/faq/topics/CapitalizationTitles/faq0007.html)
   - Use the [Title Case Converter](https://titlecaseconverter.com/) with "Chicago" selected to output the correct format
   - Tricky cases include "Revenue from Natural Resources on Native American Land." (← This is Chicago style, while AP style would capitalize "From" in the title.)
-- Use sentence case for other titles, headings, and subheadings (`h2`–`h4`).
+- Use title case for tabs and breadcrumbs across the ONRR site.
+- Use sentence case for non H1 titles, headings, and subheadings (`h2`–`h4`).
 - Unless starting a sentence, do not capitalize “the” before a proper noun. For example: the Department of the Interior.
 - Do not capitalize the words _federal_, _tribe_, _tribal_, _state_, _county_, or _borough_ unless part of a full proper name.
 - In the phrase "individual Indian mineral owners," capitalize Indian because it is a proper noun, but do not capitalize the rest.
