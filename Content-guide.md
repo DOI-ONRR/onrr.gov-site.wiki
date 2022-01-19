@@ -138,6 +138,7 @@ For this behavior to work, the numbers cannot be separated by other elements. Th
   - Use the [Title Case Converter](https://titlecaseconverter.com/) with "Chicago" selected to output the correct format
   - Tricky cases include "Revenue from Natural Resources on Native American Land." (← This is Chicago style, while AP style would capitalize "From" in the title.)
 - Use title case for tabs and breadcrumbs across the ONRR site.
+- When linking to documents, use title case for documents hosted on the ONRR site. For external documents, use the case provided by the host of the document.  To do this, visit the externally hosted document and follow the styling used on the page title.   
 - Use sentence case for non H1 titles, headings, and subheadings (`h2`–`h4`).
 - Unless starting a sentence, do not capitalize “the” before a proper noun. For example: the Department of the Interior.
 - Do not capitalize the words _federal_, _tribe_, _tribal_, _state_, _county_, or _borough_ unless part of a full proper name.
