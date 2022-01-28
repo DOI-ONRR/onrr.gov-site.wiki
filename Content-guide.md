@@ -307,6 +307,15 @@ To that end, it is our policy to minimize the use of gendered pronouns, "he, she
 - ExxonMobil Corporation
 - Freeport-McMoRan Inc.
 
+##  Color use in cards
+We use cards on the site to draw attention to 
+
+    ### Primary
+
+    ### Secondary
+
+    ### Expanded
+
 
 ## Processes and checklists
 
