@@ -19,6 +19,10 @@
     + [Specific words and phrases](#specific-words-and-phrases)
     + [Use of gender](#Use-of-gender)
     + [Company names](#company-names)
+- [Color use in cards](#Color-use-in-cards)
+    + [Primary](#primary)
+    + [Secondary](#secondary)
+    + [Expanded](#expanded)
 - [Processes and checklists](#processes-and-checklists)
 - [Additional resources](#additional-resources) 
 
