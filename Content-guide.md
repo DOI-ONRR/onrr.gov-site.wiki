@@ -313,21 +313,21 @@ We use cards on the site to draw the user's attention to different options avail
 
 ### Primary
 Primary is used to accent the vast majority of cards, with the exception of contact information and announcements.  Primary HTML Hex values are:
-Dark - #000051
-Mid - #1A227E
-Light - 534AAE
+* Dark - #000051
+* Mid - #1A227E
+* Light - 534AAE
 
 ### Secondary
 Secondary is used to accent contact information cards.  Secondary HTML Hex values are:
-Dark - 004A74
-Mid - 0076A3
-Light - 52A5D4
+* Dark - 004A74
+* Mid - 0076A3
+* Light - 52A5D4
 
 ### Expanded
 Currently the only expanded color on the site is Yellow, which is used to accent announcements.  Yellow HTML Hex values are:
-Dark - 825C100
-Mid -B6890F
-Light - ECB947
+* Dark - 825C100
+* Mid -B6890F
+* Light - ECB947
 
 
 ## Processes and checklists
