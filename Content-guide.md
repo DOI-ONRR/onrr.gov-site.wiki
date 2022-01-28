@@ -309,7 +309,7 @@ To that end, it is our policy to minimize the use of gendered pronouns, "he, she
 
 
 ##  Color use in cards
-We use cards on the site to draw the user's attention to different options available on the page, like contacts cards or links going off site.  Different cards contain different information.  Primary is used for most cards, secondary is used for contact information, and announcements are listed in yellow.   
+We use cards on the site to draw the user's attention to different options available on the page, like contacts cards or links going off site.  Different cards contain different information.  Primary is used for most cards, secondary is used for contact information, and announcements are accented with yellow.   
 
 ### Primary
 Primary is used to accent the vast majority of cards, with the exception of contact information and announcements.  Primary HTML Hex values are:
