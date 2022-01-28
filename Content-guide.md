@@ -307,14 +307,27 @@ To that end, it is our policy to minimize the use of gendered pronouns, "he, she
 - ExxonMobil Corporation
 - Freeport-McMoRan Inc.
 
+
 ##  Color use in cards
-We use cards on the site to draw attention to 
+We use cards on the site to draw the user's attention to different options available on the page, like contacts cards or links going off site.  Different cards contain different information.  Primary is used for most cards, secondary is used for contact information, and announcements are listed in yellow.   
 
-    ### Primary
+### Primary
+Primary is used to accent the vast majority of cards, with the exception of contact information and announcements.  Primary HTML Hex values are:
+Dark - #000051
+Mid - #1A227E
+Light - 534AAE
 
-    ### Secondary
+### Secondary
+Secondary is used to accent contact information cards.  Secondary HTML Hex values are:
+Dark - 004A74
+Mid - 0076A3
+Light - 52A5D4
 
-    ### Expanded
+### Expanded
+Currently the only expanded color on the site is Yellow, which is used to accent announcements.  Yellow HTML Hex values are:
+Dark - 825C100
+Mid -B6890F
+Light - ECB947
 
 
 ## Processes and checklists
