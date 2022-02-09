@@ -140,8 +140,8 @@ For this behavior to work, the numbers cannot be separated by other elements. Th
 - Generally follow the [Chicago Manual of Style](https://www.chicagomanualofstyle.org/book/ed17/frontmatter/toc.html) for its [title case guidance](https://www.chicagomanualofstyle.org/qanda/data/faq/topics/CapitalizationTitles/faq0007.html)
   - Use the [Title Case Converter](https://titlecaseconverter.com/) with "Chicago" selected to output the correct format
   - Tricky cases include "Revenue from Natural Resources on Native American Land." (← This is Chicago style, while AP style would capitalize "From" in the title.)
-- Use title case for headings ('h1') and subheadings (`h2`–`h4`), including subheadings in cards.  Use title case for tab headings and table headings as well.
-- Use sentence case for text in accordions. 
+- Use title case for headings (`h1`) and subheadings (`h2`–`h4`), including subheadings in cards.  Use title case for tab headings and table headings as well.
+- Use sentence case for accordions. 
 - Use title case for tabs and breadcrumbs across ONRR.gov.
 - When linking to documents, use title case for documents hosted on ONRR.gov. For external documents, use the case provided by the host of the document.  To do this, visit the externally hosted document and follow the styling used on the page title.   
 - Unless starting a sentence, do not capitalize “the” before a proper noun. For example: the Department of the Interior.
