@@ -59,7 +59,10 @@ We also design with reading level in mind.  We use the free [Hemingway Editor](h
 - Try not to publish content in the form of PDF files if there's an alternative. The content in PDF documents is not predictably structured, since they can be generated from multiple source documents using various software. PDF's comprised of scanned pages are _not_ accessible, unless they have been processed with [text recognition](https://en.wikipedia.org/wiki/Optical_character_recognition).
 
 ### Designing for Cognitive Disabilities
-In designing the site for maximum usability, we keep cognitive disabilities in mind.  Cognitive disabilities can lead to users having issues with stress and anxiety, inattention, and decreased cognitive processing ability.  Stress an anxiety are often intensified when users fill out forms; onrr.gov does not ask users to fill out forms.  We design for both inattention and decreased cognitive processing ability by following federal plain language guidelines, with specifics listed below. 
+
+In designing the site for maximum usability, we keep cognitive disabilities in mind.  Cognitive disabilities can lead to users having issues with stress and anxiety, inattention, and decreased cognitive processing ability.
+
+Stress an anxiety are often intensified when users fill out forms; onrr.gov does not ask users to fill out forms.  We design for both inattention and decreased cognitive processing ability by following federal plain language guidelines, with specifics listed below. 
 
 
 ### Plain Language
