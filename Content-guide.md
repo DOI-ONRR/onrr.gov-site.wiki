@@ -2,6 +2,7 @@
 - [Introduction](#introduction)
     + [Inclusive design principles](#Inclusive-design-principles)
     + [Accessibility](#accessibility)
+    + [Plain Language](#plain-language)
 - [Style guidelines](#style-guidelines)
     + [Abbreviations and acronyms](#abbreviations-and-acronyms)
     + [Alt text](#alt-text)
