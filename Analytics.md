@@ -473,43 +473,4 @@ Percentages are percentages of total sessions.  Browsers used by 10% or more of 
 | Nov 2018|1,678|emarf(39), ecommerce(26), login(17)|
 | Oct 2018|1,862|emarf(39), lease (26), unbundling (24)|
 
-## No longer tracking
-We are no longer tracking the below analytics on a monthly basis.
-
-### Locations
-| Month | Top U.S. Locations|Sessions|
-| :----- | :------------------ | :------------------ |
-| Jan 2021|Denver<br>Boardman<br>Houston|2,725<br>1,994<br>1,950| 
-| Dec 2020|Denver<br>Boardman<br>Houston|2,395<br>1,866<br>1,847| 
-| Nov 2020|Houston<br>Boardman<br>Denver|1,830<br>1,793<br>1,634| 
-| Oct 2020|Houston<br>Boardman<br>Denver|1,962<br>1,890<br>1,662| 
-| **FY 2020 Totals**|Houston<br>Lakewood<br>Denver|26,109<br>16,783<br>14,731|
-| Sep 2020|Houston<br>Denver<br>Boardman|1,980<br>1,944<br>1,868| 
-| Aug 2020|Houston<br>Boardman<br>Denver|2,837<br>2,020<br>1,431|
-| Jul 2020|Houston<br>Boardman<br>Denver|2,267<br>1,439<br>1,141|
-| Jun 2020|Houston<br>Oklahoma City<br>Lakewood|2,424<br>996<br>973|
-| May 2020|Boardman<br>Houston<br>Lakewood|2,071<br>1,819<br>964|
-| Apr 2020|Houston<br>Lakewood<br>Oklahoma City|1,697<br>832<br>756|
-| Mar 2020|Houston<br>Lakewood<br>Denver|1,935<br>1,129<br>1,097|
-| Feb 2020|Denver<br>Houston<br>Lakewood|2,549<br>2,396<br>989 |
-| Jan 2020|Lakewood<br>Houston<br>Denver|2,592<br>2,435<br>1,373|
-| Dec 2019|Houston<br>Lakewood<br>Denver|2,116<br>2,064<br>1,265|
-| Nov 2019|Lakewood<br>Houston<br>Denver|1,996<br>1,928<br>1,193|
-| Oct 2019|Houston<br>Lakewood<br>Denver|2,275<br>2,269<br>1,779|
-| **FY 2019 Totals**|Houston<br>Lakewood<br>Denver|31,708<br>21,960<br>17,984|
-| Sep 2019|Houston<br>Lakewood<br>Denver|2,190<br>2,011<br>1,541|
-| Aug 2019|Houston<br>Lakewood<br>Denver|2,473<br>2,416<br>1,557|
-| Jul 2019|Houston<br>Lakewood<br>Denver |2,775<br>1,921<br>1,404 |
-| Jun 2019|Houston<br>Lakewood<br>Denver|2,852<br>2,163<br>1,179 |
-| May 2019|Houston<br>Denver<br>Lakewood|3,471<br>1,933<br>1,865 |
-| Apr 2019|Houston<br>Lakewood<br>Denver|2,969<br>2,700<br>1,506|
-| Mar 2019|Lakewood<br>Houston<br>Denver|2,451<br>2,424<br>1,181|
-| Feb 2019|Houston<br>Denver<br>Lakewood|2,622<br>1,527<br>1,200|
-| Jan 2019|Houston<br>Denver<br>Lakewood|2,682<br>1,200<br>772|
-| Dec 2018|Houston<br>Denver<br>Lakewood|2,161<br>1,270<br>1,081|
-| Nov 2018|Houston<br>Denver<br>Lakewood|2,317<br>1,664<br>1,506|
-| Oct 2018|Houston<br>Denver<br>Lakewood|2,772<br>2,022<br>1,874|
-
-### Homepage clicks
-Report showing clicks from the homepage for FY19. https://6s1obm.axshare.com/
 
