@@ -2,7 +2,7 @@ This page is to track site analytics.
 ## Users, sessions & page views
 ![Users, sessions & page views on a line graph. Numbers are in table below.](https://github.com/ONRR/research/blob/master/onnr-dot-gov-research/analytics/ONRR_gov_Users.png)
 
-**Month**|**Total Page Views**|**Total Sessions**|**Total Users**|
+**Month**|**Page Views**|**Sessions**|**Users**|
 :-----:|:-----:|:-----:|:-----:|
 Jan 2022|35,174|20,356|9,519|||||||||
 Dec 2021|26,464|16,103|7,856|||||||||
