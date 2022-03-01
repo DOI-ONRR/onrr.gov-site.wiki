@@ -17,10 +17,10 @@ DAP access request form: https://docs.google.com/forms/d/e/1FAIpQLSc002Xp2hMjH0K
 # Instructions for updating the analytics page
 We update the analytics page monthly.
 
-## Page Views & Users
+## Users, session & page views
 Data is in the [ONRR.gov 1 report](https://analytics.google.com/analytics/web/template?uid=L1yyu17yTGu6pFA3nw7F1w), Page Views tab.  Chart is generated using the Page Views worksheet in [this spreadsheet (limited access)](https://doimspp-my.sharepoint.com/:x:/r/personal/mchargs_mms_gov/Documents/onrr.gov/Metrics/Analytics.xlsx?d=w9162dc59d2a64a75b60278bd6aa6865e&csf=1&web=1&e=ks8sWq).
 
-<br>Take a screenshot of the chart and save the file as PageViewsByUserType.png and upload it to the [analytics folder](https://github.com/ONRR/research/blob/master/onnr-dot-gov-research/analytics/) in the research repo. That will update the chart on the analytics page.
+<br>Take a screenshot of the chart and save the file as ONRR_gov_Users.png and upload it to the [analytics folder](https://github.com/ONRR/research/blob/master/onnr-dot-gov-research/analytics/) in the research repo. That will update the chart on the analytics page.
 <br><br>Then update the data in the markdown table on the page.
 
 ## Monthly Dashboard Report
