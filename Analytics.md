@@ -1,13 +1,9 @@
 This page is to track site analytics.
-# Monthly Reports
+## Users, sessions & page views
+![Users, sessions & page views on a line graph. Numbers are in table below.](https://github.com/ONRR/research/blob/master/onnr-dot-gov-research/analytics/ONRR_gov_Users.png)
 
-## Page Views & Users
-![Users by type on a bar graph](https://github.com/ONRR/research/blob/master/onnr-dot-gov-research/analytics/PageViewsByUserType.png)
-
-Note: Starting in February 2020, Google Analytics dropped the ability to track service provider, so we can no longer track user types.
-
-**Month**|**Total Page Views**|**Total Sessions**|**Total Users**|**Industry**|**DOI Users**|**Other Companies**|**State and County**|**Academics**|**Other Federal Gov**|**Media Companies**|**Congressional**|**NGOs**
-:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:|:-----:
+**Month**|**Total Page Views**|**Total Sessions**|**Total Users**|
+:-----:|:-----:|:-----:|:-----:|
 Jan 2022|35,174|20,356|9,519|||||||||
 Dec 2021|26,464|16,103|7,856|||||||||
 Nov 2021|26,623|15,504|7,478|||||||||
