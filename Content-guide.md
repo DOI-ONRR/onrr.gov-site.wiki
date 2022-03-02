@@ -60,9 +60,9 @@ We also design with reading level in mind.  We use the free [Hemingway Editor](h
 
 ### Designing for Cognitive Disabilities
 
-In designing the site for maximum usability, we keep cognitive disabilities in mind.  Cognitive disabilities can lead to users having issues with stress and anxiety, inattention, and decreased cognitive processing ability.
+In designing the site for maximum usability, we keep cognitive disabilities in mind.  Users with cognitive impairments can be limited in the way and manner they receive information from the web. 
 
-Stress an anxiety are often intensified when users fill out forms; onrr.gov does not ask users to fill out forms.  We design for both inattention and decreased cognitive processing ability by following federal plain language guidelines, with specifics listed below. 
+Stress and anxiety are often intensified when users fill out forms; onrr.gov does not ask users to fill out forms.  To ensure accessibility for users with cognitive disabilities, we follow federal plain language guidelines. Specifics are listed below. 
 
 
 ### Plain Language
