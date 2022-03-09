@@ -4,6 +4,7 @@ This page is to track site analytics.
 
 **Month**|**Page Views**|**Sessions**|**Users**|
 :-----:|:-----:|:-----:|:-----:|
+Feb 2022|30,988|18,197|8,703|||||||||
 Jan 2022|35,174|20,356|9,519|||||||||
 Dec 2021|26,464|16,103|7,856|||||||||
 Nov 2021|26,623|15,504|7,478|||||||||
@@ -96,6 +97,7 @@ Oct 2018|Unavailable|
 ## Landing Pages 
 | Month | Top Landing Pages | Sessions | 
 | :----- | :---------------- | :-------- | 
+| February 2022| [Homepage](onrr.gov/) <br> [News Releases](https://www.onrr.gov/about/newsreleases.htm) <br> [NYMEX](https://www.onrr.gov/valuation/nymex.htm)  |9,860<br>1,687<br>1,582|
 | January 2022| [Homepage](onrr.gov/) <br> [News Releases](https://www.onrr.gov/about/newsreleases.htm) <br> [NYMEX](https://www.onrr.gov/valuation/nymex.htm)  |10,607<br>1,843<br>1,433|
 | December 2021| [Homepage](onrr.gov/) <br> [News Releases](https://www.onrr.gov/about/newsreleases.htm) <br> Not set |9,096<br>1,709<br>975|
 | November 2021| [Homepage](onrr.gov/) <br> [News Releases](https://www.onrr.gov/about/newsreleases.htm) <br> [NYMEX](https://www.onrr.gov/valuation/nymex.htm) |8,939<br>1,506<br>985|
@@ -143,6 +145,7 @@ Oct 2018|Unavailable|
 ## Most Viewed Pages 
 | Month | Top Pages | Pageviews| 
 | :----- | :---------------- | :-------- | 
+| February 2022| [Homepage](https://www.onrr.gov/) <br>[NYMEX](https://www.onrr.gov/valuation/nymex.htm) <br>[Royalty Reporting](https://www.onrr.gov/reportpay/royalty-reporting.htm)<br> |11,618<br>1,933<br>1,812|
 | January 2022| [Homepage](https://www.onrr.gov/) <br> [Royalty Reporting](https://www.onrr.gov/reportpay/royalty-reporting.htm)<br>[News Releases](https://www.onrr.gov/about/newsreleases.htm) <br> |12,595<br>2,057<br>1,877|
 | December 2021| [Homepage](https://www.onrr.gov/) <br> [News Releases](https://www.onrr.gov/about/newsreleases.htm) <br> [Royalty Reporting](https://www.onrr.gov/reportpay/royalty-reporting.htm) |10,706<br>1,739<br>1,608|
 | November 2021|[Homepage](https://www.onrr.gov/) <br>[News Releases](https://www.onrr.gov/about/newsreleases.htm) <br>[Royalty Reporting](https://www.onrr.gov/reportpay/royalty-reporting.htm)  |10,657<br>1,599<br>1,446|
@@ -190,6 +193,7 @@ Oct 2018|Unavailable|
 ## Referrers
 | Month | Referrer | Sessions | 
 | :----- | :---------------- | :-------- |
+| Feb 2022 |Direct<br>Google<br>Bing|10,101<br>4,177<br>2,620|
 | Jan 2022 |Direct<br>Google<br>Bing|11,476<br>4,583<br>2,712|
 | Dec 2021 |Direct<br>Google<br>Bing|9,501<br>3,477<br>2,152|
 | Nov 2021 |Direct<br>Google<br>Bing|9,038<br>3,458<br>2,074|
