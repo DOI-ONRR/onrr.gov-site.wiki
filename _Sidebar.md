@@ -33,6 +33,7 @@
 
 #### Content Management System (CMS)
 * [Adding content internal checklist](Adding-content-internal-checklist)
+* [CMS user guide](CMS-user-guide)
 
 #### Design & user research processes
 * [User centered design process](User-Centered-Design-Process)
