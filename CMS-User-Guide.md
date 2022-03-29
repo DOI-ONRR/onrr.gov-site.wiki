@@ -22,4 +22,4 @@
 
 # Linking to PDFs and other documents
 
-# Update pricing collections
+# Updating pricing collections
