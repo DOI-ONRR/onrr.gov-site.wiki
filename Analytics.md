@@ -349,6 +349,7 @@ Percentages are percentages of total sessions.  Browsers used by 10% or more of 
 ## Downloads
 | Month | Top Files | Downloads | 
 | :----- | :--------------------- | :--------- | 
+| Mar 2022|[Active Leases](https://www.onrr.gov/ReportPay/PDFDocs/ALwState.xlsx)<br>[Cross-Reference Lease to Agreement Number](https://www.onrr.gov/reportpay/PDFDocs/XREF.txt)<br>[Dear Reporter Letter: File Structure Change](https://www.onrr.gov/PDFDocs/Dear.Reporter.Letter.File.Structure.Change.pdf)<br>|279<br>206<br>204|
 | Feb 2022|[Active Leases](https://www.onrr.gov/ReportPay/PDFDocs/ALwState.xlsx)<br>[Cross-Reference Lease to Agreement Number](https://www.onrr.gov/reportpay/PDFDocs/XREF.txt)<br>[Onshore Production Contacts](https://www.onrr.gov/reportpay/PDFDocs/OnshoreProductionContacts.pdf)<br>|240<br>193<br>172|
 | Jan 2022|[Oil & Gas Reporter Training January 2022](https://www.onrr.gov/reportpay/training/pdf/Reporter.Training.Agenda.and.Registration.Information.pdf)<br>[Active Leases](https://www.onrr.gov/ReportPay/PDFDocs/ALwState.xlsx)<br>[Cross-Reference Lease to Agreement Number](https://www.onrr.gov/reportpay/PDFDocs/XREF.txt)<br>|282<br>262<br>183|
 | Dec 2021|[Active Leases](https://www.onrr.gov/ReportPay/PDFDocs/ALwState.xlsx)<br>[Cross-Reference Lease to Agreement Number](https://www.onrr.gov/reportpay/PDFDocs/XREF.txt)<br>[2014](https://www.onrr.gov/reportpay/PDFDocs/2014.pdf)<br>|221<br>153<br>123|
@@ -397,6 +398,7 @@ Percentages are percentages of total sessions.  Browsers used by 10% or more of 
 ## Outbound Links
 | Month | Top Links | Count | 
 | :----- | :--------------------- | :--------- | 
+| Mar 2022|[eCommerce](onrrreporting.onrr.gov)<br>[WebCenter Portal](portal.onrr.gov)<br>[NRRD Portal](revenuedata.doi.gov) |7,029<br>4,583<br>496|
 | Feb 2022|[eCommerce](onrrreporting.onrr.gov)<br>[WebCenter Portal](portal.onrr.gov)<br>[NRRD Portal](revenuedata.doi.gov) |6,035<br>3,535<br>341|
 | Jan 2022|[eCommerce](onrrreporting.onrr.gov)<br>[WebCenter Portal](portal.onrr.gov)<br>[NRRD Portal](revenuedata.doi.gov) |6,750<br>3,690<br>447|
 | Dec 2021|[eCommerce](onrrreporting.onrr.gov)<br>[WebCenter Portal](portal.onrr.gov)<br>[NRRD Portal](revenuedata.doi.gov) |6,262<br>3,746<br>286|
@@ -445,6 +447,7 @@ Percentages are percentages of total sessions.  Browsers used by 10% or more of 
 ## Site Searches
 | Month | Total Unique Searches | Top Terms | 
 | :----- | :--------------------- | :--------- | 
+| Mar 2022|1,879|emarf (47), log on (27), unbundling (25)|
 | Feb 2022|1,552|emarf (39), ogor (15), disposition codes (14)|
 | Jan 2022|1,787|emarf (54), training (32), unbundling (19)|
 | Dec 2021|1,289|emarf (35), ecommerce (15), change password (14)|
