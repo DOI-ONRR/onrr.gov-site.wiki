@@ -4,6 +4,7 @@ This page is to track site analytics.
 
 **Month**|**Page Views**|**Sessions**|**Users**|
 :-----:|:-----:|:-----:|:-----:|
+Mar 2022|36,546|21,333|9,897|
 Feb 2022|30,988|18,197|8,703|||||||||
 Jan 2022|35,174|20,356|9,519|||||||||
 Dec 2021|26,464|16,103|7,856|||||||||
@@ -52,6 +53,7 @@ Oct 2018|33,620|17,562|7,212|481|965|148|118|115|66|12|24|6
 ## Monthly Dashboard Report
 **Month**|**Report**|
 :-----:|:-----:|
+Mar 2022|Unable to generate unsampled version. Will check back later.|
 Feb 2022|[Feb 2022 Dashboard](https://github.com/ONRR/research/blob/master/onnr-dot-gov-research/analytics/FY22/onrr.gov_2022_02.pdf)|
 Jan 2022|[Jan 2022 Dashboard](https://github.com/ONRR/research/blob/master/onnr-dot-gov-research/analytics/FY22/onrr.gov_2022_01.pdf)|
 Dec 2021|[Dec 2021 Dashboard](https://github.com/ONRR/research/blob/master/onnr-dot-gov-research/analytics/FY22/onrr.gov_2022_12.pdf)|
