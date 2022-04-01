@@ -248,6 +248,7 @@ Oct 2018|Unavailable|
 Percentage of users.
 | Month | Desktop | Tablet | Mobile | 
 | :----- | :------- | :------ | :------ |
+| Mar 2022| 90.13% | 3.20% | 6.67% |
 | Feb 2022| 90.58% | 3.39% | 6.03% |
 | Jan 2022| 91.17% | 3.38% | 5.45% |
 | Dec 2021| 91.45% | 3.26% | 5.29% |
@@ -299,6 +300,7 @@ Percentages are percentages of total sessions.  Browsers used by 10% or more of 
 
 | Month | Desktop Browsers | Mobile Browsers | Tablet Browsers |
 | :---- | :--------------- | :-------------- | :-------------- | 
+| Mar 2022 |**Chrome (51.28%)**<br>**Edge (20.70%)** <br> **Internet Explorer (16.78%)** <br>Firefox (1.54%)| Safari (2.78%)<br>Chrome (1.85%)  | Internet Explorer (3.41%) |
 | Feb 2022 |**Chrome (49.81%)**<br>**Edge (20.66%)** <br> **Internet Explorer (17.62%)** <br>Firefox (1.85%)<br>Safari (1.01%)| Safari (2.90%)<br>Chrome (1.50%)  | Internet Explorer (3.85%) |
 | Jan 2022 |**Chrome (50.41%)**<br>**Edge (20.45%)** <br> **Internet Explorer (18.07%)** <br>Firefox (1.91%)| Safari (2.24%)<br>Chrome (1.36%)  | Internet Explorer (3.92%) |
 | Dec 2021 |**Chrome (49.29%)** <br> **Internet Explorer (20.27%)** <br>**Edge (18.00%)**<br>Firefox (2.10%)| Safari (2.44%)<br>Chrome (1.20%)  | Internet Explorer (4.87%) |
