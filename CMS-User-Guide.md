@@ -178,6 +178,7 @@ To create cards within a page:
 
 ![Image of the Layout Column Block added to the Page](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/adjust_3.png)
 
+6. Remember to click all “Check Mark” buttons at the top right of each page to save your work!
 7. Great examples of different content dimension options can be found in the following CMS pages:
     - Compliance overview, for cards with 12 width, then content within cards as 8 width and images within cards as 4 width
         - https://dev-onrr-cms.app.cloud.gov/admin/content/pages/22
