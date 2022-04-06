@@ -84,6 +84,34 @@ To create tabs within a page:
 
 # Setting up accordions
 
+To create expansion panels with a page:
+1. Navigate to the page you want to modify
+2. Scroll down to the “Page Blocks” section 
+3. Decide if you need to create a new accordion or if you can apply an existing one
+4. To add an existing accordion, click the “Add Existing” drop down and select “Expansion Panel”
+    - Then, search for the existing expansion panel you want to add
+    - Since all of the content will already be in the existing expansion panel, there is no need to add any, and your task is complete
+5. To create a new accordion, click the “Create New” drop down and select “Expansion Panel” as seen in the image below:  
+
+![](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/acc_1.png)  
+
+6. This will open a “Creating Item in Expansion Panel” window
+    - Set the status to published
+    - Create a tab block label 
+7. Still within the “Creating Item in Expansion Panel” window, you will first need to create an “Expansion Panel Block Label” for each accordion you want to have.
+    - The labels will appear in orange within the Expansion Panel Blocks
+
+![](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/acc_2.png)
+
+8. Add content you want within a given accordion below the appropriate orange Expansion Panel Label   
+9. Remember to click all “Check Mark” buttons at the top right of each page to save your work!
+10. Great examples of accordions can be found in the following CMS pages:
+    - The Unbundling tab of Valuation and Pricing, for a single accordion used as a warning
+        - https://dev-onrr-cms.app.cloud.gov/admin/content/pages/50
+    - The Indian Payor Handbook Chapters 2 and 3, for complex accordions within 2nd level tabs
+        - https://dev-onrr-cms.app.cloud.gov/admin/content/pages/99
+    - Any of the Contacts – Troubleshooting tabs, for accordion-heavy content
+
 # Setting up cards
 
 # Adjusting content dimensions
