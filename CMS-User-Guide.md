@@ -84,7 +84,7 @@ To create tabs within a page:
 
 # Setting up accordions
 
-To create expansion panels with a page:
+To create expansion panels within a page:
 1. Navigate to the page you want to modify
 2. Scroll down to the “Page Blocks” section 
 3. Decide if you need to create a new accordion or if you can apply an existing one
@@ -113,6 +113,49 @@ To create expansion panels with a page:
     - Any of the Contacts – Troubleshooting tabs, for accordion-heavy content
 
 # Setting up cards
+
+To create cards within a page:
+1. Navigate to the page you want to modify
+2. Scroll down to the “Page Blocks” section 
+3. Decide if you need to create a new card block or if you can apply an existing one
+4. To add an existing card block, click the “Add Existing” drop down and select “Card Block”
+    - Then, search for the existing card block you want to add
+    - Since all of the content will already be in the existing card block, there is no need to add any, and your task is complete
+5. To create a new card block, click the “Create New” drop down and select “Card Block” as seen in the image below:
+
+![](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/card_1.png)
+
+6. This will open a “Creating Card Block” window (pictured below)
+    - Set the Status to published
+    - Create a Block Label 
+    - Choose a Block Color
+        - Secondary Blue – Contact Info
+        - Yellow – Cautions and Announcements
+        - Purple – Information and Contact Us/Troubleshooting
+        - Primary Blue – Everything else
+        - Specifically for the Homepage: Primary Blue = Nav Categories, Secondary Blue = Quick Actions, Yellow = Announcements, Purple = Documents (press releases, reporter letters), Green = NRRD
+    - Decide the “Block V Col”
+        - 12 for full page length
+        - 6 for half page length
+        - 4 for 1/3 page length
+    - Decide if you want your cards to have Equal Column Height
+    - Then finally, add your content   
+
+![](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/card_2.png)
+
+7. Remember to click all “Check Mark” buttons at the top right of each page to save your work!
+8. Great   examples of card blocks can be found in the following CMS pages:
+    - 2016 Processed Gas Example for yellow caution and purple info cards. Cards are usually length size 4 (taking up 1/3 the page) and organized on the right-hand side of the page. Equal Column Height is mostly disabled (within the detailed example) so that the card is only the size/height of the content within it.
+        - https://dev-onrr-cms.app.cloud.gov/admin/content/pages/68
+    - The ‘How to Appeal’ and ‘Sureties’ tabs within Appeals for purple info cards of equal column heights. How to Appeal shows card lengths of 4 and 8. Sureties cards at all length 4.
+        - https://dev-onrr-cms.app.cloud.gov/admin/content/pages/27
+    - The ‘Current’ tab within Information Collection Requests page to show purple info cards of equal card height, and also links to other ONRR webpages with each card.
+        - https://dev-onrr-cms.app.cloud.gov/admin/content/pages/46
+    - The Oil & Gas Production – References – Training card for 2 columns within 1 card
+        - https://dev-onrr-cms.app.cloud.gov/admin/content/pages/19
+    - When the Contacts collections are completed, these will be great example of complex compiling of cards.
+
+
 
 # Adjusting content dimensions
 
