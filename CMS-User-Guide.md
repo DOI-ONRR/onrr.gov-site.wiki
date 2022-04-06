@@ -155,9 +155,36 @@ To create cards within a page:
         - https://dev-onrr-cms.app.cloud.gov/admin/content/pages/19
     - When the Contacts collections are completed, these will be great example of complex compiling of cards.
 
-
-
 # Adjusting content dimensions
+
+1. For all page builder options (Content Block, Tab Block, Card Block, and Expansion Panel), there is the “Block V Col” input option within each Block. 
+2. You can adjust this “Block V Col” in the following ways:
+    - 12 = full page width
+    - 8 = 2/3 page width
+    - 6 = 1/2 page width
+    - 4 = 1/3 page width
+3. Instead of manually adjusting “Block V Col” for each Block, you can instead use the “Layout Column Block”
+    - This is found under Page Blocks, within Add Existing:
+
+![Image of the Page Block with "Add Existing" button clicked to show the "Add Existing Layout Column Block" option](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/adjust_1.png)
+
+4. Within the Layout Column Block, you have the option to set the width to 4 (1/3 page width) and 8 (2/3 page width)
+
+![Image of the Layout Column Block, showing the width options of 8 and 4](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/adjust_2.png)
+
+5. When you add a Layout Column Block, they act much like the orange Tab Block Labels and orange Expansion Block Labels described in sections above. 
+    - You put content you want to have a specific page width under the purple Layout Column Block.
+    - Content beneath the Layout Column Block should have their “Block V Col” with set to 12, as there is no need to adjust since that is the Layout Column Block function
+
+![Image of the Layout Column Block added to the Page](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/adjust_3.png)
+
+7. Great examples of different content dimension options can be found in the following CMS pages:
+    - Compliance overview, for cards with 12 width, then content within cards as 8 width and images within cards as 4 width
+        - https://dev-onrr-cms.app.cloud.gov/admin/content/pages/22
+    - Oil and Gas Production – References tab for cards with varying widths of 4, 6, and 8
+        - https://dev-onrr-cms.app.cloud.gov/admin/content/pages/19
+    - Indian Resources – Assistance – FIMO tab for an example of using the Layout Column Blocks
+        - https://dev-onrr-cms.app.cloud.gov/admin/content/pages/23
 
 # Adding images and proper tagging
 
