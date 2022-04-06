@@ -19,11 +19,11 @@ To create a new webpage:
 1. Navigate to the Content section and click on Pages
 2. Click the ‘Plus’ button on the top right of the Pages display
 
-![](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/webpage_1.png)
+![Image of the main CMS page](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/webpage_1.png)
 
 3. Clicking the ‘Plus’ button will open a new ‘Creating Item in Pages’ display, as shown below: 
 
-![](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/webpage_2.png)
+![Image of the ‘Creating Item in Pages’ display, with sections described in Step 4 below](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/webpage_2.png)
 
 4. Fill out the following information:
     - Set the Status to ‘Published’  
@@ -53,27 +53,27 @@ To create tabs within a page:
     - Then, search for the existing tab block you want to add
     - Since all of the content will already be in the existing tab block, there is no need to add any, and your task is complete
 
-![](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/tabs_1.png)
+![Image of the Page Block with "Add Existing" button clicked to show the "Add Existing Tab Block" option](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/tabs_1.png)
 
 5. To create a new Tab Block, click the “Create New” drop down and select “Tab Block” as seen in the image below:  
 
-![](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/tabs_2.png)
+![Image of the Page Block with "Create New" button clicked to show the "Create New Tab Block" option](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/tabs_2.png)
 
 6. This will open a “Creating Item in Tab Block” window
     - Set the status to published
     - Create a tab block label 
 
-![](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/tabs_3.png)
+![Image of the “Creating Item in Tab Block” window, with the Status and Lab Block Label inputs highlighted](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/tabs_3.png)
 
 7. For each tab, you will need to first create a “Tab Block Label”
     - Add tab block labels by clicking the “Create New” dropdown and selecting “Tab Block Label”
     - The labels will appear in orange within the Tab Blocks panel
 
-![](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/tabs_4.png)
+![Image of the Tab Block with "Create New" button clicked to show the "Create New Tab Block Label" option](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/tabs_4.png)
 
 8. Add the content you want within a tab below the orange tab block label
 
-![](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/tabs_5.png)
+![Image of a completed tab block showing the orange tab block labels with card and content blocks beneath](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/tabs_5.png)
 
 9. Remember to click all “Check Mark” buttons at the top right of each page to save your work!
 10. Great examples of tabs and nested tabs can be found on the following CMS pages:
@@ -93,7 +93,7 @@ To create expansion panels within a page:
     - Since all of the content will already be in the existing expansion panel, there is no need to add any, and your task is complete
 5. To create a new accordion, click the “Create New” drop down and select “Expansion Panel” as seen in the image below:  
 
-![](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/acc_1.png)  
+![Image of the Page Block with "Create New" button clicked to show the "Create New Expansion Panel" option](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/acc_1.png)  
 
 6. This will open a “Creating Item in Expansion Panel” window
     - Set the status to published
@@ -101,7 +101,7 @@ To create expansion panels within a page:
 7. Still within the “Creating Item in Expansion Panel” window, you will first need to create an “Expansion Panel Block Label” for each accordion you want to have.
     - The labels will appear in orange within the Expansion Panel Blocks
 
-![](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/acc_2.png)
+![Image of a completed expansion panel block showing the orange expansion panel labels with card and content blocks beneath](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/acc_2.png)
 
 8. Add content you want within a given accordion below the appropriate orange Expansion Panel Label   
 9. Remember to click all “Check Mark” buttons at the top right of each page to save your work!
@@ -123,7 +123,7 @@ To create cards within a page:
     - Since all of the content will already be in the existing card block, there is no need to add any, and your task is complete
 5. To create a new card block, click the “Create New” drop down and select “Card Block” as seen in the image below:
 
-![](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/card_1.png)
+![Image of the Page Block with "Create New" button clicked to show the "Create New Card Block" option](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/card_1.png)
 
 6. This will open a “Creating Card Block” window (pictured below)
     - Set the Status to published
@@ -141,7 +141,7 @@ To create cards within a page:
     - Decide if you want your cards to have Equal Column Height
     - Then finally, add your content   
 
-![](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/card_2.png)
+![Image of the Card Block input items, which are listed above in Step 6](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/card_2.png)
 
 7. Remember to click all “Check Mark” buttons at the top right of each page to save your work!
 8. Great   examples of card blocks can be found in the following CMS pages:
