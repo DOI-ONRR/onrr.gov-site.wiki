@@ -45,6 +45,43 @@ To create a new webpage:
 
 # Setting up tabs
 
+To create tabs within a page:
+1. Navigate to the page you want to modify
+2. Scroll down to the “Page Blocks” section 
+3. Decide if you need to create a new Tab Block or if you can apply an existing one
+4. To add an existing tab block, click the “Add Existing” drop down and select “Tab Block”
+    - Then, search for the existing tab block you want to add
+    - Since all of the content will already be in the existing tab block, there is no need to add any, and your task is complete
+
+![](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/tabs_1.png)
+
+5. To create a new Tab Block, click the “Create New” drop down and select “Tab Block” as seen in the image below:  
+
+![](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/tabs_2.png)
+
+6. This will open a “Creating Item in Tab Block” window
+    - Set the status to published
+    - Create a tab block label 
+
+![](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/tabs_3.png)
+
+7. For each tab, you will need to first create a “Tab Block Label”
+    - Add tab block labels by clicking the “Create New” dropdown and selecting “Tab Block Label”
+    - The labels will appear in orange within the Tab Blocks panel
+
+![](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/tabs_4.png)
+
+8. Add the content you want within a tab below the orange tab block label
+
+![](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/tabs_5.png)
+
+9. Remember to click all “Check Mark” buttons at the top right of each page to save your work!
+10. Great examples of tabs and nested tabs can be found on the following CMS pages:
+    - 2016 Processed Gas Example, for complex 1st and 2nd level tabs
+        - https://dev-onrr-cms.app.cloud.gov/admin/content/pages/68
+    - Payment Options, for simple 1st level tabs
+        - https://dev-onrr-cms.app.cloud.gov/admin/content/pages/21
+
 # Setting up accordions
 
 # Setting up cards
