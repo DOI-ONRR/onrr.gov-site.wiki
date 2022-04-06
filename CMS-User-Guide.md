@@ -19,11 +19,11 @@ To create a new webpage:
 1. Navigate to the Content section and click on Pages
 2. Click the ‘Plus’ button on the top right of the Pages display
 
-![Image of the main CMS page](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/webpage_1.png)
+![Image of the main CMS page, with the Pages location and Plus button highlighted](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/webpage_1.png)
 
 3. Clicking the ‘Plus’ button will open a new ‘Creating Item in Pages’ display, as shown below: 
 
-![Image of the ‘Creating Item in Pages’ display, with sections described in Step 4 below](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/webpage_2.png)
+![Image of the ‘Creating Item in Pages’ display, showing the sections described in Step 4 below](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/webpage_2.png)
 
 4. Fill out the following information:
     - Set the Status to ‘Published’  
