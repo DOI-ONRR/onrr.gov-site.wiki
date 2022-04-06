@@ -256,6 +256,104 @@ To create cards within a page:
 
 # Adding documents and proper tagging
 
+To add PDFs, Microsoft, text, and other documents:
+1. Navigate to the page where you want the document posted
+2. Within the page, scroll down to the “File Name” section
+3. Click the “Upload File” button:
+
+![Image of the File Name section of a page, with the Upload File button highlighted](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/docs_1.png)
+
+4. This will open a new window where you can drag and drop the document from your computer into the upload window, then click the “Done” button:
+
+![Image of the Upload File window](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/docs_2.png)
+
+5. The file will now appear under the “File Name” section of the page
+6. Click on the document, and a Page File window will appear for you to edit the file’s metadata
+    - Update the Title to be clear and concise
+    - Add Tags to help describe the document location with the website page hierarchy and general content
+        - For example, documents associated with the Indian Payor Handbook have tags consisting of “Handbook” Indian Payor Handbook” “IPH”
+        - While not all tags have spaces in between works, we are now implementing spacing going forward
+
+![Image of the Page File window, with Title and Tags input fields highlighted](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/docs_3.png)
+
+7. Remember to click all “Check Mark” buttons at the top right of each page to save your work!
+8. Your document is now uploaded properly
+9. You can search for and edit documents within the “pdfs” File Library
+    - Documents need to be initially added to a page, but then editing and updating can occur within the File Library
+
+![Image of the pdfs File Library](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/docs_4.png)
+
 # Linking to PDFs and other documents
 
+Now that your document is properly uploaded and tagged, you are ready to link the document in a webpage
+1. Navigate to the page you want to add your document to
+2. Within the page, select the Page Block where you want the document to be linked
+3. Type in the text you want to display for the document link, then highlight and right click the text
+4. An option bar will appear:
+
+![Image of the option bar with the "inline" button highlighted](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/docs_5.png)
+
+5. Click the “Inline” button, and a window with a list of all documents will appear
+    - Documents saved to that specific page should appear fist
+    - You can also use the keyword search feature to find your document
+
+![Image of the "inline" window highlighting the keyword search](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/docs_6.png)
+
+6. Find the document you want to add, then click on the document name
+    - The document will be listed above the “Inline” label and search options
+7. Once you see your document selected, click the “Add” button
+
+![Image showing the document selected within the "inline" window, with the Add button highlighted](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/docs_7.png)
+
+8. Once the Add button is clicked, the document is now linked in the Block Content
+
+![Image of the linked document within the Content Block](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/docs_8.png)
+
+10. Remember to click all “Check Mark” buttons at the top right of each page to save your work!
+9. **To add multiple documents as a list**: instead of typing out the text you want to display for the document link, just do a space then highlight and right click that space like in Step 3
+10. Open the “Inline” option again and make the following selections:
+    - Label = Replace
+    - Type = List
+11. Once you update the Label and Type selection options, search for the documents you want to list
+12. Click on the documents one at a time, and you should see them listed like in Step 6 above
+13. Once you have all documents listed, click Add
+
+![Image of the "inline" window with the Label and Type options highlighted](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/docs_9.png)
+
+14. You should then see the documents links as a list in your Content Block
+    - The document links will have the same name as the document file name
+
+![Image of the completed documents link list in the Content Block](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/docs_10.png)
+
+15. Remember to click all “Check Mark” buttons at the top right of each page to save your work!
+16. Troubleshooting Note: If you see multiple “PDF” icons on the dev site, it means you added and improperly deleted the linked document multiple times. To fix this, you will have to delete the entire line of text (or list) and start over. It is a frustrating bug that will hopefully get fixed.
+
 # Updating pricing collections
+
+## Indian Gas Major Portion Pricing
+
+1.  Navigate to the Indian Gas Major Portion Pricing collection
+2.  Click on the “Plus” to add a new item as shown below: 
+
+![Image of the Indian Gas Major Portion content page, with location and Plus button highlighted](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/IGMP_1.png)
+
+3. Clicking the ‘Plus’ button will open a new ‘Creating Item in Indian Gas Major Portion’ display, as shown below:
+
+![Image of the "Creating Item in Indian Gas Major Portion" window, showing the option fields described in Step 4](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/IGMP_2.png)
+
+4. In this display there are several fields to fill out
+    - Under “Status” select “Published”
+    - Under “Spreadsheet” select “Upload File from Device” and upload the month that you want to add. There is a separate spreadsheet for each month and year so there will be 12 spreadsheets to upload annually. Refer to existing spreadsheets for an example if you are asked to create these spreadsheets.
+
+![Image of the Upload File window](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/IGMP_3.png) 
+
+5. Under “Index Zone” select “Create New” and then type in your “Designated Area”, “Price”, and “Due Date” as shown below. You will need to do this for each Index Zone you are adding. 
+
+![Image of the Create New window, showing options listed in Step 5](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/IGMP_4.png)
+
+6. This is what a completed month looks like once you’ve added all information
+
+![Image of a completed moth, with Status, Spreadsheet, Date, and Index Zones filled out](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/IGMP_5.png)
+
+7. Remember to click all “Check Mark” buttons at the top right to save your work!
+8. Repeat steps 1-5 for each month that you are adding to the site. 
