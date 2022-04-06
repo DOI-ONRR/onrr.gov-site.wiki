@@ -188,7 +188,64 @@ To create cards within a page:
 
 # Adding images and proper tagging
 
+1. Before adding an image to a page, you must first add the image to the Images File Library
+
+![Image of the Images File Library, with the file location and Plus button highlighted](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/image_1.png)
+
+2. Click the “Plus” button at the top right of the Images File Library
+    - This will give you the option to drag and drop your file into the library
+    - You can also click the 3 vertical dots to import a file from a url
+
+![Image of the Add File window, where you can drag and drop your file into the library](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/image_2.png)
+
+3. Once your image is added to the Images File Library, click on the image and fill out the following information:
+    - Title – give the image a clear title
+    - Description – add the appropriate Alt Text for 508 Compliance here
+    - Tags – Always include tags for the hierarchy of the image location plus any helpful descriptions
+        - Example, for Kimbra Davis’s director picture, tags include “About ONRR” “Organization & Leadership” “Leadership” “Director Pic” “Kimbra Davis”
+
+![Example of the Image data needed to be filled out, as explained in Step 3 above](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/image_3.png)
+
+4. Remember to click all “Check Mark” buttons at the top right of each page to save your work!
+5. Please browse the Images File Library to better familiarize yourself with proper methods of titles, alt text, and tagging
+    - https://dev-onrr-cms.app.cloud.gov/admin/files/folders/8b8666f8-5267-4480-93a6-0943d6ad1277
+6. Once the image and all the image’s metadata is saved within the Images File Library, you can now add it to a page
+    - Navigate to your desired page and content block that you want the image added
+    - Within the Block Content, click the grey “Plus” button on the left side, and click the image icon
+    - Select the option to Choose File from Library
+    - The Images File Library will appear, then you can search for your desired image by the image title.
+    - Click the circle to the left of the image title to select it, then click the “Check Mark” button at the top right to save and add it to your page
+    - Your image is now incorporated as part of your page content!
+
+![Image of the Block Content, with the Plus button and add image icon highlighted](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/image_4.png)
+
+![Image of the Opload File from Device window, with Choose File from Library highlighted](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/image_5.png)
+
+![Image of the Images File Library, with the search and save functions highlighted](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/image_6.png)
+
+7. Remember to click all “Check Mark” buttons at the top right of each page to save your work!
+
 # Adjusting images
+
+1. Once you have an image uploaded and saved on a page, there are a few options to adjust the alignment and dimensions
+2. To adjust image alignment:
+    - Click on the image within your page, and a grey box with 4 black dots will appear at the top right side of the image.
+    - Click on this box, and you will get the option to align the image to the right, center, or left of the page
+
+![Example image showing the alignment options](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/image_7.png)
+
+3. To adjust image width and height:
+    - Scroll down below the image, and there are input options to adjust the width and height
+    - You have to manually decide how you want these width and height numbers to change, so it can take some guesswork to get your ideal image size
+
+![Example image showing the Width and Heights adjustment options](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/image_8.png)
+
+4. Remember to click all “Check Mark” buttons at the top right of each page to save your work!
+5. Great examples of different image dimension options can be found in the following CMS pages:
+    - Indian Pricing – How to Value – Gas tab for images within Content Blocks with a width of 6, with left alignment
+        - https://dev-onrr-cms.app.cloud.gov/admin/content/pages/34
+    - How Leasing Works – Lease Management tabs for images within width 2 Content Blocks, with center alignment
+        - https://dev-onrr-cms.app.cloud.gov/admin/content/pages/10
 
 # Creating tables
 
