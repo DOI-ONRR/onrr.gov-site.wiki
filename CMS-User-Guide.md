@@ -356,4 +356,4 @@ Now that your document is properly uploaded and tagged, you are ready to link th
 ![Image of a completed moth, with Status, Spreadsheet, Date, and Index Zones filled out](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/IGMP_5.png)
 
 7. Remember to click all “Check Mark” buttons at the top right to save your work!
-8. Repeat steps 1-5 for each month that you are adding to the site. 
+8. Repeat steps 1-5 for each month that you are adding to the site
