@@ -10,7 +10,7 @@ After our team worked on the [Natural Resources Revenue Data](https://revenuedat
 
 ONRR.gov is the main website for the Office of Natural Resources Revenue (ONRR) at the U.S. Department of the Interior. ONRR manages and ensures full payment of revenues owed for the development of the Nation’s energy and natural resources on the Outer Continental Shelf and onshore Federal and Indian lands.
 
-We are transitioning onrr.gov from Dreamweaver on a Bureau of Safety and Environmental Enforcement (BSEE) server to a modern, ONRR-controlled framework. We are also incorporating [user-centered design](https://github.com/ONRR/nrrd/wiki/User-Centered-Design-Process) and [508 compliance](https://github.com/ONRR/onrr.gov-site/wiki/Accessibility) into the new site.
+We are transitioning onrr.gov from Dreamweaver on a Bureau of Safety and Environmental Enforcement (BSEE) server to a modern, ONRR-controlled framework. We are also incorporating [user-centered design](https://github.com/ONRR/nrrd/wiki/User-Centered-Design-Process), [508 compliance](https://github.com/ONRR/onrr.gov-site/wiki/Accessibility), and a [Content Management System (CMS)](https://github.com/ONRR/onrr.gov-site/wiki/CMS-user-guide) into the new site.
 
 
 ### Participating in user research
