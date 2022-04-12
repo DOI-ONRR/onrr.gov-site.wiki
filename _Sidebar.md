@@ -8,10 +8,6 @@
 
 #### How we work
 * [Github](Using-github)
-* [Joining the team](Joining-the-ONRR.gov-project-team)
-* [Working as a distributed team](Basics-for-making-distributed-work-work)
-* [Planning and organizing our work](Planning-and-organizing-our-work)
-* [Sample retro doc](Sample-retro-doc)
 * [How to update onrr.gov](How-to-Update-ONRR.gov)
 
 #### Development
