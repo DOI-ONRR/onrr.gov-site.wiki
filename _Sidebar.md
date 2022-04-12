@@ -43,6 +43,7 @@
 * [Design and research in the federal government](What-you-need-to-know-about-doing-design-and-research-in-the-federal-government)
 * [Shaping process](Shaping-Process)
 
+For details about our processes see our <a href="https://github.com/ONRR/nrrd/wiki">Natural Resources Revenue Data wiki</a>.
 
 
 
