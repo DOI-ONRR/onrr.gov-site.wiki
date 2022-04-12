@@ -69,7 +69,8 @@ We make the requested changes in the development site first. We then notify the 
 1. Navigate to Y(iondeniisp01):\assets and open up the “IBMP” excel file
 1. Paste the prices copied from the shared spreadsheet in step 2 into the “IBMP” spreadsheet in step 3.
 1. Check the dev site to make sure the most recent month is updated
-1. Once verifying that the dev site is updated, send the following link to the MSA team member for review: https://www.onrr.gov/valuation/IndianOilIBMP.htm
+1. Once verifying that the dev site is updated, send the following link to the MSA team member for review: 
+http://2017onrr/valuation/IndianOilIBMP.htm
 1. Once the MSA team member approves the changes, you can make the updates live.
 1. To make the changes live:
    * Copy the “IBMP” excel file from Y(iondeniisp01):\assets to Z(isehrnpubstg01):\assets
