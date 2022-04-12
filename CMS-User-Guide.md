@@ -12,6 +12,10 @@
   * [Adding documents and proper tagging](CMS-user-guide#Adding-documents-and-proper-tagging)
   * [Linking to PDFs and other documents](CMS-user-guide#Linking-to-PDFs-and-other-documents)
   * [Updating pricing collections](CMS-user-guide#Updating-pricing-collections)
+      * [Indian Gas Major Portion Pricing](CMS-user-guide##Indian-Gas-Major-Portion-Pricing)
+      * [Indian Gas Major Portion Pricing](CMS-user-guide##Indian-Gas-Index-Zone-Pricing)
+      * [Indian Gas Major Portion Pricing](CMS-user-guide##IBMP-Pricing)
+      * [Indian Gas Major Portion Pricing](CMS-user-guide##NYMEX-Pricing)
 
 # Building a new webpage
 
@@ -357,3 +361,9 @@ Now that your document is properly uploaded and tagged, you are ready to link th
 
 7. Remember to click all “Check Mark” buttons at the top right to save your work!
 8. Repeat steps 1-5 for each month that you are adding to the site
+
+##Indian Gas Index Zone Pricing
+
+##IBMP Pricing
+
+##NYMEX Pricing
