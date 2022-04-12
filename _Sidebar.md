@@ -8,7 +8,7 @@
 
 #### How we work
 * [Github](Using-github)
-* [How to update onrr.gov](How-to-Update-ONRR.gov)
+* [How to update onrr.gov legacy site](How-to-Update-ONRR.gov)
 
 #### Development
 * [Development site](Development-site)
