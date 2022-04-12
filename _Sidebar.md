@@ -23,6 +23,7 @@
 #### Content guidance
 * [Content style guide](Content-guide)
 * [Accessibility](Accessibility)
+* [Accessibility Policy](Accessibility-Policy)
 
 #### Measurement and evaluation
 * [Goals and metrics](Goals-and-metrics)
