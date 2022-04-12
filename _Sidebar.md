@@ -15,21 +15,21 @@
 * [Development site](Development-site)
 * [Releasing changes](Releasing-changes-to-production)
 
+#### Content Management System (CMS)
+* [Adding content internal checklist](Adding-content-internal-checklist)
+* [CMS user guide](CMS-user-guide)
+* [Content review process](Content-review-process)
+
+#### Content guidance
+* [Content style guide](Content-guide)
+* [Accessibility](Accessibility)
+
 #### Measurement and evaluation
 * [Goals and metrics](Goals-and-metrics)
 * [Analytics](Analytics)
   * [Analytics archive](analytics-archive)
 * [Analytics templates & instructions](https://github.com/ONRR/onrr.gov-site/wiki/Analytics-Templates-&-Instructions)
 * [User research plans & findings](https://github.com/ONRR/research/tree/master/onnr-dot-gov-research)
-
-#### Content and accessibility
-* [Content style guide](Content-guide)
-* [Accessibility](Accessibility)
-
-#### Content Management System (CMS)
-* [Adding content internal checklist](Adding-content-internal-checklist)
-* [CMS user guide](CMS-user-guide)
-* [Content review process](Content-review-process)
 
 For details about our processes see our <a href="https://github.com/ONRR/nrrd/wiki">Natural Resources Revenue Data wiki</a>.
 
