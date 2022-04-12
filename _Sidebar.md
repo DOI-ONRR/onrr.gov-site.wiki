@@ -1,4 +1,4 @@
-#### ONRR.gov Product framing
+#### ONRR.gov product framing
 * [Problem statement](Product-framing#problem-statement)
 * [Product vision](Product-framing#our-vision)
 * [User scenarios](Product-framing#key-scenarios)
@@ -7,10 +7,10 @@
 * [Prioritization scale](Prioritization-Scale)
 
 #### Using GitHub
-* [Getting Started with Github](Using-github)
-* [Github Labels](Github-Labels)
+* [Getting started with GitHub](Using-github)
+* [GitHub labels](Github-Labels)
 
-#### Legacy Site
+#### Legacy site
 * [How to update onrr.gov legacy site](How-to-Update-ONRR.gov)
 * [Development site](Development-site)
 * [Releasing changes](Releasing-changes-to-production)
@@ -30,6 +30,9 @@
   * [Analytics archive](analytics-archive)
 * [Analytics templates & instructions](https://github.com/ONRR/onrr.gov-site/wiki/Analytics-Templates-&-Instructions)
 * [User research plans & findings](https://github.com/ONRR/research/tree/master/onnr-dot-gov-research)
+
+
+***
 
 For details about our processes see our <a href="https://github.com/ONRR/nrrd/wiki">Natural Resources Revenue Data wiki</a>.
 
