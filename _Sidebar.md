@@ -22,7 +22,7 @@
 * [Analytics templates & instructions](https://github.com/ONRR/onrr.gov-site/wiki/Analytics-Templates-&-Instructions)
 * [User research plans & findings](https://github.com/ONRR/research/tree/master/onnr-dot-gov-research)
 
-#### Content & accessibility
+#### Content and accessibility
 * [Content style guide](Content-guide)
 * [Accessibility](Accessibility)
 
@@ -30,14 +30,6 @@
 * [Adding content internal checklist](Adding-content-internal-checklist)
 * [CMS user guide](CMS-user-guide)
 * [Content review process](Content-review-process)
-
-#### Design & user research processes
-* [User centered design process](User-Centered-Design-Process)
-* [Research norms and processes](Research-norms-and-processes) 
-* [Usability testing process](Usability-Testing-Process)
-* [Observing user research](Observing-user-research)
-* [Design and research in the federal government](What-you-need-to-know-about-doing-design-and-research-in-the-federal-government)
-* [Shaping process](Shaping-Process)
 
 For details about our processes see our <a href="https://github.com/ONRR/nrrd/wiki">Natural Resources Revenue Data wiki</a>.
 
