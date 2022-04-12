@@ -13,9 +13,9 @@
   * [Linking to PDFs and other documents](CMS-user-guide#Linking-to-PDFs-and-other-documents)
   * [Updating pricing collections](CMS-user-guide#Updating-pricing-collections)
       * [Indian Gas Major Portion Pricing](CMS-user-guide##Indian-Gas-Major-Portion-Pricing)
-      * [Indian Gas Major Portion Pricing](CMS-user-guide##Indian-Gas-Index-Zone-Pricing)
-      * [Indian Gas Major Portion Pricing](CMS-user-guide##IBMP-Pricing)
-      * [Indian Gas Major Portion Pricing](CMS-user-guide##NYMEX-Pricing)
+      * [Indian Gas Index Zone Pricing](CMS-user-guide##Indian-Gas-Index-Zone-Pricing)
+      * [Indian Oil Index-Based Major Portion Pricing (IBMP)](CMS-user-guide##IBMP-Pricing)
+      * [NYMEX Pricing](CMS-user-guide##NYMEX-Pricing)
 
 # Building a new webpage
 
