@@ -362,8 +362,8 @@ Now that your document is properly uploaded and tagged, you are ready to link th
 7. Remember to click all “Check Mark” buttons at the top right to save your work!
 8. Repeat steps 1-5 for each month that you are adding to the site
 
-##Indian Gas Index Zone Pricing
+## Indian Gas Index Zone Pricing
 
-##IBMP Pricing
+## IBMP Pricing
 
-##NYMEX Pricing
+## NYMEX Pricing
