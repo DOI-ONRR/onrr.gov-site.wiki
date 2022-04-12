@@ -22,14 +22,14 @@
 * [Analytics templates & instructions](https://github.com/ONRR/onrr.gov-site/wiki/Analytics-Templates-&-Instructions)
 * [User research plans & findings](https://github.com/ONRR/research/tree/master/onnr-dot-gov-research)
 
-#### Writing & content management
+#### Content & accessibility
 * [Content style guide](Content-guide)
-* [Content review process](Content-review-process)
 * [Accessibility](Accessibility)
 
 #### Content Management System (CMS)
 * [Adding content internal checklist](Adding-content-internal-checklist)
 * [CMS user guide](CMS-user-guide)
+* [Content review process](Content-review-process)
 
 #### Design & user research processes
 * [User centered design process](User-Centered-Design-Process)
