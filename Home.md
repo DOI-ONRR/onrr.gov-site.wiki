@@ -4,29 +4,22 @@
 
 <p align="center"><em>This wiki is home to our documentation for <a href="https://onrr.gov/">ONRR.gov</a>. <br>For details about our processes see our <a href="https://github.com/ONRR/nrrd/wiki">Natural Resources Revenue Data wiki</a>.</em></p>
 
-## Principles
+## Project Background
 
-Our working principles are based largely on those of [18F]( https://18f.gsa.gov/), with whom we partnered on earlier versions of the revenuedata.doi.gov site between 2014 and 2018.
+After we worked on the [Natural Resources Revenue Data](https://revenuedata.doi.gov/) website for several years, we were given the [ONRR.gov](https://www.onrr.gov/) website to modernize.
 
-### User-centered design and development
+We are transitioning onrr.gov from Dreamweaver on a BSEE server to a modern, ONRR-controlled framework. We are also incorporating [user-centered design](https://github.com/ONRR/nrrd/wiki/User-Centered-Design-Process) and [508 compliance](https://github.com/ONRR/onrr.gov-site/wiki/Accessibility) into the new site.
 
-Our team follows [user-centered design and development practices]( https://github.com/ONRR/onrr.gov-site/wiki/User-Centered-Design-Process) as best we can. We’re always looking for research participants to help us improve the site for users. If you’re interested in participating in a user research interview, please email us at onrrweb@onrr.gov.
+
+### Participating in user research
+
+Our team follows [user-centered design and development practices](https://github.com/ONRR/nrrd/wiki/User-Centered-Design-Process) as best we can. We’re always looking for research participants to help us improve the site for users. If you’re interested in participating in a user research interview, please email us at onrrweb@onrr.gov.
 
 ## Team
 
-Our team is comprised of:
-
-- product manager (1)
-- developers (2)
-- user experience designer (1)
-- content strategist (1)
-- program analysts (2)
-
-Our larger team includes data governance and data management specialists.
-
 We maintain a list of [current and past team members and contributors](https://github.com/ONRR/nrrd/blob/dev/humans.txt).
 
-We work in two-week sprints. You can track what we’re working on now by visiting our [milestones]( https://github.com/ONRR/onrr.gov-site/milestones).
+We work in two-week sprints. You can track what we’re working on now by visiting our [milestones](https://github.com/ONRR/onrr.gov-site/milestones).
 
 ## Participating in development
 We welcome contributions to the site. You can [add a new issue](https://github.com/ONRR/onrr.gov-site/issues/new) to make a suggestion or let us know about a bug. We also welcome code contributions in the form of pull requests. 
