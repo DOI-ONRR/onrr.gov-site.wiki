@@ -6,7 +6,7 @@
 
 ## Project Background
 
-After our team worked on the [Natural Resources Revenue Data](https://revenuedata.doi.gov/) website for several years, we were given the [ONRR.gov](https://www.onrr.gov/) website to modernize in 2019.
+After our team worked on the [Natural Resources Revenue Data](https://revenuedata.doi.gov/) website for several years, we were given the [ONRR.gov](https://www.onrr.gov/) website to modernize and started work on it in 2020.
 
 ONRR.gov is the main website for the Office of Natural Resources Revenue (ONRR) at the U.S. Department of the Interior. ONRR manages and ensures full payment of revenues owed for the development of the Nation’s energy and natural resources on the Outer Continental Shelf and onshore Federal and Indian lands.
 
