@@ -2,7 +2,7 @@
   <img src="https://raw.githubusercontent.com/ONRR/doi-extractives-data/research/assets/img/logo/NRRD_blog_mast.png" alt="Bison between two angle brackets"/>
 </p>
 
-<p align="center"><em>This wiki is home to our documentation for <a href="https://onrr.gov/">ONRR.gov</a>. <br>For details about our processes see our <a href="https://github.com/ONRR/nrrd/wiki">Natural Resources Revenue Data wiki</a>.</em></p>
+<p align="center"><em>This wiki is home to our documentation for <a href="https://onrr.gov/">ONRR.gov</a>. <br>For details about the Open Data, Design, and Development (ODDD) Team's processes see our <a href="https://github.com/ONRR/nrrd/wiki">Natural Resources Revenue Data wiki</a>.</em></p>
 
 ## Project Background
 
