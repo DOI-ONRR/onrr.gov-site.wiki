@@ -6,14 +6,14 @@
 * [Product risks](Product-framing#risks)
 * [Prioritization scale](Prioritization-Scale)
 
-#### How we work
-* [Github](Using-github)
-* [How to update onrr.gov legacy site](How-to-Update-ONRR.gov)
+#### Using GitHub
+* [Getting Started with Github](Using-github)
+* [Github Labels](Github-Labels)
 
-#### Development
+#### Legacy Site
+* [How to update onrr.gov legacy site](How-to-Update-ONRR.gov)
 * [Development site](Development-site)
 * [Releasing changes](Releasing-changes-to-production)
-* [Github Labels](Github-Labels)
 
 #### Measurement and evaluation
 * [Goals and metrics](Goals-and-metrics)
