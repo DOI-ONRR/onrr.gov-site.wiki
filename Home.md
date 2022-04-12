@@ -6,9 +6,9 @@
 
 ## Project Background
 
-After we worked on the [Natural Resources Revenue Data](https://revenuedata.doi.gov/) website for several years, we were given the [ONRR.gov](https://www.onrr.gov/) website to modernize.
+After our team worked on the [Natural Resources Revenue Data](https://revenuedata.doi.gov/) website for several years, we were given the [ONRR.gov](https://www.onrr.gov/) website to modernize in 2019.
 
-We are transitioning onrr.gov from Dreamweaver on a BSEE server to a modern, ONRR-controlled framework. We are also incorporating [user-centered design](https://github.com/ONRR/nrrd/wiki/User-Centered-Design-Process) and [508 compliance](https://github.com/ONRR/onrr.gov-site/wiki/Accessibility) into the new site.
+We are transitioning onrr.gov from Dreamweaver on a Bureau of Safety and Environmental Enforcement (BSEE) server to a modern, ONRR-controlled framework. We are also incorporating [user-centered design](https://github.com/ONRR/nrrd/wiki/User-Centered-Design-Process) and [508 compliance](https://github.com/ONRR/onrr.gov-site/wiki/Accessibility) into the new site.
 
 
 ### Participating in user research
