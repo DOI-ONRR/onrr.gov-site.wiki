@@ -502,5 +502,77 @@ Now that your document is properly uploaded and tagged, you are ready to link th
 
 # Contacts
 ## Adding a new contact in the collection
+Adding new contacts should only be done by the ODDD team.
+1. Navigate to the Contacts collection
+1. Click on the “Plus” to add a new item as shown below: 
+ 
+Alt text: Image of the main CMS page, with the Contacts location and Plus button highlighted.
+1. Clicking the ‘Plus’ button will open a new ‘Creating Item in Contacts’ display, as shown below:
+  
+Alt text: Image of the ‘Creating Item in Contacts’ display, showing the sections described in Step 4 below.
+1. Fill out fields for the contact group:
+* Status (required): select “Published”
+* Page (required)/Tab/Accordion: Type in the topics the contact is for. Page is required, tab and accordion are optional.
+
+Example: Page: Indian Services, Tab: Federal Indian Minerals Office (FIMO), Accordion: FIMO Headquarters Contacts
+
+Acceptable values:
+* Getting Started
+* System Access
+* Leases & Agreements
+* Oil & Gas Production
+  * Onshore
+  * Offshore
+* Oil & Gas Royalty
+* Oil & Gas Rent
+* Solid Minerals
+* Geothermal
+* Payments
+i.	Federal accounts receivable
+ii.	Indian accounts receivable
+iii.	Debt collection
+iv.	Other
+* Contact Info Updates
+* Valuation & Pricing
+* Compliance & Enforcement
+i.	Compliance
+ii.	Enforcement & Litigation Support
+iii.	Appeals & Sureties
+iv.	Cooperative Agreements
+* Indian Services
+i.	Regional IIMO Contacts
+ii.	Federal Indian Minerals Office (FIMO)
+1.	FIMO Headquarters Contacts
+2.	Albequerque, NM
+3.	Crownpoint, NM
+4.	Farmington, NM
+5.	Gallup, NM
+6.	Ignacio, CO
+7.	Shiprock, NM
+8.	Window Rock, AZ
+9.	Window Rock, NM
+iii.	Indian Energy Service Center (IESC)
+iv.	Tribal Contacts
+* Information requests
+* Website Feedback
+1. c.	Company Yn: Check “enabled” if the contact is associated to a company and should be included on the Contacts by Company page.
+d.	Letter: If the contact is associated to a company, indicate the letter it should be associated with on the A-Z navigation.
+e.	Header (required): Type in the value for the header bar for the group of contacts. In the example below, it would be “Alaska”.
+ 
+Alt text: Image of a contact group showing a header and three contact cards.
+f.	Company Name: If the contact is for a specific company, type in the company name. If the contact is for companies that start with a letter, type in “Companies starting with: A-C”. This will be used for the Contact by Company page.
+g.	Operator Number: If the contact is for a specific company, type in the operator number. This will be appended to the header, if present. Currently only used for offshore production contacts.
+h.	Agency: For Indian contacts that are with other agencies, type in the agency. This will be appended to the header, if present. Currently only used for FIMO and IESC contacts.
+6.	Fill out fields for each individual contact you want to add (up to 6 for each group).
+ 
+Alt text: Image of the primary contact section in ‘Creating Item in Contacts’ display, showing the sections described in Steps a-e below.
+
+a.	Primary Contact/Contact 2/Contact 3/Contact 4/Contact 5/Contact 6: The name of the contact you are adding or the group name for group email boxes. You can also add a title after a comma, if that is necessary.
+b.	Primary Role/Role 2/Role 3/Role 4/Role 5/Role 6: The role of the contact. Acceptable values: Primary Contact, Back-up Contact, Supervisor, Manager
+c.	Email: The email address of the contact.
+d.	Phone: The phone number of the contact.
+e.	Fax: The fax number of the contact.
+7.	Remember to click all “Check Mark” buttons at the top right to save your work!
+
 ## Updating a contact in the collection
 ## Adding the contacts collection to a page
