@@ -254,6 +254,46 @@ To create cards within a page:
 
 # Creating tables
 
+To create tables:
+1. Navigate to the page and page block where you want to add your table
+2. Within the block content section:
+    - click the grey “Plus” button on the left side, 
+    - and then click the table icon
+
+![Image of the Block Content, with the Plus button and add table icon highlighted](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/table_1.png)
+
+3. Once clicking the table icon, a table format will appear
+    - Click the grey plus on the right side to add columns
+    - Click the grey plus at the bottom to add rows
+
+![Image of initial table format, with the plus icons highlighted](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/table_2.png)
+
+4. You can click the grey “4 dots” to the right of the table to:
+    - Add (or remove) headings
+    - Align text to left, right, or center
+    - Move the location of the table within the block content
+    - Delete the table entirely
+
+![Image of the "4 dots" menu, showing heading, alignment, and moving options](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/table_3.png)
+
+5. When hovering your cursor over the table cells, the grey “4 dots” option menu appears for both columns and rows
+    - For the columns, this menu lets you add columns to the left or right of the selected column, or delete the column entirely
+    - For the rows, this menu lets you add rows above or below the selected row, or delete the row entirely
+
+![Image showing the column adding options](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/table_4.png)
+![Image showing the row adding options](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/table_5.png)
+
+6. Add content in the table cells the same way you would do in Excel
+7. Remember to click all “Check Mark” buttons at the top right of each page to save your work!
+8. Here are some great examples of tables within the CMS:
+    - Valuation & Pricing – Valuation Regulations tab has 5 separate tables that incorporate table headers, left alignment, and both internal and external links
+        - https://dev-onrr-cms.app.cloud.gov/admin/content/pages/50
+    - The Statutes page has one table that incorporates table headers, left alignment, external links, and is text-heavy in the description column
+        - https://dev-onrr-cms.app.cloud.gov/admin/content/pages/20
+    - Information Collection Requests – Discontinued tab incorporates table headers, left alignment, internal links, and is a good example of a table with a lot of rows
+        - https://dev-onrr-cms.app.cloud.gov/admin/content/pages/46
+
+
 # Adding external links
 
 # Adding internal links
