@@ -512,10 +512,8 @@ Alt text: Image of the ‘Creating Item in Contacts’ display, showing the sect
 
 4. Fill out fields for the contact group:
 
-    A. Status (required): select “Published”
-
-    B. Page (required)/Tab/Accordion: Type in the topics the contact is for. Page is required, tab and accordion are optional.
-
+* Status (required): select “Published”
+* Page (required)/Tab/Accordion: Type in the topics the contact is for. Page is required, tab and accordion are optional.
     Example: Page: Indian Services, Tab: Federal Indian Minerals Office (FIMO), Accordion: FIMO Headquarters Contacts
 
 > Acceptable values:
@@ -558,34 +556,23 @@ Alt text: Image of the ‘Creating Item in Contacts’ display, showing the sect
 > * Information requests
 > * Website Feedback
 
-
-    C. Company Yn: Check “enabled” if the contact is associated to a company and should be included on the Contacts by Company page.
-
-    D. Letter: If the contact is associated to a company, indicate the letter it should be associated with on the A-Z navigation.
-
-    E. Header (required): Type in the value for the header bar for the group of contacts. In the example below, it would be “Alaska”.
- 
+* Company Yn: Check “enabled” if the contact is associated to a company and should be included on the Contacts by Company page.
+* Letter: If the contact is associated to a company, indicate the letter it should be associated with on the A-Z navigation.
+* Header (required): Type in the value for the header bar for the group of contacts. In the example below, it would be “Alaska”.
 Alt text: Image of a contact group showing a header and three contact cards.
-
-    F. Company Name: If the contact is for a specific company, type in the company name. If the contact is for companies that start with a letter, type in “Companies starting with: A-C”. This will be used for the Contact by Company page.
-
-    G. Operator Number: If the contact is for a specific company, type in the operator number. This will be appended to the header, if present. Currently only used for offshore production contacts.
-
-    H. Agency: For Indian contacts that are with other agencies, type in the agency. This will be appended to the header, if present. Currently only used for FIMO and IESC contacts.
+* Company Name: If the contact is for a specific company, type in the company name. If the contact is for companies that start with a letter, type in “Companies starting with: A-C”. This will be used for the Contact by Company page.
+* Operator Number: If the contact is for a specific company, type in the operator number. This will be appended to the header, if present. Currently only used for offshore production contacts.
+* Agency: For Indian contacts that are with other agencies, type in the agency. This will be appended to the header, if present. Currently only used for FIMO and IESC contacts.
 
 5. Fill out fields for each individual contact you want to add (up to 6 for each group).
  
-Alt text: Image of the primary contact section in ‘Creating Item in Contacts’ display, showing the sections described in Steps a-e below.
+Alt text: Image of the primary contact section in ‘Creating Item in Contacts’ display, showing the sections described in the bulleted steps below.
 
-    A. Primary Contact/Contact 2/Contact 3/Contact 4/Contact 5/Contact 6: The name of the contact you are adding or the group name for group email boxes. You can also add a title after a comma, if that is necessary.
-    
-    B. Primary Role/Role 2/Role 3/Role 4/Role 5/Role 6: The role of the contact. Acceptable values: Primary Contact, Back-up Contact, Supervisor, Manager
-
-    C. Email: The email address of the contact.
-
-    D. Phone: The phone number of the contact.
-
-    E. Fax: The fax number of the contact.
+* Primary Contact/Contact 2/Contact 3/Contact 4/Contact 5/Contact 6: The name of the contact you are adding or the group name for group email boxes. You can also add a title after a comma, if that is necessary.
+* Primary Role/Role 2/Role 3/Role 4/Role 5/Role 6: The role of the contact. Acceptable values: Primary Contact, Back-up Contact, Supervisor, Manager
+* Email: The email address of the contact.
+* Phone: The phone number of the contact.
+* Fax: The fax number of the contact.
 
 6. Remember to click all “Check Mark” buttons at the top right to save your work!
 
