@@ -296,7 +296,47 @@ To create tables:
 
 # Adding external links
 
+To add external links:
+1. Navigate to the page and page block where you want to add your link
+2. Within the block content section, highlight the text that you want to associate with the external hyperlink
+3. Right-click on the highlighted text and an options menu will appear
+4. Click on the “link” option
+
+![Image of the options menu with the link icon highlighted](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/extlink_1.png)
+
+5. A text box will appear for you to add the desired url
+
+![Image of the text box where you add the url](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/extlink_2.png)
+
+6. Once you insert the desired url, hit “enter” and they hyperlink will be incorporated into your text
+
+![Image of the text, now with a hyperlink](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/extlink_3.png)
+
+7. That’s it! Remember to click all “Check Mark” buttons at the top right of each page to save your work!
+
 # Adding internal links
+
+To add internal links:
+1. Navigate to the page and page block where you want to add your link
+2. Within the block content section, highlight the text that you want to associate with the external hyperlink
+3. Right-click on the highlighted text and an options menu will appear
+4. Click on the “link” option
+
+![Image of the options menu with the link icon highlighted](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/intlink_1.png)
+
+5. A text box will appear for you to add the desired breadcrumb
+    - Instead of putting the full url, for internal webpages you only need to add the breadcrumbs
+        - For example, to link the FRN webpage, you would simply add “/references/frns” to the url field  
+    - NOTE: for tabs and accordions, you will need to add in a url that doesn’t exactly match the breadcrumb
+        - For example, to pull up the following dev webpage ( https://dev-onrr-frontend.app.cloud.gov/references/valuation?tabs=pricing,indian-gas-index-zone&panel=counties-for-oklahoma-index-zones ), you would add the following to the link box: “/references/valuation?tabs=pricing,indian-gas-index-zone&panel=counties-for-oklahoma-index-zones”
+
+![Image of the text box where you add the url](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/intlink_2.png)
+
+6. Once you insert the desired breadcrumb, hit “enter” and they hyperlink will be incorporated into your text
+
+![Image of the text, now with a hyperlink](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/intlink_3.png)
+
+7. That’s it! Remember to click all “Check Mark” buttons at the top right of each page to save your work!
 
 # Adding documents and proper tagging
 
