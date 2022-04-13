@@ -593,6 +593,7 @@ Adding new contacts should only be done by the ODDD team.
 * and then click the collections icon
 ![Image of the content block icon bar with the collections icon highlighted.](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/Contacts_CollectionIcon.png) 
 * Select the Contacts collection.
+
 ![Image of the collection field open in the content block. Contacts is being selected.](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/Contacts_SelectCollection.png)  
 * Select the page (required), tab (optional), and accordion (optional) for the contacts you want to display on the page.
 ![Image of the Contacts collection category selections. Page selected is Indian Services, Tab selected is Federal Indian Minerals Office (FIMO), Accordion selected is Albequerque, NM, and Status selected is Published.](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/Contacts_CollectionCategories.png)  
