@@ -16,6 +16,10 @@
       * [Indian Gas Index Zone Pricing](CMS-user-guide#Indian-Gas-Index-Zone-Pricing)
       * [Indian Oil Index-Based Major Portion Pricing (IBMP)](CMS-user-guide#IBMP-Pricing)
       * [NYMEX Pricing](CMS-user-guide#NYMEX-Pricing)
+  * [Contacts](CMS-user-guide#Contacts)
+      * [Adding a new contact in the collection](CMS-user-guide#Adding-a-new-contact-in-the-collection)
+      * [Updating a contact in the collection](CMS-user-guide#Updating-a-contact-in-the-collection)
+      * [Adding the contacts collection to a page](CMS-user-guide#Adding-the-contacts-collection-to-a-page)
 
 # Building a new webpage
 
@@ -495,3 +499,8 @@ Now that your document is properly uploaded and tagged, you are ready to link th
     - Once the spreadsheet is uploaded, click the “Check Mark” at the top of the page, and all data should auto-populate
 5.  Remember to click all “Check Mark” buttons at the top right to save your work!
 6.  Repeat steps 1-5 for each month that you are adding to the site. 
+
+# Contacts
+## Adding a new contact in the collection
+## Updating a contact in the collection
+## Adding the contacts collection to a page
