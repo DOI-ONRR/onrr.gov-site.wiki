@@ -558,15 +558,21 @@ Alt text: Image of the ‘Creating Item in Contacts’ display, showing the sect
 > * Information requests
 > * Website Feedback
 
+
     C. Company Yn: Check “enabled” if the contact is associated to a company and should be included on the Contacts by Company page.
 
     D. Letter: If the contact is associated to a company, indicate the letter it should be associated with on the A-Z navigation.
+
     E. Header (required): Type in the value for the header bar for the group of contacts. In the example below, it would be “Alaska”.
  
 Alt text: Image of a contact group showing a header and three contact cards.
+
     F. Company Name: If the contact is for a specific company, type in the company name. If the contact is for companies that start with a letter, type in “Companies starting with: A-C”. This will be used for the Contact by Company page.
+
     G. Operator Number: If the contact is for a specific company, type in the operator number. This will be appended to the header, if present. Currently only used for offshore production contacts.
+
     H. Agency: For Indian contacts that are with other agencies, type in the agency. This will be appended to the header, if present. Currently only used for FIMO and IESC contacts.
+
 5. Fill out fields for each individual contact you want to add (up to 6 for each group).
  
 Alt text: Image of the primary contact section in ‘Creating Item in Contacts’ display, showing the sections described in Steps a-e below.
