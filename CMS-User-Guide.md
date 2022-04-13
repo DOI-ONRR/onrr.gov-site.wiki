@@ -575,12 +575,13 @@ Adding new contacts should only be done by the ODDD team.
 
 ## Updating a contact in the collection
 1. Navigate to the Contacts collection
+
 ![Image of Content menu with Contacts selected.](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/Contacts_ContactNavigation.png)   
 
 2. Use the search field to find the contact you want to edit.
 ![Image of the main CMS page, with the Contacts location and search field highlighted.](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/Contacts_ContactSearch.png) 
 
-3. Click on the contact line you want to open to edit it. See section about adding a contact for details on the fields.
+3. Click on the contact line you want to open to edit it. See section about [adding a contact](#Adding-a-new-contact-in-the-collection) for details on the fields.
 ![Image of the ‘Editing Item in Contacts’ display, the name that was searched in the previous image is highlighted.](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/Contacts_EditContact.png) 
 
 4. Remember to click all “Check Mark” buttons at the top right to save your work!
