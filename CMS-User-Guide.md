@@ -515,45 +515,45 @@ B. Page (required)/Tab/Accordion: Type in the topics the contact is for. Page is
 
 Example: Page: Indian Services, Tab: Federal Indian Minerals Office (FIMO), Accordion: FIMO Headquarters Contacts
 
-Acceptable values:
-* Getting Started
-* System Access
-* Leases & Agreements
-* Oil & Gas Production
-  * Onshore
-  * Offshore
-* Oil & Gas Royalty
-* Oil & Gas Rent
-* Solid Minerals
-* Geothermal
-* Payments
-i.	Federal accounts receivable
-ii.	Indian accounts receivable
-iii.	Debt collection
-iv.	Other
-* Contact Info Updates
-* Valuation & Pricing
-* Compliance & Enforcement
-i.	Compliance
-ii.	Enforcement & Litigation Support
-iii.	Appeals & Sureties
-iv.	Cooperative Agreements
-* Indian Services
-i.	Regional IIMO Contacts
-ii.	Federal Indian Minerals Office (FIMO)
-1.	FIMO Headquarters Contacts
-2.	Albequerque, NM
-3.	Crownpoint, NM
-4.	Farmington, NM
-5.	Gallup, NM
-6.	Ignacio, CO
-7.	Shiprock, NM
-8.	Window Rock, AZ
-9.	Window Rock, NM
-iii.	Indian Energy Service Center (IESC)
-iv.	Tribal Contacts
-* Information requests
-* Website Feedback
+> Acceptable values:
+> * Getting Started
+> * System Access
+> * Leases & Agreements
+> * Oil & Gas Production
+>   * Onshore
+>   * Offshore
+> * Oil & Gas Royalty
+> * Oil & Gas Rent
+> * Solid Minerals
+> * Geothermal
+> * Payments
+>   * Federal accounts receivable
+>   * Indian accounts receivable
+>   * Debt collection
+>   * Other
+> * Contact Info Updates
+> * Valuation & Pricing
+> * Compliance & Enforcement
+>   * Compliance
+>   * Enforcement & Litigation Support
+>   * Appeals & Sureties
+>   * Cooperative Agreements
+> * Indian Services
+>   * Regional IIMO Contacts
+>   * Federal Indian Minerals Office (FIMO)
+>     * FIMO Headquarters Contacts
+>     * Albequerque, NM
+>     * Crownpoint, NM
+>     * Farmington, NM
+>     * Gallup, NM
+>     * Ignacio, CO
+>     * Shiprock, NM
+>     * Window Rock, AZ
+>     * Window Rock, NM
+>   * Indian Energy Service Center (IESC)
+>   * Tribal Contacts
+> * Information requests
+> * Website Feedback
 
 C. Company Yn: Check “enabled” if the contact is associated to a company and should be included on the Contacts by Company page.
 d.	Letter: If the contact is associated to a company, indicate the letter it should be associated with on the A-Z navigation.
