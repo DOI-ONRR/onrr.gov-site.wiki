@@ -444,6 +444,54 @@ Now that your document is properly uploaded and tagged, you are ready to link th
 
 ## Indian Gas Index Zone Pricing
 
+1.  Navigate to the Index Zones collection
+2.  Click on the “Plus” to add a new item as shown below: 
+
+![Image of the Index Zones collection, with the plus button highlighted](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/IGIZ_1.png)
+
+3. Clicking the ‘Plus’ button will open a new ‘Creating Item in Index Zones’ display, as shown below:
+
+![Image of the "Creating Item in Index Zones" display, with the status and spreadsheet inputs highlighted](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/IGIZ_2.png)
+
+4. In this display there are several fields to fill out
+    - Under “Status” select “Published”
+    - Under “Spreadsheet” select “Upload File from Device” and upload the month that you want to add. There is a separate spreadsheet for each month and year so there will be 12 spreadsheets to upload annually. Refer to existing spreadsheets for an example if you are asked to create these spreadsheets. 
+    - Once the spreadsheet is uploaded, click the “Check Mark” at the top of the page, and all data should auto-populate
+5.  Remember to click all “Check Mark” buttons at the top right to save your work!
+6.  Repeat steps 1-5 for each month that you are adding to the site. 
+
 ## IBMP Pricing
 
+1.  Navigate to the IBMP collection
+2.  Click on the “Plus” to add a new item as shown below: 
+
+![Image of the IBMP collection, with the plus button highlighted](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/IBMP_1.png)
+
+3. Clicking the ‘Plus’ button will open a new ‘Creating Item in IBMP’ display, as shown below:
+
+![Image of the "Creating Item in IBMP" display, with the status and spreadsheet inputs highlighted](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/IBMP_2.png)
+
+4. In this display there are several fields to fill out
+    - Under “Status” select “Published”
+    - Under “Spreadsheet” select “Upload File from Device” and upload the month that you want to add. There is a separate spreadsheet for each month and year so there will be 12 spreadsheets to upload annually. Refer to existing spreadsheets for an example if you are asked to create these spreadsheets. 
+    - Once the spreadsheet is uploaded, click the “Check Mark” at the top of the page, and all data should auto-populate
+5.  Remember to click all “Check Mark” buttons at the top right to save your work!
+6.  Repeat steps 1-5 for each month that you are adding to the site. 
+
 ## NYMEX Pricing
+
+1.  Navigate to the NYMEX collection
+2.  Click on the “Plus” to add a new item as shown below:
+
+![Image of the NYMEX collection, with the plus button highlighted](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/NYMEX_1.png)
+
+3. Clicking the ‘Plus’ button will open a new ‘Creating Item in NYMEX’ display, as shown below:
+
+![Image of the "Creating Item in NYMEX" display, with the status and spreadsheet inputs highlighted](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/NYMEX_2.png)
+
+4. In this display there are several fields to fill out
+    - Under “Status” select “Published”
+    - Under “Spreadsheet” select “Upload File from Device” and upload the month that you want to add. There is a separate spreadsheet for each month and year so there will be 12 spreadsheets to upload annually. Refer to existing spreadsheets for an example if you are asked to create these spreadsheets. 
+    - Once the spreadsheet is uploaded, click the “Check Mark” at the top of the page, and all data should auto-populate
+5.  Remember to click all “Check Mark” buttons at the top right to save your work!
+6.  Repeat steps 1-5 for each month that you are adding to the site. 
