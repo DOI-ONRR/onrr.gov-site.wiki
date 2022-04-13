@@ -16,7 +16,7 @@
       * [Indian Gas Index Zone Pricing](CMS-user-guide#Indian-Gas-Index-Zone-Pricing)
       * [Indian Oil Index-Based Major Portion Pricing (IBMP)](CMS-user-guide#IBMP-Pricing)
       * [NYMEX Pricing](CMS-user-guide#NYMEX-Pricing)
-  * [Contacts](CMS-user-guide#Contacts)
+  * [Contacts](#Contacts)
       * [Adding a new contact in the collection](CMS-user-guide#Adding-a-new-contact-in-the-collection)
       * [Updating a contact in the collection](CMS-user-guide#Updating-a-contact-in-the-collection)
       * [Adding the contacts collection to a page](CMS-user-guide#Adding-the-contacts-collection-to-a-page)
