@@ -12,7 +12,7 @@
   * [Adding documents and proper tagging](#Adding-documents-and-proper-tagging)
   * [Linking to PDFs and other documents](#Linking-to-PDFs-and-other-documents)
   * [Updating pricing collections](#Updating-pricing-collections)
-      * [Indian Gas Major Portion Pricing](C#Indian-Gas-Major-Portion-Pricing)
+      * [Indian Gas Major Portion Pricing](#Indian-Gas-Major-Portion-Pricing)
       * [Indian Gas Index Zone Pricing](#Indian-Gas-Index-Zone-Pricing)
       * [Indian Oil Index-Based Major Portion Pricing (IBMP)](#IBMP-Pricing)
       * [NYMEX Pricing](#NYMEX-Pricing)
