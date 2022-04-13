@@ -504,15 +504,14 @@ Now that your document is properly uploaded and tagged, you are ready to link th
 ## Adding a new contact in the collection
 Adding new contacts should only be done by the ODDD team.
 1. Navigate to the Contacts collection
-1. Click on the “Plus” to add a new item as shown below: 
- 
-Alt text: Image of the main CMS page, with the Contacts location and Plus button highlighted.
-1. Clicking the ‘Plus’ button will open a new ‘Creating Item in Contacts’ display, as shown below:
+2. Click on the “Plus” to add a new item as shown below: 
+![Image of the main CMS page, with the Contacts location and Plus button highlighted.](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/Contacts_ContactsCollection.png) 
+3. Clicking the ‘Plus’ button will open a new ‘Creating Item in Contacts’ display, as shown below:
   
 Alt text: Image of the ‘Creating Item in Contacts’ display, showing the sections described in Step 4 below.
-1. Fill out fields for the contact group:
-* Status (required): select “Published”
-* Page (required)/Tab/Accordion: Type in the topics the contact is for. Page is required, tab and accordion are optional.
+4. Fill out fields for the contact group:
+  A. Status (required): select “Published”
+  B. Page (required)/Tab/Accordion: Type in the topics the contact is for. Page is required, tab and accordion are optional.
 
 Example: Page: Indian Services, Tab: Federal Indian Minerals Office (FIMO), Accordion: FIMO Headquarters Contacts
 
