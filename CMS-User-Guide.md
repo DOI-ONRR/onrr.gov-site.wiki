@@ -507,13 +507,11 @@ Adding new contacts should only be done by the ODDD team.
 2. Click on the “Plus” to add a new item as shown below: 
 ![Image of the main CMS page, with the Contacts location and Plus button highlighted.](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/Contacts_ContactsCollection.png) 
 3. Clicking the ‘Plus’ button will open a new ‘Creating Item in Contacts’ display, as shown below:
-  
-Alt text: Image of the ‘Creating Item in Contacts’ display, showing the sections described in Step 4 below.
+![Image of the ‘Creating Item in Contacts’ display, showing the sections described in Step 4 below.](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/Contacts_NewContact.png)   
 
 4. Fill out fields for the contact group:
-
-* Status (required): select “Published”
-* Page (required)/Tab/Accordion: Type in the topics the contact is for. Page is required, tab and accordion are optional.
+* **Status (required):** select “Published”
+* **Page (required)/Tab/Accordion:** Type in the topics the contact is for. Page is required, tab and accordion are optional.
     Example: Page: Indian Services, Tab: Federal Indian Minerals Office (FIMO), Accordion: FIMO Headquarters Contacts
 
 > Acceptable values:
@@ -556,23 +554,22 @@ Alt text: Image of the ‘Creating Item in Contacts’ display, showing the sect
 > * Information requests
 > * Website Feedback
 
-* Company Yn: Check “enabled” if the contact is associated to a company and should be included on the Contacts by Company page.
-* Letter: If the contact is associated to a company, indicate the letter it should be associated with on the A-Z navigation.
-* Header (required): Type in the value for the header bar for the group of contacts. In the example below, it would be “Alaska”.
-Alt text: Image of a contact group showing a header and three contact cards.
-* Company Name: If the contact is for a specific company, type in the company name. If the contact is for companies that start with a letter, type in “Companies starting with: A-C”. This will be used for the Contact by Company page.
-* Operator Number: If the contact is for a specific company, type in the operator number. This will be appended to the header, if present. Currently only used for offshore production contacts.
-* Agency: For Indian contacts that are with other agencies, type in the agency. This will be appended to the header, if present. Currently only used for FIMO and IESC contacts.
+* **Company Yn:** Check “enabled” if the contact is associated to a company and should be included on the Contacts by Company page.
+* **Letter:** If the contact is associated to a company, indicate the letter it should be associated with on the A-Z navigation.
+* **Header (required):** Type in the value for the header bar for the group of contacts. In the example below, it would be “Alaska”.
+![Image of a contact group showing a header and three contact cards.](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/Contacts_ContactGroup.png) 
+* **Company Name:** If the contact is for a specific company, type in the company name. If the contact is for companies that start with a letter, type in “Companies starting with: A-C”. This will be used for the Contact by Company page.
+* **Operator Number:** If the contact is for a specific company, type in the operator number. This will be appended to the header, if present. Currently only used for offshore production contacts.
+* **Agency:** For Indian contacts that are with other agencies, type in the agency. This will be appended to the header, if present. Currently only used for FIMO and IESC contacts.
 
 5. Fill out fields for each individual contact you want to add (up to 6 for each group).
- 
-Alt text: Image of the primary contact section in ‘Creating Item in Contacts’ display, showing the sections described in the bulleted steps below.
+![Image of the primary contact section in ‘Creating Item in Contacts’ display, showing the sections described in the bulleted steps below.](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/Contacts_IndividualContact.png)  
 
-* Primary Contact/Contact 2/Contact 3/Contact 4/Contact 5/Contact 6: The name of the contact you are adding or the group name for group email boxes. You can also add a title after a comma, if that is necessary.
-* Primary Role/Role 2/Role 3/Role 4/Role 5/Role 6: The role of the contact. Acceptable values: Primary Contact, Back-up Contact, Supervisor, Manager
-* Email: The email address of the contact.
-* Phone: The phone number of the contact.
-* Fax: The fax number of the contact.
+* **Primary Contact/Contact 2/Contact 3/Contact 4/Contact 5/Contact 6:** The name of the contact you are adding or the group name for group email boxes. You can also add a title after a comma, if that is necessary.
+* **Primary Role/Role 2/Role 3/Role 4/Role 5/Role 6:** The role of the contact. Acceptable values: Primary Contact, Back-up Contact, Supervisor, Manager
+* **Email:** The email address of the contact.
+* **Phone:** The phone number of the contact.
+* **Fax:** The fax number of the contact.
 
 6. Remember to click all “Check Mark” buttons at the top right to save your work!
 
