@@ -511,7 +511,9 @@ Adding new contacts should only be done by the ODDD team.
 Alt text: Image of the ‘Creating Item in Contacts’ display, showing the sections described in Step 4 below.
 
 4. Fill out fields for the contact group:
+
 A. Status (required): select “Published”
+
 B. Page (required)/Tab/Accordion: Type in the topics the contact is for. Page is required, tab and accordion are optional.
 
 Example: Page: Indian Services, Tab: Federal Indian Minerals Office (FIMO), Accordion: FIMO Headquarters Contacts
