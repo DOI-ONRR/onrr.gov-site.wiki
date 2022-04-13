@@ -510,8 +510,8 @@ Adding new contacts should only be done by the ODDD team.
   
 Alt text: Image of the ‘Creating Item in Contacts’ display, showing the sections described in Step 4 below.
 4. Fill out fields for the contact group:
-  A. Status (required): select “Published”
-  B. Page (required)/Tab/Accordion: Type in the topics the contact is for. Page is required, tab and accordion are optional.
+A. Status (required): select “Published”
+B. Page (required)/Tab/Accordion: Type in the topics the contact is for. Page is required, tab and accordion are optional.
 
 Example: Page: Indian Services, Tab: Federal Indian Minerals Office (FIMO), Accordion: FIMO Headquarters Contacts
 
@@ -554,7 +554,8 @@ iii.	Indian Energy Service Center (IESC)
 iv.	Tribal Contacts
 * Information requests
 * Website Feedback
-1. c.	Company Yn: Check “enabled” if the contact is associated to a company and should be included on the Contacts by Company page.
+
+C. Company Yn: Check “enabled” if the contact is associated to a company and should be included on the Contacts by Company page.
 d.	Letter: If the contact is associated to a company, indicate the letter it should be associated with on the A-Z navigation.
 e.	Header (required): Type in the value for the header bar for the group of contacts. In the example below, it would be “Alaska”.
  
