@@ -3,7 +3,6 @@
 The [Content Management System](https://dev-onrr-cms.app.cloud.gov/admin/content/pages) (CMS) is where we update content for the new onrr.gov website. The [dev site](https://dev-onrr-frontend.app.cloud.gov/) is currently available and changes that you make within the CMS can be viewed there. The CMS is built with [Directus](https://directus.io/), meaning that the [user interface](https://docs.directus.io/app/overview/) is a no-code presentation layer for data and content. The purpose of this users guide is to help everyone tasked with updating/modifying the new onrr.gov site navigate through this new CMS user interface.
 
 # Table of Contents
-  * [Introduction](#Introduction)
   * [Building a new webpage](#Building-a-new-webpage)
   * [Setting up tabs](#Setting-up-tabs)
   * [Setting up accordions](#Setting-up-accordions)
