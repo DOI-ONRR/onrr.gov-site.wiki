@@ -465,8 +465,8 @@ Percentages are percentages of total sessions.  Browsers used by 10% or more of 
 ## Site Searches
 | Month | Total Unique Searches | Top Terms | 
 | :----- | :--------------------- | :--------- | 
-| May 2022|1582|emarf (47), ecommerce (20), cross reference (12)|
-| Apr 2022|1582|emarf (26), unbundling (20), product codes(14)|
+| May 2022|1,486|emarf (47), ecommerce (20), cross reference (12)|
+| Apr 2022|1,582|emarf (26), unbundling (20), product codes(14)|
 | Mar 2022|1,879|emarf (47), log on (27), unbundling (25)|
 | Feb 2022|1,552|emarf (39), ogor (15), disposition codes (14)|
 | Jan 2022|1,787|emarf (54), training (32), unbundling (19)|
