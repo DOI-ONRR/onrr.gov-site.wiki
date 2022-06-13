@@ -22,8 +22,6 @@ Data is in the [ONRR.gov 1 report](https://analytics.google.com/analytics/web/te
 
 Take a screenshot of the chart in the excel, and save the file as ONRR_gov_Users.png and upload it to the [analytics folder](https://github.com/ONRR/research/blob/master/onnr-dot-gov-research/analytics/) in the research repo. That will update the chart on the analytics page.
 
-Go to the the Onrr.gov dashboard, click export to get a PDF of the report. Save the file as ONRR.gov_YEAR_MONTH.pdf and upload it to the appropriate Fiscal Year folder within the [analytics folder](https://github.com/ONRR/research/blob/master/onnr-dot-gov-research/analytics/) in the research repo.
-
 Then update the data in the markdown table on the page.
 
 ## Monthly Dashboard Report
