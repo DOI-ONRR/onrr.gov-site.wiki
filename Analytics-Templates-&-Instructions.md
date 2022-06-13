@@ -18,7 +18,7 @@ DAP access request form: https://docs.google.com/forms/d/e/1FAIpQLSc002Xp2hMjH0K
 We update the analytics page monthly.
 
 ## Users, session & page views
-Data is in the [ONRR.gov 1 report](https://analytics.google.com/analytics/web/template?uid=L1yyu17yTGu6pFA3nw7F1w), Page Views tab.  Chart is generated using the Page Views worksheet in [this spreadsheet (limited access)](https://doimspp.sharepoint.com/:x:/r/sites/NRRD/Shared%20Documents/General/ONRR.gov/Metrics/Analytics/Analytics.xlsx?d=w9df3a7766c624682a447768ee3cad6b8&csf=1&web=1&e=aHYyOh).
+Data is in the [ONRR.gov 1 report](https://analytics.google.com/analytics/web/template?uid=L1yyu17yTGu6pFA3nw7F1w), Page Views tab.  Chart is generated using the Page Views worksheet in [this spreadsheet (limited access)](https://doimspp.sharepoint.com/:x:/r/sites/NRRD/Shared%20Documents/General/ONRR.gov/Metrics/Analytics/Analytics.xlsx?d=w9df3a7766c624682a447768ee3cad6b8&csf=1&web=1&e=aHYyOh). Add in the month's: Total Page View, Total Sessions, and Totals Users to the excel. Then, make sure the chart in the Excel is updated to incorporate the most recent month's data.
 
 Take a screenshot of the chart in the excel, and save the file as ONRR_gov_Users.png and upload it to the [analytics folder](https://github.com/ONRR/research/blob/master/onnr-dot-gov-research/analytics/) in the research repo. That will update the chart on the analytics page.
 
