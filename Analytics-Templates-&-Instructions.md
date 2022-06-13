@@ -1,5 +1,5 @@
 # DAP templates
-If you have a DAP account, you can use these links to import our onrr.gov reports. Select DOI Agency Profile when prompted for a profile during the import process.
+If you have a DAP account, you can use these links to **import** our onrr.gov reports (not direct links). Select **DOI Agency Profile** when prompted for a profile during the import process.
 
 ## Dashboard
 https://analytics.google.com/analytics/web/template?uid=D1ZqT6y5SEmpRJrSjXvrrA
