@@ -27,7 +27,7 @@ Go to the the Onrr.gov dashboard, click export to get a PDF of the report. Save 
 Then update the data in the markdown table on the page.
 
 ## Monthly Dashboard Report
-Data is in the [Dashboard Report](https://analytics.google.com/analytics/web/template?uid=D1ZqT6y5SEmpRJrSjXvrrA).  Apply the [ONRR.gov Users Segment](https://analytics.google.com/analytics/web/template?uid=MtdwOtPATmqjkiimMyNwUQ) to the report and export it to pdf.  Then upload it to the [Analytics folder](https://github.com/ONRR/research/tree/master/onnr-dot-gov-research/analytics) in the research repo and add a row to the markdown table.
+Data is in the [Dashboard Report](https://analytics.google.com/analytics/web/template?uid=D1ZqT6y5SEmpRJrSjXvrrA).  Apply the [ONRR.gov Users Segment](https://analytics.google.com/analytics/web/template?uid=MtdwOtPATmqjkiimMyNwUQ) to the report and export it to pdf.  Save the file as ONRR.gov_YEAR_MONTH.pdf and upload it to the appropriate Fiscal Year folder within the [analytics folder](https://github.com/ONRR/research/blob/master/onnr-dot-gov-research/analytics/) in the research repo. Add a row to the markdown table.
 
 ## Landing Pages 
 Data is in the [ONRR.gov 2 report](https://analytics.google.com/analytics/web/template?uid=nK_KhQO2RcOUvYzIIV3BZA), Landing Pages tab. Add the top 3 landing pages for the month to the markdown table.
