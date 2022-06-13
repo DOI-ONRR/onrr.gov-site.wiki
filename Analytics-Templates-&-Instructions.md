@@ -20,7 +20,7 @@ We update the analytics page monthly.
 ## Users, session & page views
 Data is in the [ONRR.gov 1 report](https://analytics.google.com/analytics/web/template?uid=L1yyu17yTGu6pFA3nw7F1w), Page Views tab.  Chart is generated using the Page Views worksheet in [this spreadsheet (limited access)](https://doimspp.sharepoint.com/:x:/r/sites/NRRD/Shared%20Documents/General/ONRR.gov/Metrics/Analytics/Analytics.xlsx?d=w9df3a7766c624682a447768ee3cad6b8&csf=1&web=1&e=aHYyOh).
 
-<br>Take a screenshot of the chart and save the file as ONRR_gov_Users.png and upload it to the [analytics folder](https://github.com/ONRR/research/blob/master/onnr-dot-gov-research/analytics/) in the research repo. That will update the chart on the analytics page.
+<br>Within the Onrr.gov 1 report, click export to get a PDF of the report. Take a screenshot of the PDF report and save the file as ONRR_gov_Users.png and upload it to the [analytics folder](https://github.com/ONRR/research/blob/master/onnr-dot-gov-research/analytics/) in the research repo. That will update the chart on the analytics page.
 <br><br>Then update the data in the markdown table on the page.
 
 ## Monthly Dashboard Report
