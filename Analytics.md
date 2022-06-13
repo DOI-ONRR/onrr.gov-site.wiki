@@ -1,6 +1,6 @@
 This page is to track site analytics.
 ## Users, sessions & page views
-![Users, sessions & page views on a line graph. Numbers are in table below.](https://github.com/ONRR/research/blob/master/onnr-dot-gov-research/analytics/ONRR_gov_Users.png)
+![Users, sessions & page views on a line graph. Numbers are in table below.](https://github.com/ONRR/research/blob/main/onnr-dot-gov-research/analytics/ONRR_gov_Users.png)
 
 **Month**|**Page Views**|**Sessions**|**Users**|
 :-----:|:-----:|:-----:|:-----:|
