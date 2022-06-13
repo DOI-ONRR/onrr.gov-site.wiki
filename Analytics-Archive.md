@@ -1,7 +1,7 @@
 This page is for analytics we're no longer tracking.
 
 ## Page Views & Users
-![Users by type on a bar graph](https://github.com/ONRR/research/blob/master/onnr-dot-gov-research/analytics/PageViewsByUserType.png)
+![Users by type on a bar graph](https://github.com/ONRR/research/blob/main/onnr-dot-gov-research/analytics/PageViewsByUserType.png)
 
 Note: Starting in February 2020, Google Analytics dropped the ability to track service provider, so we can no longer track user types.
 
