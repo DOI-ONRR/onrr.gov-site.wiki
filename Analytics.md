@@ -154,6 +154,7 @@ Oct 2018|Unavailable|
 ## Most Viewed Pages 
 | Month | Top Pages | Pageviews| 
 | :----- | :---------------- | :-------- | 
+| May 2022| [Homepage](https://www.onrr.gov/) <br>[Royalty Reporting](https://www.onrr.gov/reportpay/royalty-reporting.htm)<br>[News Releases](https://www.onrr.gov/about/newsreleases.htm) <br> |13,495<br>2,122<br>1,858|
 | April 2022| [Homepage](https://www.onrr.gov/) <br>[Royalty Reporting](https://www.onrr.gov/reportpay/royalty-reporting.htm)<br>[News Releases](https://www.onrr.gov/about/newsreleases.htm) <br> |12,352<br>2,252<br>1,902|
 | March 2022| [Homepage](https://www.onrr.gov/) <br>[Royalty Reporting](https://www.onrr.gov/reportpay/royalty-reporting.htm)<br>[NYMEX](https://www.onrr.gov/valuation/nymex.htm) <br> |13,602<br>2,396<br>2,029|
 | February 2022| [Homepage](https://www.onrr.gov/) <br>[NYMEX](https://www.onrr.gov/valuation/nymex.htm) <br>[Royalty Reporting](https://www.onrr.gov/reportpay/royalty-reporting.htm)<br> |11,618<br>1,933<br>1,812|
@@ -204,6 +205,7 @@ Oct 2018|Unavailable|
 ## Referrers
 | Month | Referrer | Sessions | 
 | :----- | :---------------- | :-------- |
+| May 2022 |Direct<br>Google<br>Bing|10,597<br>4,374<br>3,218|
 | Apr 2022 |Direct<br>Google<br>Bing|10,671<br>4,444<br>3,026|
 | Mar 2022 |Direct<br>Google<br>Bing|11,477<br>5,306<br>3,066|
 | Feb 2022 |Direct<br>Google<br>Bing|10,101<br>4,177<br>2,620|
@@ -256,6 +258,7 @@ Oct 2018|Unavailable|
 Percentage of users.
 | Month | Desktop | Tablet | Mobile | 
 | :----- | :------- | :------ | :------ |
+| May 2022| 89.49% | 3.29% | 7.22% |
 | Apr 2022| 91.76% | 2.98% | 5.26% |
 | Mar 2022| 90.13% | 3.20% | 6.67% |
 | Feb 2022| 90.58% | 3.39% | 6.03% |
@@ -309,6 +312,7 @@ Percentages are percentages of total sessions.  Browsers used by 10% or more of 
 
 | Month | Desktop Browsers | Mobile Browsers | Tablet Browsers |
 | :---- | :--------------- | :-------------- | :-------------- | 
+| May 2022 |**Chrome (48.29%)**<br>**Edge (23.85%)** <br> **Internet Explorer (16.33%)** <br>Firefox (1.74%)| Safari (2.56%)<br>Chrome (1.59%)  | Internet Explorer (3.53%) |
 | Apr 2022 |**Chrome (49.40%)**<br>**Edge (22.79%)** <br> **Internet Explorer (15.72%)**<br>Mozilla Compatible Agent (2.01%) <br>Firefox (1.55%)| Safari (2.40%)<br>Chrome (1.52%)  | Internet Explorer (3.15%) |
 | Mar 2022 |**Chrome (51.28%)**<br>**Edge (20.70%)** <br> **Internet Explorer (16.78%)** <br>Firefox (1.54%)| Safari (2.78%)<br>Chrome (1.85%)  | Internet Explorer (3.41%) |
 | Feb 2022 |**Chrome (49.81%)**<br>**Edge (20.66%)** <br> **Internet Explorer (17.62%)** <br>Firefox (1.85%)<br>Safari (1.01%)| Safari (2.90%)<br>Chrome (1.50%)  | Internet Explorer (3.85%) |
@@ -359,6 +363,7 @@ Percentages are percentages of total sessions.  Browsers used by 10% or more of 
 ## Downloads
 | Month | Top Files | Downloads | 
 | :----- | :--------------------- | :--------- | 
+| May 2022|[Active Leases](https://www.onrr.gov/ReportPay/PDFDocs/ALwState.xlsx)<br>[Form ONRR-2014](https://www.onrr.gov/reportpay/PDFDocs/2014.pdf)<br>[Production Reporter Contacts](https://www.onrr.gov/reportpay/PDFDocs/OnshoreProductionContacts.pdf)<br>|270<br>161<br>151|
 | Apr 2022|[Active Leases](https://www.onrr.gov/ReportPay/PDFDocs/ALwState.xlsx)<br>[Form ONRR-2014](https://www.onrr.gov/reportpay/PDFDocs/2014.pdf)<br>[Production Reporter Contacts](https://www.onrr.gov/reportpay/PDFDocs/OnshoreProductionContacts.pdf)<br>|270<br>161<br>151|
 | Mar 2022|[Active Leases](https://www.onrr.gov/ReportPay/PDFDocs/ALwState.xlsx)<br>[Cross-Reference Lease to Agreement Number](https://www.onrr.gov/reportpay/PDFDocs/XREF.txt)<br>[Dear Reporter Letter: File Structure Change](https://www.onrr.gov/PDFDocs/Dear.Reporter.Letter.File.Structure.Change.pdf)<br>|279<br>206<br>204|
 | Feb 2022|[Active Leases](https://www.onrr.gov/ReportPay/PDFDocs/ALwState.xlsx)<br>[Cross-Reference Lease to Agreement Number](https://www.onrr.gov/reportpay/PDFDocs/XREF.txt)<br>[Onshore Production Contacts](https://www.onrr.gov/reportpay/PDFDocs/OnshoreProductionContacts.pdf)<br>|240<br>193<br>172|
