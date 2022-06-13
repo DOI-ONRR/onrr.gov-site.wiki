@@ -28,7 +28,7 @@ Then update the data in the markdown table on the page.
 Data is in the [Dashboard Report](https://analytics.google.com/analytics/web/template?uid=D1ZqT6y5SEmpRJrSjXvrrA).  Apply the [ONRR.gov Users Segment](https://analytics.google.com/analytics/web/template?uid=MtdwOtPATmqjkiimMyNwUQ) to the report and export it to pdf.  Save the file as ONRR.gov_YEAR_MONTH.pdf and upload it to the appropriate Fiscal Year folder within the [analytics folder](https://github.com/ONRR/research/blob/master/onnr-dot-gov-research/analytics/) in the research repo. Add a row to the markdown table.
 
 ## Landing Pages 
-Data is in the [ONRR.gov 2 report](https://analytics.google.com/analytics/web/template?uid=nK_KhQO2RcOUvYzIIV3BZA), Landing Pages tab. Add the top 3 landing pages for the month to the markdown table.
+Data is in the [ONRR.gov 2 report](https://analytics.google.com/analytics/web/template?uid=nK_KhQO2RcOUvYzIIV3BZA), Landing Pages tab. Add the top 3 landing pages and the number of Sessions for the month to the markdown table.
 
 ## Most Viewed Pages
 Data is in the [ONRR.gov 1 report](https://analytics.google.com/analytics/web/template?uid=L1yyu17yTGu6pFA3nw7F1w), Page Views tab. 
