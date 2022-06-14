@@ -5,8 +5,8 @@ If you have a DAP account, you can use these links to **import** our onrr.gov re
 https://analytics.google.com/analytics/web/template?uid=D1ZqT6y5SEmpRJrSjXvrrA
 
 ## Custom reports
-ONRR.gov 1 (Page Views, Locations, Referring Pages, and Devices): https://analytics.google.com/analytics/web/template?uid=L1yyu17yTGu6pFA3nw7F1w
-<br>ONRR.gov 2 (Landing Pages, Screen Sizes, and Browsers): https://analytics.google.com/analytics/web/template?uid=nK_KhQO2RcOUvYzIIV3BZA
+* ONRR.gov 1 (Page Views, Locations, Referring Pages, and Devices): https://analytics.google.com/analytics/web/template?uid=L1yyu17yTGu6pFA3nw7F1w
+* ONRR.gov 2 (Landing Pages, Screen Sizes, and Browsers): https://analytics.google.com/analytics/web/template?uid=nK_KhQO2RcOUvYzIIV3BZA
 
 ## User segment
 ONRR.gov Users: https://analytics.google.com/analytics/web/template?uid=MtdwOtPATmqjkiimMyNwUQ
