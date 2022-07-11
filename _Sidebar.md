@@ -19,6 +19,7 @@
 * [Adding content internal checklist](Adding-content-internal-checklist)
 * [CMS user guide](CMS-user-guide)
 * [Content review process](Content-review-process)
+* [CMS admin guide](CMS-admin-guide)
 
 #### Content guidance
 * [Content style guide](Content-guide)
