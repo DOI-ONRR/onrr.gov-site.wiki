@@ -1,6 +1,6 @@
 This is a guide for CMS Administrators to document troubleshooting and problem-solving processes.
 
-# Directus Pagination issues
+# Directus pagination issues
 * Directus has a feature where it creates pagination in pages where there are many instances of content/card/tab/accordion blocks.
 * In order to increase the number of instances that can be on a page, within the CMS go to:
    * Settings gear (on the left-side panel)
