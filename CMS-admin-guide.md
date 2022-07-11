@@ -10,4 +10,4 @@ This is a guide for CMS Administrators to document troubleshooting and problem-s
    * Within the Builder field, select the Interface option
    * Increase the "Per Page" option to 150
    * Click the purple checkmark at the top right to save your changes
-* This is also cataloged in GitHub issue #[2052](https://github.com/ONRR/onrr.gov-site/issues/2052)
+* This fix for pagination is also cataloged in GitHub issue #[2052](https://github.com/ONRR/onrr.gov-site/issues/2052)
