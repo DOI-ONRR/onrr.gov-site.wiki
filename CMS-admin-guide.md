@@ -1,1 +1,1 @@
-This is a guide for CMS Administrators to document troubleshooting/problem-solving processes.
+This is a guide for CMS Administrators to document troubleshooting and problem-solving processes.
