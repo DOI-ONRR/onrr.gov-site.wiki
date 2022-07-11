@@ -1,1 +1,12 @@
 This is a guide for CMS Administrators to document troubleshooting and problem-solving processes.
+
+# Directus Pagination issues
+* Directus has a feature where it creates pagination in pages where there are many instances of content/card/tab/accordion blocks.
+* In order to increase the number of instances that can be on a page, within the CMS go to:
+   * Settings gear (on the left-side panel)
+   * Data model
+   * The correct data model (ex: expansion panels)
+   * Within the correct data model, select the Builder field (ex: expansion panel blocks)
+   * Within the Builder field, select the Interface option
+   * Increase the "Per Page" option to 150
+   * Click the purple checkmark at the top right to save your changes
