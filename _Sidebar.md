@@ -1,7 +1,7 @@
 #### ONRR.gov product framing
 * [Problem statement](Product-framing#problem-statement)
 * [Product vision](Product-framing#our-vision)
-* [User scenarios](Product-framing#key-scenarios)
+* [User types](Product-framing#key-scenarios)
 * [What we're _not_ trying to do](Product-framing#what-we-are-not-trying-to-do)
 * [Product risks](Product-framing#risks)
 * [Prioritization scale](Prioritization-Scale)
