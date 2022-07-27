@@ -7,6 +7,8 @@ Native Americans and the public need to understand their revenues and ensure we 
 We communicate the role of the Office of Natural Resources Revenue. We deliver trusted and easy to use information and customer service. This enables companies who lease federal and Indian lands to accurately report production and pay revenue due.
 
 ## User types and scenarios
+![image](https://user-images.githubusercontent.com/39419003/181292219-32cf40ec-368a-48d8-a423-b208e1fefed1.png)
+
 
 ### Industry Reporters (payor/operator, 3rd party reporters, record title holder)
 #### Logs on to systems, file reports, accesses old reports, submit payments, use reporting resources such as pricing info, handbooks, rules & regulations, reporter letters, reference lists & codes, etc
