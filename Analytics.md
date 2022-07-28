@@ -370,7 +370,7 @@ Percentages are percentages of total sessions.  Browsers used by 10% or more of 
 ## Downloads
 | Month | Top Files | Downloads | 
 | :----- | :--------------------- | :--------- | 
-| Jun 2022|[Active Leases](https://www.onrr.gov/ReportPay/PDFDocs/ALwState.xlsx)<br>[Cross-Reference Lease to Agreement Number (https://www.onrr.gov/reportpay/PDFDocs/XREF.xlsx)<br>[Form ONRR-2014](https://www.onrr.gov/reportpay/PDFDocs/2014.pdf)<br>|237<br>170<br>139|
+| Jun 2022|[Active Leases](https://www.onrr.gov/ReportPay/PDFDocs/ALwState.xlsx)<br>[Cross-Reference Lease to Agreement Number] (https://www.onrr.gov/reportpay/PDFDocs/XREF.xlsx)<br>[Form ONRR-2014](https://www.onrr.gov/reportpay/PDFDocs/2014.pdf)<br>|237<br>170<br>139|
 | May 2022|[Active Leases](https://www.onrr.gov/ReportPay/PDFDocs/ALwState.xlsx)<br>[Form ONRR-2014](https://www.onrr.gov/reportpay/PDFDocs/2014.pdf)<br>[Cross-Reference Lease to Agreement Number](https://www.onrr.gov/reportpay/PDFDocs/XREF.xlsx)<br>|252<br>154<br>147|
 | Apr 2022|[Active Leases](https://www.onrr.gov/ReportPay/PDFDocs/ALwState.xlsx)<br>[Form ONRR-2014](https://www.onrr.gov/reportpay/PDFDocs/2014.pdf)<br>[Production Reporter Contacts](https://www.onrr.gov/reportpay/PDFDocs/OnshoreProductionContacts.pdf)<br>|270<br>161<br>151|
 | Mar 2022|[Active Leases](https://www.onrr.gov/ReportPay/PDFDocs/ALwState.xlsx)<br>[Cross-Reference Lease to Agreement Number](https://www.onrr.gov/reportpay/PDFDocs/XREF.txt)<br>[Dear Reporter Letter: File Structure Change](https://www.onrr.gov/PDFDocs/Dear.Reporter.Letter.File.Structure.Change.pdf)<br>|279<br>206<br>204|
@@ -422,7 +422,8 @@ Percentages are percentages of total sessions.  Browsers used by 10% or more of 
 ## Outbound Links
 | Month | Top Links | Count | 
 | :----- | :--------------------- | :--------- | 
-| May 2022|[eCommerce](onrrreporting.onrr.gov)<br>[WebCenter Portal](portal.onrr.gov)<br>[NRRD Portal](revenuedata.doi.gov) |7,993<br>4,357<br>369|
+| Jun 2022|[eCommerce](onrrreporting.onrr.gov)<br>[WebCenter Portal](portal.onrr.gov)<br>[NRRD Portal](revenuedata.doi.gov) |7,993<br>4,357<br>369|
+| May 2022|[eCommerce](onrrreporting.onrr.gov)<br>[WebCenter Portal](portal.onrr.gov)<br>[NRRD Portal](revenuedata.doi.gov) |7,697<br>5,016<br>388|
 | Apr 2022|[eCommerce](onrrreporting.onrr.gov)<br>[WebCenter Portal](portal.onrr.gov)<br>[NRRD Portal](revenuedata.doi.gov) |6,407<br>3,847<br>394|
 | Mar 2022|[eCommerce](onrrreporting.onrr.gov)<br>[WebCenter Portal](portal.onrr.gov)<br>[NRRD Portal](revenuedata.doi.gov) |7,029<br>4,583<br>496|
 | Feb 2022|[eCommerce](onrrreporting.onrr.gov)<br>[WebCenter Portal](portal.onrr.gov)<br>[NRRD Portal](revenuedata.doi.gov) |6,035<br>3,535<br>341|
