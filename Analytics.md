@@ -155,6 +155,7 @@ Oct 2018|Unavailable|
 ## Most Viewed Pages 
 | Month | Top Pages | Pageviews| 
 | :----- | :---------------- | :-------- | 
+| June 2022| [Homepage](https://www.onrr.gov/) <br>[Royalty Reporting](https://www.onrr.gov/reportpay/royalty-reporting.htm)<br>[News Releases](https://www.onrr.gov/about/newsreleases.htm) <br> |13,484<br>1,989<br>1,715|
 | May 2022| [Homepage](https://www.onrr.gov/) <br>[Royalty Reporting](https://www.onrr.gov/reportpay/royalty-reporting.htm)<br>[News Releases](https://www.onrr.gov/about/newsreleases.htm) <br> |13,495<br>2,122<br>1,858|
 | April 2022| [Homepage](https://www.onrr.gov/) <br>[Royalty Reporting](https://www.onrr.gov/reportpay/royalty-reporting.htm)<br>[News Releases](https://www.onrr.gov/about/newsreleases.htm) <br> |12,352<br>2,252<br>1,902|
 | March 2022| [Homepage](https://www.onrr.gov/) <br>[Royalty Reporting](https://www.onrr.gov/reportpay/royalty-reporting.htm)<br>[NYMEX](https://www.onrr.gov/valuation/nymex.htm) <br> |13,602<br>2,396<br>2,029|
