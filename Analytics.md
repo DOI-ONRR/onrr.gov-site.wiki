@@ -455,7 +455,7 @@ Percentages are percentages of total sessions.  Browsers used by 10% or more of 
 | Oct 2020|[eCommerce](https://onrrreporting.onrr.gov)<br>[Data Warehouse](https://dwportal.onrr.gov)<br>[NRRD Portal](https://revenuedata.doi.gov) |6,882<br>2,948<br>399|
 | **FY 2020 Totals**|[eCommerce](https://onrrreporting.onrr.gov)<br>[Data Warehouse](https://dwportal.onrr.gov)<br>[NRRD Portal](https://revenuedata.doi.gov) |90,689<br>35,011<br>4,188|
 | Sep 2020|[eCommerce](https://onrrreporting.onrr.gov)<br>[Data Warehouse](https://dwportal.onrr.gov)<br>[NRRD Portal](https://revenuedata.doi.gov) |7,557<br>2,956<br>357|
-| Aug 2020|[eCommerce](https://onrrreporting.onrr.gov)<br>[Data Warehouse](vdwportal.onrr.gov)<br>[NRRD Portal](https://revenuedata.doi.gov) |9,525<br>4,085<br>394|
+| Aug 2020|[eCommerce](https://onrrreporting.onrr.gov)<br>[Data Warehouse](https://dwportal.onrr.gov)<br>[NRRD Portal](https://revenuedata.doi.gov) |9,525<br>4,085<br>394|
 | Jul 2020|[eCommerce](https://onrrreporting.onrr.gov)<br>[Data Warehouse](https://dwportal.onrr.gov)<br>[NRRD Portal](https://revenuedata.doi.gov) |8,008<br>2,839<br>339| 
 | Jun 2020|[eCommerce](https://onrrreporting.onrr.gov)<br>[Data Warehouse](https://dwportal.onrr.gov)<br>[NRRD Portal](https://revenuedata.doi.gov) |8,376<br>2,910<br>296| 
 | May 2020|[eCommerce](https://onrrreporting.onrr.gov)<br>[Data Warehouse](https://dwportal.onrr.gov)<br>[NRRD Portal](https://revenuedata.doi.gov) |6,700<br>2,778<br>298| 
