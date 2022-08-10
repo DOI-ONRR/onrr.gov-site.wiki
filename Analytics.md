@@ -440,45 +440,45 @@ Percentages are percentages of total sessions.  Browsers used by 10% or more of 
 | Dec 2021|[eCommerce](https://onrrreporting.onrr.gov)<br>[WebCenter Portal](https://portal.onrr.gov)<br>[NRRD Portal](https://revenuedata.doi.gov) |6,262<br>3,746<br>286|
 | Nov 2021|[eCommerce](https://onrrreporting.onrr.gov)<br>[WebCenter Portal](https://portal.onrr.gov)<br>[NRRD Portal](https://revenuedata.doi.gov) |5,891<br>2,996<br>324|
 | Oct 2021|[eCommerce](https://onrrreporting.onrr.gov)<br>[WebCenter Portal](https://portal.onrr.gov)<br>[NRRD Portal](https://revenuedata.doi.gov) |5,931<br>3,418<br>364|
-| **FY 2021 Totals**|[eCommerce](https://onrrreporting.onrr.gov)<br>[Data Warehouse](https://portal.onrr.gov)<br>[DataWarehouse Portal](https://dwportal.onrr.gov) |76,840<br>22,505<br>14,147|
+| **FY 2021 Totals**|[eCommerce](https://onrrreporting.onrr.gov)<br>[Data Warehouse](https://portal.onrr.gov)<br>[DataWarehouse Portal](https://portal.onrr.gov) |76,840<br>22,505<br>14,147|
 | Sep 2021|[eCommerce](https://onrrreporting.onrr.gov)<br>[WebCenter Portal](https://portal.onrr.gov)<br>[NRRD Portal](https://revenuedata.doi.gov) |6,005<br>3,147<br>433|
 | Aug 2021|[eCommerce](https://onrrreporting.onrr.gov)<br>[WebCenter Portal](https://portal.onrr.gov)<br>[NRRD Portal](https://revenuedata.doi.gov) |6,459<br>3,495<br>432|
 | Jul 2021|[eCommerce](https://onrrreporting.onrr.gov)<br>[WebCenter Portal](https://portal.onrr.gov)<br>[NRRD Portal](https://revenuedata.doi.gov) |6,182<br>3,326<br>465|
 | Jun 2021|[eCommerce](https://onrrreporting.onrr.gov)<br>[WebCenter Portal](https://portal.onrr.gov)<br>[NRRD Portal](https://revenuedata.doi.gov) |6,867<br>3,600<br>506|
 | May 2021|[eCommerce](https://onrrreporting.onrr.gov)<br>[WebCenter Portal](https://portal.onrr.gov)<br>[NRRD Portal](https://revenuedata.doi.gov) |5,967<br>3,112<br>443|
 | Apr 2021|[eCommerce](https://onrrreporting.onrr.gov)<br>[WebCenter Portal](https://portal.onrr.gov)<br>[NRRD Portal](https://revenuedata.doi.gov) |5,592<br>2,691<br>487|
-| Mar 2021|[eCommerce](https://onrrreporting.onrr.gov)<br>[WebCenter Portal](https://portal.onrr.gov)<br>[Data Warehouse](https://dwportal.onrr.gov) |7,288<br>3,134<br>634|
-| Feb 2021|[eCommerce](https://onrrreporting.onrr.gov)<br>[Data Warehouse](https://dwportal.onrr.gov)<br>[NRRD Portal](https://revenuedata.doi.gov) |5,778<br>2,504<br>498|
-| Jan 2021|[eCommerce](https://onrrreporting.onrr.gov)<br>[Data Warehouse](https://dwportal.onrr.gov)<br>[NRRD Portal](https://revenuedata.doi.gov) |6,714<br>2,611<br>411|
-| Dec 2020|[eCommerce](https://onrrreporting.onrr.gov)<br>[Data Warehouse](https://dwportal.onrr.gov)<br>[NRRD Portal](https://revenuedata.doi.gov) |6,961<br>2,803<br>373|
-| Nov 2020|[eCommerce](https://onrrreporting.onrr.gov)<br>[Data Warehouse](https://dwportal.onrr.gov)<br>[NRRD Portal](https://revenuedata.doi.gov) |6,145<br>2,577<br>341|
-| Oct 2020|[eCommerce](https://onrrreporting.onrr.gov)<br>[Data Warehouse](https://dwportal.onrr.gov)<br>[NRRD Portal](https://revenuedata.doi.gov) |6,882<br>2,948<br>399|
-| **FY 2020 Totals**|[eCommerce](https://onrrreporting.onrr.gov)<br>[Data Warehouse](https://dwportal.onrr.gov)<br>[NRRD Portal](https://revenuedata.doi.gov) |90,689<br>35,011<br>4,188|
-| Sep 2020|[eCommerce](https://onrrreporting.onrr.gov)<br>[Data Warehouse](https://dwportal.onrr.gov)<br>[NRRD Portal](https://revenuedata.doi.gov) |7,557<br>2,956<br>357|
-| Aug 2020|[eCommerce](https://onrrreporting.onrr.gov)<br>[Data Warehouse](https://dwportal.onrr.gov)<br>[NRRD Portal](https://revenuedata.doi.gov) |9,525<br>4,085<br>394|
-| Jul 2020|[eCommerce](https://onrrreporting.onrr.gov)<br>[Data Warehouse](https://dwportal.onrr.gov)<br>[NRRD Portal](https://revenuedata.doi.gov) |8,008<br>2,839<br>339| 
-| Jun 2020|[eCommerce](https://onrrreporting.onrr.gov)<br>[Data Warehouse](https://dwportal.onrr.gov)<br>[NRRD Portal](https://revenuedata.doi.gov) |8,376<br>2,910<br>296| 
-| May 2020|[eCommerce](https://onrrreporting.onrr.gov)<br>[Data Warehouse](https://dwportal.onrr.gov)<br>[NRRD Portal](https://revenuedata.doi.gov) |6,700<br>2,778<br>298| 
-| Apr 2020|[eCommerce](https://onrrreporting.onrr.gov)<br>[Data Warehouse](https://dwportal.onrr.gov)<br>[NRRD Portal](https://revenuedata.doi.gov) |6,645<br>2,832<br>327| 
-| Mar 2020|[eCommerce](https://onrrreporting.onrr.gov)<br>[Data Warehouse](https://dwportal.onrr.gov)<br>[NRRD Portal](https://revenuedata.doi.gov) |8,623<br>3,247<br>359|  
-| Feb 2020|[eCommerce](https://onrrreporting.onrr.gov)<br>[Data Warehouse](https://dwportal.onrr.gov)<br>[NRRD Portal](https://revenuedata.doi.gov) |6,859<br>2,588<br>347|
-| Jan 2020|[eCommerce](https://onrrreporting.onrr.gov)<br>[Data Warehouse](https://dwportal.onrr.gov)<br>[NRRD Portal](https://revenuedata.doi.gov)|7,684<br>2,939<br>360|
-| Dec 2019|[eCommerce](https://onrrreporting.onrr.gov)<br>[Data Warehouse](https://dwportal.onrr.gov)<br>[Eventbrite](https://www.eventbrite.com)| 7,430<br>2,640<br>429|
-| Nov 2019|[eCommerce](https://onrrreporting.onrr.gov)<br>[Data Warehouse](https://dwportal.onrr.gov)<br>[Eventbrite](https://www.eventbrite.com)|6,124<br>2,342<br>933| 
-| Oct 2019|[eCommerce](https://onrrreporting.onrr.gov)<br>[Data Warehouse](https://dwportal.onrr.gov)<br>[NRRD Portal](https://revenuedata.doi.gov)|7,158<br>2,855<br>466|
-| **FY 2019 Totals**|[eCommerce](https://onrrreporting.onrr.gov)<br>[Data Warehouse](https://dwportal.onrr.gov)<br>[NRRD Portal](https://revenuedata.doi.gov)|82,388<br>37,797<br>912|
-| Sep 2019|[eCommerce](https://onrrreporting.onrr.gov)<br>[Data Warehouse](https://dwportal.onrr.gov)<br>[NRRD Portal](https://revenuedata.doi.gov)|7,155<br>2,908<br>332|
-| Aug 2019|[eCommerce](https://onrrreporting.onrr.gov)<br>[Data Warehouse](https://dwportal.onrr.gov)<br>[Eventbrite](https://www.eventbrite.com)|7,006<br>2,920<br>530|
-| Jul 2019|[eCommerce](https://onrrreporting.onrr.gov)<br>[Data Warehouse](https://dwportal.onrr.gov)<br>[Eventbrite](https://www.eventbrite.com)|6,756<br>2,783<br>1,890|
-| Jun 2019|[eCommerce](https://onrrreporting.onrr.gov)<br>[Data Warehouse](https://dwportal.onrr.gov)<br>[NRRD Portal](https://revenuedata.doi.gov)|7,548<br>2,979<br>358| 
-| May 2019|[eCommerce](https://onrrreporting.onrr.gov)<br>[Data Warehouse](https://dwportal.onrr.gov)<br>[Eventbrite](https://www.eventbrite.com)|7,423<br>3,665<br>2,057| 
-| Apr 2019|[eCommerce](https://onrrreporting.onrr.gov)<br>[Data Warehouse](https://dwportal.onrr.gov)<br>[Eventbrite](https://www.eventbrite.com)|8,153<br>3,089<br>612| 
-| Mar 2019|[eCommerce](https://onrrreporting.onrr.gov)<br>[Data Warehouse](https://dwportal.onrr.gov)<br>[NRRD Portal](https://revenuedata.doi.gov)|6,547<br>3,156<br>309| 
-| Feb 2019|[eCommerce](https://onrrreporting.onrr.gov)<br>[Data Warehouse](https://dwportal.onrr.gov)<br>[NRRD Portal](https://revenuedata.doi.gov)|6,656<br>3,554<br>87|
-| Jan 2019|[eCommerce](https://onrrreporting.onrr.gov)<br>[Data Warehouse](https://dwportal.onrr.gov)<br>[NRRD Portal](https://revenuedata.doi.gov)|5,676<br>2,879<br>57|
-| Dec 2018|[eCommerce](https://onrrreporting.onrr.gov)<br>[Data Warehouse](https://dwportal.onrr.gov)<br>[NRRD Portal](https://revenuedata.doi.gov)|6,405<br>3,202<br>56|
-| Nov 2018|[eCommerce](https://onrrreporting.onrr.gov)<br>[Data Warehouse](https://dwportal.onrr.gov)<br>[NRRD Portal](https://revenuedata.doi.gov)|6,205<br>3,467<br>71|
-| Oct 2018|[eCommerce](https://onrrreporting.onrr.gov)<br>[Data Warehouse](https://dwportal.onrr.gov)<br>[NRRD Portal](https://revenuedata.doi.gov)|6,904<br>3,564<br>69|
+| Mar 2021|[eCommerce](https://onrrreporting.onrr.gov)<br>[WebCenter Portal](https://portal.onrr.gov)<br>[Data Warehouse](https://portal.onrr.gov) |7,288<br>3,134<br>634|
+| Feb 2021|[eCommerce](https://onrrreporting.onrr.gov)<br>[Data Warehouse](https://portal.onrr.gov)<br>[NRRD Portal](https://revenuedata.doi.gov) |5,778<br>2,504<br>498|
+| Jan 2021|[eCommerce](https://onrrreporting.onrr.gov)<br>[Data Warehouse](https://portal.onrr.gov)<br>[NRRD Portal](https://revenuedata.doi.gov) |6,714<br>2,611<br>411|
+| Dec 2020|[eCommerce](https://onrrreporting.onrr.gov)<br>[Data Warehouse](https://portal.onrr.gov)<br>[NRRD Portal](https://revenuedata.doi.gov) |6,961<br>2,803<br>373|
+| Nov 2020|[eCommerce](https://onrrreporting.onrr.gov)<br>[Data Warehouse](https://portal.onrr.gov)<br>[NRRD Portal](https://revenuedata.doi.gov) |6,145<br>2,577<br>341|
+| Oct 2020|[eCommerce](https://onrrreporting.onrr.gov)<br>[Data Warehouse](https://portal.onrr.gov)<br>[NRRD Portal](https://revenuedata.doi.gov) |6,882<br>2,948<br>399|
+| **FY 2020 Totals**|[eCommerce](https://onrrreporting.onrr.gov)<br>[Data Warehouse](https://portal.onrr.gov)<br>[NRRD Portal](https://revenuedata.doi.gov) |90,689<br>35,011<br>4,188|
+| Sep 2020|[eCommerce](https://onrrreporting.onrr.gov)<br>[Data Warehouse](https://portal.onrr.gov)<br>[NRRD Portal](https://revenuedata.doi.gov) |7,557<br>2,956<br>357|
+| Aug 2020|[eCommerce](https://onrrreporting.onrr.gov)<br>[Data Warehouse](https://portal.onrr.gov)<br>[NRRD Portal](https://revenuedata.doi.gov) |9,525<br>4,085<br>394|
+| Jul 2020|[eCommerce](https://onrrreporting.onrr.gov)<br>[Data Warehouse](https://portal.onrr.gov)<br>[NRRD Portal](https://revenuedata.doi.gov) |8,008<br>2,839<br>339| 
+| Jun 2020|[eCommerce](https://onrrreporting.onrr.gov)<br>[Data Warehouse](https://portal.onrr.gov)<br>[NRRD Portal](https://revenuedata.doi.gov) |8,376<br>2,910<br>296| 
+| May 2020|[eCommerce](https://onrrreporting.onrr.gov)<br>[Data Warehouse](https://portal.onrr.gov)<br>[NRRD Portal](https://revenuedata.doi.gov) |6,700<br>2,778<br>298| 
+| Apr 2020|[eCommerce](https://onrrreporting.onrr.gov)<br>[Data Warehouse](https://portal.onrr.gov)<br>[NRRD Portal](https://revenuedata.doi.gov) |6,645<br>2,832<br>327| 
+| Mar 2020|[eCommerce](https://onrrreporting.onrr.gov)<br>[Data Warehouse](https://portal.onrr.gov)<br>[NRRD Portal](https://revenuedata.doi.gov) |8,623<br>3,247<br>359|  
+| Feb 2020|[eCommerce](https://onrrreporting.onrr.gov)<br>[Data Warehouse](https://portal.onrr.gov)<br>[NRRD Portal](https://revenuedata.doi.gov) |6,859<br>2,588<br>347|
+| Jan 2020|[eCommerce](https://onrrreporting.onrr.gov)<br>[Data Warehouse](https://portal.onrr.gov)<br>[NRRD Portal](https://revenuedata.doi.gov)|7,684<br>2,939<br>360|
+| Dec 2019|[eCommerce](https://onrrreporting.onrr.gov)<br>[Data Warehouse](https://portal.onrr.gov)<br>[Eventbrite](https://www.eventbrite.com)| 7,430<br>2,640<br>429|
+| Nov 2019|[eCommerce](https://onrrreporting.onrr.gov)<br>[Data Warehouse](https://portal.onrr.gov)<br>[Eventbrite](https://www.eventbrite.com)|6,124<br>2,342<br>933| 
+| Oct 2019|[eCommerce](https://onrrreporting.onrr.gov)<br>[Data Warehouse](https://portal.onrr.gov)<br>[NRRD Portal](https://revenuedata.doi.gov)|7,158<br>2,855<br>466|
+| **FY 2019 Totals**|[eCommerce](https://onrrreporting.onrr.gov)<br>[Data Warehouse](https://portal.onrr.gov)<br>[NRRD Portal](https://revenuedata.doi.gov)|82,388<br>37,797<br>912|
+| Sep 2019|[eCommerce](https://onrrreporting.onrr.gov)<br>[Data Warehouse](https://portal.onrr.gov)<br>[NRRD Portal](https://revenuedata.doi.gov)|7,155<br>2,908<br>332|
+| Aug 2019|[eCommerce](https://onrrreporting.onrr.gov)<br>[Data Warehouse](https://portal.onrr.gov)<br>[Eventbrite](https://www.eventbrite.com)|7,006<br>2,920<br>530|
+| Jul 2019|[eCommerce](https://onrrreporting.onrr.gov)<br>[Data Warehouse](https://portal.onrr.gov)<br>[Eventbrite](https://www.eventbrite.com)|6,756<br>2,783<br>1,890|
+| Jun 2019|[eCommerce](https://onrrreporting.onrr.gov)<br>[Data Warehouse](https://portal.onrr.gov)<br>[NRRD Portal](https://revenuedata.doi.gov)|7,548<br>2,979<br>358| 
+| May 2019|[eCommerce](https://onrrreporting.onrr.gov)<br>[Data Warehouse](https://portal.onrr.gov)<br>[Eventbrite](https://www.eventbrite.com)|7,423<br>3,665<br>2,057| 
+| Apr 2019|[eCommerce](https://onrrreporting.onrr.gov)<br>[Data Warehouse](https://portal.onrr.gov)<br>[Eventbrite](https://www.eventbrite.com)|8,153<br>3,089<br>612| 
+| Mar 2019|[eCommerce](https://onrrreporting.onrr.gov)<br>[Data Warehouse](https://portal.onrr.gov)<br>[NRRD Portal](https://revenuedata.doi.gov)|6,547<br>3,156<br>309| 
+| Feb 2019|[eCommerce](https://onrrreporting.onrr.gov)<br>[Data Warehouse](https://portal.onrr.gov)<br>[NRRD Portal](https://revenuedata.doi.gov)|6,656<br>3,554<br>87|
+| Jan 2019|[eCommerce](https://onrrreporting.onrr.gov)<br>[Data Warehouse](https://portal.onrr.gov)<br>[NRRD Portal](https://revenuedata.doi.gov)|5,676<br>2,879<br>57|
+| Dec 2018|[eCommerce](https://onrrreporting.onrr.gov)<br>[Data Warehouse](https://portal.onrr.gov)<br>[NRRD Portal](https://revenuedata.doi.gov)|6,405<br>3,202<br>56|
+| Nov 2018|[eCommerce](https://onrrreporting.onrr.gov)<br>[Data Warehouse](https://portal.onrr.gov)<br>[NRRD Portal](https://revenuedata.doi.gov)|6,205<br>3,467<br>71|
+| Oct 2018|[eCommerce](https://onrrreporting.onrr.gov)<br>[Data Warehouse](https://portal.onrr.gov)<br>[NRRD Portal](https://revenuedata.doi.gov)|6,904<br>3,564<br>69|
 
 ## Site Searches
 | Month | Total Unique Searches | Top Terms | 
