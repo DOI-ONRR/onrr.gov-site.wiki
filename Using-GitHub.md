@@ -18,6 +18,12 @@ You will receive an email that it is ready for your review so either respond to 
 ## Best practices for writing your GitHub requests
 When you are typing out your GitHub request, please keep in mind that the ODDD team is completing requests from every group within ONRR. We might not be as immediately familiar with the content you want updated/added as you, the Subject Matter Expert, are. Here are some guidelines to help make your instructions to us as clear as possible. Our goal here is to foster better communication!  
 
+### Make sure your content is 508-compliant:
+* Any content you want added/updated to the site needs to be Section 508 Compliant.
+* Please do accessibility checks and make sure your content passes those checks BEFORE submitting a GitHub request.
+* Here are our instructions for [checking PDF accessibility](https://github.com/ONRR/onrr.gov-site/wiki/Checking-the-accessibility-of-a-PDF).
+* If your content is not accessible, we will ask you to make it accessible before posting it on the website.
+
 ### Direct us to the exact webpage you want updated:
 * Please give us the url of the webpage you want updated.
 * After the url, please detail where the content you want updated is located within the webpage. 
