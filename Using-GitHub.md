@@ -16,11 +16,22 @@ Once the change is made in the development site, we will comment on your issue w
 You will receive an email that it is ready for your review so either respond to the email that you approve the change or comment back to us in GitHub that you approve the change and then we will go live. We will close the issue once the change is live on onrr.gov.
 
 ## Best practices for writing your GitHub requests
-When you are typing out your GitHub request, please keep in mind that the ODDD team is completing requests from all groups within ONRR. We might not be as immediately familiar with the content you want updated/added as you, the Subject Matter Expert, are. Here are some guidelines to help make your instructions to us as clear as possible. Our goal here is to foster better communication!  
+When you are typing out your GitHub request, please keep in mind that the ODDD team is completing requests from every group within ONRR. We might not be as immediately familiar with the content you want updated/added as you, the Subject Matter Expert, are. Here are some guidelines to help make your instructions to us as clear as possible. Our goal here is to foster better communication!  
 
-### Direct us to the exact webpage you want updated
+### Direct us to the exact webpage you want updated:
+* Please give us the url of the webpage you want updated.
+* After the url, please detail where the content you want updated is located within the webpage. 
 
-### When requesting existing files/documentation/language to be replaced/updated:
+### When requesting existing content to be replaced/updated:
+* Please be very clear which existing files/documentation/language/other content should be updated. 
+* Please reference the filename and/or hyperlink language currently on the webpage for that existing file.
+* An example of GitHub request language (in addition to the exact webpage location instructions) would be "Please replace [oldfilename] with [newfilename]". 
+* Please be sure to do this with every file that needs to be updated, so that we can easily match what new files are replacing what old files. We want to make sure that there are no duplicate documents or old/outdated documents on the website.
 
-### When requesting new files/documentation/language be added to the site:
+### When requesting new content be added to the site:
+* Please be very clear on the location for where this new content should be added.
+* Please give the exact language you want us to add to the site.
+* If you are adding a new file or external url, please give the exact language for the hyperlink.
+* Please provide detail for any formatting changes (bulleted lists, tables, etc). You can do a mock-up in a word document for us to show any specific formatting you want.
+
 
