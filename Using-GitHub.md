@@ -18,3 +18,9 @@ You will receive an email that it is ready for your review so either respond to 
 ## Best practices for writing your GitHub requests
 When you are typing out your GitHub request, please keep in mind that the ODDD team is completing requests from all groups within ONRR. We might not be as immediately familiar with the content you want updated/added as you, the Subject Matter Expert, are. Here are some guidelines to help make your instructions to us as clear as possible. Our goal here is to foster better communication!  
 
+### Direct us to the exact webpage you want updated
+
+### When requesting existing files/documentation/language to be replaced/updated:
+
+### When requesting new files/documentation/language be added to the site:
+
