@@ -22,7 +22,7 @@ When you are typing out your GitHub request, please keep in mind that the ODDD t
 * Any content you want added/updated to the site needs to be Section 508 Compliant.
 * Please do accessibility checks and make sure your content passes those checks BEFORE submitting a GitHub request.
 * Here are our instructions for [checking PDF accessibility](https://github.com/ONRR/onrr.gov-site/wiki/Checking-the-accessibility-of-a-PDF).
-* If your content is not accessible, we will ask you to make it accessible before posting it on the website.
+* If your content is not accessible, you are required to make it accessible before we can post it on the website.
 
 ### Direct us to the exact webpage you want updated:
 * Please give us the url of the webpage you want updated.
