@@ -18,8 +18,7 @@ You will receive an email that it is ready for your review so either respond to 
 ## Best practices for writing your GitHub requests
 When you are typing out your GitHub request, please keep in mind that the ODDD team completes requests from every group within ONRR. We might not be as immediately familiar with the content you want updated/added as you, the Subject Matter Expert, are. Here are some guidelines to help make your instructions to us as clear as possible. Our goal here is to foster better communication!  
 
-### Timeline
-* We will work on your request as soon as possible, but we ask that you allow 24 hours for your request to be completed to account for other work priorities and staffing resources on our team. 
+For a request's timeline, we will work on your request as soon as possible. We ask that you allow 24 hours for your request to be completed to account for other work priorities and staffing resources on our team. 
 
 ### Make sure your content is 508-compliant:
 * Any content you want added/updated to the site needs to be Section 508 Compliant.
