@@ -18,11 +18,14 @@ You will receive an email that it is ready for your review so either respond to 
 ## Best practices for writing your GitHub requests
 When you are typing out your GitHub request, please keep in mind that the ODDD team completes requests from every group within ONRR. We might not be as immediately familiar with the content you want updated/added as you, the Subject Matter Expert, are. Here are some guidelines to help make your instructions to us as clear as possible. Our goal here is to foster better communication!  
 
+### Timeline
+* We will work on your request as soon as possible, but we ask that you allow 24 hours for your request to be completed to account for other work priorities and staffing resources on our team. 
+
 ### Make sure your content is 508-compliant:
 * Any content you want added/updated to the site needs to be Section 508 Compliant.
 * Please do accessibility checks and make sure your content passes those checks BEFORE submitting a GitHub request.
 * Here are our instructions for [checking PDF accessibility](https://github.com/ONRR/onrr.gov-site/wiki/Checking-the-accessibility-of-a-PDF).
-* If your content is not accessible, you are required to make it accessible before we can post it on the website.
+* If your content is not accessible, you are required to make it accessible before we can post it on the website. Please refer to our [accessibility policy](https://github.com/ONRR/onrr.gov-site/wiki/Accessibility-Policy).
 
 ### Direct us to the exact webpage you want updated:
 * Please give us the url of the webpage you want updated.
@@ -31,7 +34,7 @@ When you are typing out your GitHub request, please keep in mind that the ODDD t
 ### When requesting existing content to be replaced/updated:
 * Please be very clear which existing files/documentation/language/other content should be updated. 
 * Please reference the filename and/or hyperlink language currently on the webpage for that existing file.
-* An example of GitHub request language (in addition to the exact webpage location instructions) would be "Please replace [oldfilename] with [newfilename]". 
+* If the updated file name is different than the current file name on the website, please specify by giving clear instructions such as "Please replace [oldfilename] with [newfilename]" 
 * Please be sure to do this with every file that needs to be updated, so that we can easily match what new files are replacing what old files. We want to make sure that there are no duplicate documents or old/outdated documents on the website.
 
 ### When requesting new content be added to the site:
