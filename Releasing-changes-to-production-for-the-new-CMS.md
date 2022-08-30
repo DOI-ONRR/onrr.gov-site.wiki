@@ -1,1 +1,1 @@
-test
+These are instructions for the new workflow we need to follow to release changes to production for our new CMS.
