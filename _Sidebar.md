@@ -20,7 +20,7 @@
 * [CMS user guide](CMS-user-guide)
 * [Content review process](Content-review-process)
 * [CMS admin guide](CMS-admin-guide)
-* [Releasing changes](Releasing-changes-to-production-new-CMS)
+* [Releasing changes](Releasing-changes-to-production-for-the-new-CMS)
 
 #### Content guidance
 * [Content style guide](Content-guide)
