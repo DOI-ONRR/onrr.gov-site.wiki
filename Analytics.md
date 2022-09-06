@@ -217,7 +217,8 @@ Oct 2018|Unavailable|
 ## Referrers
 | Month | Referrer | Sessions | 
 | :----- | :---------------- | :-------- |
-| Jul 2022 |Direct<br>Google<br>Bing|11,472<br>4,764<br>3,461|
+| Aug 2022 |Direct<br>Google<br>Bing|11,472<br>4,764<br>3,461|
+| Jul 2022 |Direct<br>Google<br>Bing|9,697<br>4,049<br>2,906|
 | Jun 2022 |Direct<br>Google<br>Bing|10,675<br>4,398<br>3,053|
 | May 2022 |Direct<br>Google<br>Bing|10,597<br>4,374<br>3,218|
 | Apr 2022 |Direct<br>Google<br>Bing|10,671<br>4,444<br>3,026|
