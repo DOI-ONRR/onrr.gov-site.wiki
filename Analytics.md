@@ -4,6 +4,7 @@ This page is to track site analytics.
 
 **Month**|**Page Views**|**Sessions**|**Users**|
 :-----:|:-----:|:-----:|:-----:|
+August 2022|36,041|21,235|9,333|
 July 2022|29,954|17,909|8,417|
 June 2022|33,061|19,343|9,133|
 May 2022|33,319|19,442|9,113|
