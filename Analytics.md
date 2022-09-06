@@ -109,7 +109,7 @@ Oct 2018|Unavailable|
 ## Landing Pages 
 | Month | Top Landing Pages | Sessions | 
 | :----- | :---------------- | :-------- |
-| August 2022| [Homepage](https://www.onrr.gov/) <br> [News Releases](https://www.onrr.gov/about/newsreleases.htm) <br> [not set]( )  |12,180<br>1,801<br>1,595|
+| August 2022| [Homepage](https://www.onrr.gov/) <br> [News Releases](https://www.onrr.gov/about/newsreleases.htm) <br> Not Set  |12,180<br>1,801<br>1,595|
 | July 2022| [Homepage](https://www.onrr.gov/) <br> [News Releases](https://www.onrr.gov/about/newsreleases.htm) <br> [NYMEX](https://www.onrr.gov/valuation/nymex.htm)  |10,061<br>1,780<br>1,259|
 | June 2022| [Homepage](https://www.onrr.gov/) <br> [News Releases](https://www.onrr.gov/about/newsreleases.htm) <br> Not Set  |11,138<br>1,690<br>1,272| 
 | May 2022| [Homepage](https://www.onrr.gov/) <br> [News Releases](https://www.onrr.gov/about/newsreleases.htm) <br> Not Set  |11,416<br>1,816<br>1,183| 
