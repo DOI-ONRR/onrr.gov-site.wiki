@@ -22,13 +22,13 @@ We update the analytics page monthly.
 * Chart is generated using the Page Views worksheet in [this spreadsheet (limited access)](https://doimspp.sharepoint.com/:x:/r/sites/NRRD/Shared%20Documents/General/ONRR.gov/Metrics/Analytics/Analytics.xlsx?d=w9df3a7766c624682a447768ee3cad6b8&csf=1&web=1&e=aHYyOh). 
 * In the excel, add in the month's: Total Page Views, Total Sessions, and Totals Users.
 * Make sure the chart in the Excel is updated to incorporate the most recent month's data.
-* Take a screenshot of the chart in the excel, save the file as ONRR_gov_Users.png, and upload it to the [analytics folder](https://github.com/ONRR/research/blob/master/onnr-dot-gov-research/analytics/) in the research repo. That will update the chart on the analytics page.
+* Take a screenshot of the chart in the excel, save the file as ONRR_gov_Users.png, and upload it to the [analytics folder](https://github.com/ONRR/research/tree/main/onnr-dot-gov-research/analytics) in the research repo. That will update the chart on the analytics page.
 * Then update the data in the markdown table on the [Analytics wiki page](https://github.com/ONRR/onrr.gov-site/wiki/Analytics).
 
 ## Monthly Dashboard Report
 * Data is in the [Dashboard Report](https://analytics.google.com/analytics/web/template?uid=D1ZqT6y5SEmpRJrSjXvrrA).  
 * Apply the [ONRR.gov Users Segment](https://analytics.google.com/analytics/web/template?uid=MtdwOtPATmqjkiimMyNwUQ) to the report and export it to pdf.
-* Save the file as ONRR.gov_YEAR_MONTH.pdf and upload it to the appropriate Fiscal Year folder within the [analytics folder](https://github.com/ONRR/research/blob/master/onnr-dot-gov-research/analytics/) in the research repo. 
+* Save the file as ONRR.gov_YEAR_MONTH.pdf and upload it to the appropriate Fiscal Year folder within the [analytics folder](https://github.com/ONRR/research/tree/main/onnr-dot-gov-research/analytics) in the research repo. 
 * Add a row to the markdown table.
 
 ## Landing Pages 
