@@ -34,7 +34,7 @@ For more information about how to make updates in the CMS, please view our [CMS 
 
 ![Screen capture of the CMS page with the "reviewed" box clicked.](https://github.com/ONRR/research/blob/main/assets/img/CMS%20Workflow/Dev_1.PNG)
 
-* **NOTE**: Any changes that are currently in the Development Site will be pulled into Production. Be sure to only move changes to the Development Site that are ready for Production.
+**NOTE**: Any changes that are currently in the Development Site will be pulled into Production. Be sure to only move changes to the Development Site that are ready for Production.
 
 ### After you save the CMS page:
 * Check the Development Site: https://dev-onrr-frontend.app.cloud.gov/
@@ -51,7 +51,7 @@ For more information about how to make updates in the CMS, please view our [CMS 
 
 ![Screen capture of CircleCI.](https://github.com/ONRR/research/blob/main/assets/img/CMS%20Workflow/Production_1.PNG)
 
-* **NOTE**: Any changes that are currently in the Development Site will be pulled into Production. Be sure to only move changes to the Development Site that are ready for Production.
+**NOTE**: Any changes that are currently in the Development Site will be pulled into Production. Be sure to only move changes to the Development Site that are ready for Production.
 
 ### After CircleCI finishes building:
 * Check the Production Site: https://prod-onrr-frontend.app.cloud.gov/
