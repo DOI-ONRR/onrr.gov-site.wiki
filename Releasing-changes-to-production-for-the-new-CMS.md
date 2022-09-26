@@ -36,7 +36,7 @@ For more information about how to make updates in the CMS, please view our [CMS 
 
 ### After you save the CMS page:
 * Check the Development Site: https://dev-onrr-frontend.app.cloud.gov/
-* You should now see your changes that were previously only on the Preview Site now in the Development Site
+* You should now see your changes that were previously only on the Preview Site now in the Development Site.
 
 ## Production Site
 
@@ -44,7 +44,7 @@ For more information about how to make updates in the CMS, please view our [CMS 
 * Navigate to the onrr.gov-site on CircleCI: https://app.circleci.com/pipelines/github/ONRR/onrr.gov-site?branch=main
   * Make sure the project is set to "onrr.gov-site"
   * Make sure the branch is set to "main"
-* Click the "Trigger Pipeline" button
+* Click the "Trigger Pipeline" button.
 * CircleCI will then build the workflow, with your changes incorporated.
 
 ![Screen capture of CircleCI.](https://github.com/ONRR/research/blob/main/assets/img/CMS%20Workflow/Production_1.PNG)
@@ -53,7 +53,7 @@ For more information about how to make updates in the CMS, please view our [CMS 
 
 ### After CircleCI finishes building:
 * Check the Production Site: https://prod-onrr-frontend.app.cloud.gov/
-* You should now see your changes that were previously on the Preview and Development Sites now on the Production Site
+* You should now see your changes that were previously on the Preview and Development Sites now on the Production Site.
 * The changes should also appear on the beta site: https://beta.onrr.gov/
 * Once the new site officially launches, changes should also appear on the live site: https://onrr.gov/
 
