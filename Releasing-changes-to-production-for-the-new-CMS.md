@@ -40,3 +40,15 @@ For more information about how to make updates in the CMS, please view our [CMS 
 
 ## Production Site
 
+### When you are ready for your changes to go live
+* Navigate to the onrr.gov-site on CircleCI: https://app.circleci.com/pipelines/github/ONRR/onrr.gov-site?branch=main
+  * Make sure the project is set to "onrr.gov-site"
+  * Make sure the branch is set to "main"
+* Click the "Trigger Pipeline" button
+
+![Screen capture of CircleCI.](https://github.com/ONRR/research/blob/main/assets/img/CMS%20Workflow/Production_1.PNG)
+
+
+
+
+
