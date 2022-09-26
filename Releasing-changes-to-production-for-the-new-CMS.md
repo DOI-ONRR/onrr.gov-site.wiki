@@ -49,6 +49,8 @@ For more information about how to make updates in the CMS, please view our [CMS 
 
 ![Screen capture of CircleCI.](https://github.com/ONRR/research/blob/main/assets/img/CMS%20Workflow/Production_1.PNG)
 
+* **NOTE** Any changes that are currently in the Development Site will be pulled into Production. Be sure to only move changes to the Development Site that are ready for Production.
+
 ### After CircleCI finishes building:
 * Check the Production Site: https://prod-onrr-frontend.app.cloud.gov/
 * You should now see your changes that were previously on the Preview Site and Development Site now on the Production Site
