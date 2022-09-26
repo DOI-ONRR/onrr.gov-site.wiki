@@ -53,7 +53,7 @@ For more information about how to make updates in the CMS, please view our [CMS 
 
 ### After CircleCI finishes building:
 * Check the Production Site: https://prod-onrr-frontend.app.cloud.gov/
-* You should now see your changes that were previously on the Preview Site and Development Site now on the Production Site
+* You should now see your changes that were previously on the Preview and Development Sites now on the Production Site
 * The changes should also appear on the beta site: https://beta.onrr.gov/
 * Once the new site officially launches, changes should also appear on the live site: https://onrr.gov/
 
