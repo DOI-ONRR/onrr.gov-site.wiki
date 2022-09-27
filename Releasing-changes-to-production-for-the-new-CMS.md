@@ -17,7 +17,7 @@ For more information about how to modify content in the CMS, please view our [CM
 * Check to make sure your changes are on the preview site: https://preview-onrr-frontend.app.cloud.gov/
 * At this point, your changes should ONLY be available on the preview site. (That is the purpose of UNCLICKING the "reviewed" box in the CMS.)
 * Check the Development Site: https://dev-onrr-frontend.app.cloud.gov/
-* Instead of seeing your changes on the Development Site, you should see this "Draft" display below:
+* In the Development Site, you should see this "Draft" display below:
 
 ![Screen capture of the "Draft" display on the dev site.](https://github.com/ONRR/research/blob/main/assets/img/CMS%20Workflow/Preview_2.PNG)
 
