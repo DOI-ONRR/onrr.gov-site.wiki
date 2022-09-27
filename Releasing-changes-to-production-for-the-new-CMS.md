@@ -40,7 +40,7 @@ For more information about how to modify content in the CMS, please view our [CM
 
 ## Production Site
 
-### When you are ready for your changes to go live
+### When you are ready for your changes to go live:
 * Navigate to the onrr.gov-site on CircleCI: https://app.circleci.com/pipelines/github/ONRR/onrr.gov-site?branch=main
   * Make sure the project is set to "onrr.gov-site"
   * Make sure the branch is set to "main"
