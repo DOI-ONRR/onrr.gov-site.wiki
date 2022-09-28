@@ -1,4 +1,4 @@
-These are instructions for the new workflow we need to follow for releasing changes to production for our new Content Management System (CMS). 
+These are instructions for the new workflow needed to release changes to production in our new Content Management System (CMS). 
 
 For more information about how to modify content in the CMS, please view our [CMS user guide](https://github.com/ONRR/onrr.gov-site/wiki/CMS-User-Guide).
 
