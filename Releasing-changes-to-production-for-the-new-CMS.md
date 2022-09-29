@@ -44,10 +44,15 @@ For more information about how to modify content in the CMS, please view our [CM
 * Navigate to the onrr.gov-site on CircleCI: https://app.circleci.com/pipelines/github/ONRR/onrr.gov-site?branch=main
   * Make sure the project is set to "onrr.gov-site"
   * Make sure the branch is set to "main"
-* Click the "Trigger Pipeline" button.
-* CircleCI will then build the workflow, with your changes incorporated.
 
 ![Screen capture of CircleCI.](https://github.com/ONRR/research/blob/main/assets/img/CMS%20Workflow/Production_1.PNG)
+
+* Click the "Trigger Pipeline" button.
+* You will the the following pop-up, click the blue "Trigger Pipeline" button.
+
+![Trigger Pipeline popup and button](https://github.com/ONRR/research/blob/main/assets/img/CMS%20Workflow/Production_2.png)
+
+* CircleCI will then build the workflow, with your changes incorporated.
 
 **NOTE**: Any changes that are currently in the Development Site will be pulled into Production. Be sure to only move changes to the Development Site that are ready for Production.
 
