@@ -48,7 +48,7 @@ For more information about how to modify content in the CMS, please view our [CM
 ![Screen capture of CircleCI.](https://github.com/ONRR/research/blob/main/assets/img/CMS%20Workflow/Production_1.PNG)
 
 * Click the "Trigger Pipeline" button.
-* You will the the following pop-up, click the blue "Trigger Pipeline" button.
+* The following pop-up will usually appear, click the blue "Trigger Pipeline" button.
 
 ![Trigger Pipeline popup and button](https://github.com/ONRR/research/blob/main/assets/img/CMS%20Workflow/Production_2.png)
 
