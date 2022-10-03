@@ -501,6 +501,7 @@ Percentages are percentages of total sessions.  Browsers used by 10% or more of 
 ## Site Searches
 | Month | Total Unique Searches | Top Terms | 
 | :----- | :--------------------- | :--------- | 
+| Aug 2022|1,524|emarf (40), change password (33), cross reference (15)|
 | Aug 2022|1,877|change password (54), emarf (37), cross reference (27)|
 | Jul 2022|1,532|change password (52), 4444 (27), emarf (20)|
 | Jun 2022|1,596|emarf (44), refund (18), 4444 (16)|
