@@ -4,6 +4,7 @@ This page is to track site analytics.
 
 **Month**|**Page Views**|**Sessions**|**Users**|
 :-----:|:-----:|:-----:|:-----:|
+Sep 2022|36,226|20,813|9,690|
 Aug 2022|36,041|21,235|9,333|
 Jul 2022|29,954|17,909|8,417|
 Jun 2022|33,061|19,343|9,133|
@@ -110,6 +111,7 @@ Oct 2018|Unavailable|
 ## Landing Pages 
 | Month | Top Landing Pages | Sessions | 
 | :----- | :---------------- | :-------- |
+| September 2022| [Homepage](https://www.onrr.gov/) <br> [News Releases](https://www.onrr.gov/about/newsreleases.htm) <br> Not Set  |10,976<br>1,786<br>1,324|
 | August 2022| [Homepage](https://www.onrr.gov/) <br> [News Releases](https://www.onrr.gov/about/newsreleases.htm) <br> Not Set  |12,180<br>1,801<br>1,595|
 | July 2022| [Homepage](https://www.onrr.gov/) <br> [News Releases](https://www.onrr.gov/about/newsreleases.htm) <br> [NYMEX](https://www.onrr.gov/valuation/nymex.htm)  |10,061<br>1,780<br>1,259|
 | June 2022| [Homepage](https://www.onrr.gov/) <br> [News Releases](https://www.onrr.gov/about/newsreleases.htm) <br> Not Set  |11,138<br>1,690<br>1,272| 
@@ -164,6 +166,7 @@ Oct 2018|Unavailable|
 ## Most Viewed Pages 
 | Month | Top Pages | Pageviews| 
 | :----- | :---------------- | :-------- | 
+| September 2022| [Homepage](https://www.onrr.gov/) <br> [Homepage Index](https://www.onrr.gov/index.htm) <br> [News Releases](https://www.onrr.gov/about/newsreleases.htm)  <br> |12,610<br>2,048<br>1,834|
 | August 2022| [Homepage](https://www.onrr.gov/) <br> [Royalty Reporting](https://www.onrr.gov/reportpay/royalty-reporting.htm) <br> [News Releases](https://www.onrr.gov/about/newsreleases.htm)  <br> |14,477<br>2,209<br>1,819|
 | July 2022| [Homepage](https://www.onrr.gov/) <br>[News Releases](https://www.onrr.gov/about/newsreleases.htm) <br> [Royalty Reporting](https://www.onrr.gov/reportpay/royalty-reporting.htm) <br> |11,999<br>1,812<br>1,635|
 | June 2022| [Homepage](https://www.onrr.gov/) <br>[Royalty Reporting](https://www.onrr.gov/reportpay/royalty-reporting.htm)<br>[News Releases](https://www.onrr.gov/about/newsreleases.htm) <br> |13,484<br>1,989<br>1,715|
@@ -218,6 +221,7 @@ Oct 2018|Unavailable|
 ## Referrers
 | Month | Referrer | Sessions | 
 | :----- | :---------------- | :-------- |
+| Sep 2022 |Direct<br>Google<br>Bing|11,589<br>4,076<br>2,942|
 | Aug 2022 |Direct<br>Google<br>Bing|11,472<br>4,764<br>3,461|
 | Jul 2022 |Direct<br>Google<br>Bing|9,697<br>4,049<br>2,906|
 | Jun 2022 |Direct<br>Google<br>Bing|10,675<br>4,398<br>3,053|
@@ -274,6 +278,7 @@ Oct 2018|Unavailable|
 Percentage of users.
 | Month | Desktop | Tablet | Mobile | 
 | :----- | :------- | :------ | :------ |
+| Sep 2022| 93.87% | 0.98% | 5.14% |
 | Aug 2022| 93.18% | 1.19% | 5.63% |
 | Jul 2022| 92.67% | 1.51% | 5.83% |
 | Jun 2022| 92.35% | 2.22% | 5.43% |
