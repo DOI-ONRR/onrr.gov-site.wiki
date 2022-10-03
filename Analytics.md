@@ -336,6 +336,7 @@ Percentages are percentages of total sessions.  Browsers used by 10% or more of 
 
 | Month | Desktop Browsers | Mobile Browsers | Tablet Browsers |
 | :---- | :--------------- | :-------------- | :-------------- | 
+| Sep 2022 |**Chrome (51.57%)**<br>**Edge (34.04%)** <br> Internet Explorer (5.98%) <br>Firefox (1.68%) <br>Safari (1.13%)| Safari (2.41%) <br>Chrome (1.78%)  |  |
 | Aug 2022 |**Chrome (49.79%)**<br>**Edge (34.70%)** <br> Internet Explorer (7.59%) <br>Firefox (1.90%)| Safari (2.21%)<br>Chrome (1.56%)  | Internet Explorer (1.05%) |
 | Jul 2022 |**Chrome (48.57%)**<br>**Edge (33.05%)** <br> Internet Explorer (9.19%) <br>Firefox (1.66%)| Safari (2.37%)<br>Chrome (1.91%)  | Internet Explorer (1.37%) |
 | Jun 2022 |**Chrome (49.22%)**<br>**Edge (30.37%)** <br> **Internet Explorer (11.46%)** <br>Firefox (1.56%)| Safari (2.39%)<br>Chrome (1.03%)  | Internet Explorer (1.93%) |
@@ -390,6 +391,7 @@ Percentages are percentages of total sessions.  Browsers used by 10% or more of 
 ## Downloads
 | Month | Top Files | Downloads | 
 | :----- | :--------------------- | :--------- | 
+| Sep 2022|[Active Leases](https://www.onrr.gov/ReportPay/PDFDocs/ALwState.xlsx)<br>[Cross-Reference Lease to Agreement Number](https://www.onrr.gov/reportpay/PDFDocs/XREF.xlsx)<br>[Onshore Production Contacts](https://www.onrr.gov/reportpay/PDFDocs/OnshoreProductionContacts.pdf)<br>|292<br>220<br>120|
 | Aug 2022|[Active Leases](https://www.onrr.gov/ReportPay/PDFDocs/ALwState.xlsx)<br>[Cross-Reference Lease to Agreement Number](https://www.onrr.gov/reportpay/PDFDocs/XREF.xlsx)<br>[Reporter Training Agenda](https://www.onrr.gov/reportpay/training/pdf/Reporter.Training.Agenda.and.Registration.Information.pdf)<br>|279<br>200<br>200|
 | Jul 2022|[Active Leases](https://www.onrr.gov/ReportPay/PDFDocs/ALwState.xlsx)<br>[Cross-Reference Lease to Agreement Number](https://www.onrr.gov/reportpay/PDFDocs/XREF.xlsx)<br>[Active Leases by State](https://www.onrr.gov/reportpay/PDFDocs/saaname.xlsx)<br>|246<br>161<br>118|
 | Jun 2022|[Active Leases](https://www.onrr.gov/ReportPay/PDFDocs/ALwState.xlsx)<br>[Cross-Reference Lease to Agreement Number](https://www.onrr.gov/reportpay/PDFDocs/XREF.xlsx)<br>[Form ONRR-2014](https://www.onrr.gov/reportpay/PDFDocs/2014.pdf)<br>|237<br>170<br>139|
@@ -444,6 +446,7 @@ Percentages are percentages of total sessions.  Browsers used by 10% or more of 
 ## Outbound Links
 | Month | Top Links | Count | 
 | :----- | :--------------------- | :--------- | 
+| Sep 2022|[eCommerce](https://onrrreporting.onrr.gov)<br>[WebCenter Portal](https://portal.onrr.gov)<br>[Beta Site](https://beta.onrr.gov) |6,801<br>4,850<br>427|
 | Aug 2022|[eCommerce](https://onrrreporting.onrr.gov)<br>[WebCenter Portal](https://portal.onrr.gov)<br>[NRRD Portal](https://revenuedata.doi.gov) |7,940<br>5,801<br>363|
 | Jul 2022|[eCommerce](https://onrrreporting.onrr.gov)<br>[WebCenter Portal](https://portal.onrr.gov)<br>[NRRD Portal](https://revenuedata.doi.gov) |6,878<br>4,426<br>337|
 | Jun 2022|[eCommerce](https://onrrreporting.onrr.gov)<br>[WebCenter Portal](https://portal.onrr.gov)<br>[NRRD Portal](https://revenuedata.doi.gov) |7,993<br>4,357<br>369|
