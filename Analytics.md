@@ -193,6 +193,6 @@ Percentages are percentages of total sessions.  Browsers used by 10% or more of 
 | Oct 2021|1,834|emarf (32), ecommerce (22), portal (15)|
 | **FY 2021 Totals**|21,192|emarf(496), bddbhagf efdfvibcyf (239), unbundling (225)| 
 | **FY 2020 Totals**|23,251|emarf(583), unbundling (277), ecommerce (250)| 
-| **FY 2019 Totals**| **21,449** | **emarf(508), unbundling(251), contacts(215)** |
+| **FY 2019 Totals**| 21,449 | emarf(508), unbundling(251), contacts(215) |
 
 
