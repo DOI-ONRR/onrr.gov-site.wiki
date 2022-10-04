@@ -1,6 +1,6 @@
-This page is for analytics we're no longer tracking.
+## Analytics we're no longer tracking:
 
-## Page Views & Users
+### Page Views & Users
 ![Users by type on a bar graph](https://github.com/ONRR/research/blob/main/onnr-dot-gov-research/analytics/PageViewsByUserType.png)
 
 Note: Starting in February 2020, Google Analytics dropped the ability to track service provider, so we can no longer track user types.
@@ -51,7 +51,7 @@ Dec 2018|24,636|13,564|6,034|384|638|176|107|76|42|8|9|5
 Nov 2018|28,253|14,847|6,714|454|875|182|102|126|45|10|19|6
 Oct 2018|33,620|17,562|7,212|481|965|148|118|115|66|12|24|6
 
-## Locations
+### Locations
 | Month | Top U.S. Locations|Sessions|
 | :----- | :------------------ | :------------------ |
 | Jan 2021|Denver<br>Boardman<br>Houston|2,725<br>1,994<br>1,950| 
@@ -85,6 +85,6 @@ Oct 2018|33,620|17,562|7,212|481|965|148|118|115|66|12|24|6
 | Nov 2018|Houston<br>Denver<br>Lakewood|2,317<br>1,664<br>1,506|
 | Oct 2018|Houston<br>Denver<br>Lakewood|2,772<br>2,022<br>1,874|
 
-## Homepage clicks
+### Homepage clicks
 Report showing clicks from the homepage for FY19. https://6s1obm.axshare.com/
 
