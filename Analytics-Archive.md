@@ -1,7 +1,7 @@
 **This page is for older analytics, October 2018 - September 2021.**
 
 ## Users, sessions & page views
-![Users, sessions & page views on a line graph. Numbers are in table below.](https://github.com/ONRR/research/blob/main/onnr-dot-gov-research/analytics/ONRR_gov_Users_Archive.PNG)
+![Users, sessions & page views on a line graph. Numbers are in table below.](https://github.com/ONRR/research/blob/main/onnr-dot-gov-research/analytics/ONRR_gov_Users_archive.PNG)
 
 **Month**|**Page Views**|**Sessions**|**Users**|
 :-----:|:-----:|:-----:|:-----:|
