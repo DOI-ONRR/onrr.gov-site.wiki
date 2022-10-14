@@ -7,6 +7,7 @@ Monthly analytics from October 2021 - Present are here. Please check our [analyt
 
 **Month**|**Page Views**|**Sessions**|**Users**|
 :-----:|:-----:|:-----:|:-----:|
+**FY 2022 Totals**|**395,927**|**226,132**|**80,507**|
 Sep 2022|36,226|20,813|9,690|
 Aug 2022|36,041|21,235|9,333|
 Jul 2022|29,954|17,909|8,417|
@@ -42,6 +43,7 @@ Oct 2021|[Oct 2021 Dashboard](https://github.com/ONRR/research/blob/main/onnr-do
 ## Landing Pages 
 | Month | Top Landing Pages | Sessions | 
 | :----- | :---------------- | :-------- |
+| **FY 2022 Totals**| [Homepage](https://www.onrr.gov/)<br> [News Releases](https://www.onrr.gov/about/newsreleases.htm)<br> [NYMEX](https://www.onrr.gov/valuation/nymex.htm)<br>  |125,153<br>21,002<br>14,970|
 | September 2022| [Homepage](https://www.onrr.gov/) <br> [News Releases](https://www.onrr.gov/about/newsreleases.htm) <br> Not Set  |10,976<br>1,786<br>1,324|
 | August 2022| [Homepage](https://www.onrr.gov/) <br> [News Releases](https://www.onrr.gov/about/newsreleases.htm) <br> Not Set  |12,180<br>1,801<br>1,595|
 | July 2022| [Homepage](https://www.onrr.gov/) <br> [News Releases](https://www.onrr.gov/about/newsreleases.htm) <br> [NYMEX](https://www.onrr.gov/valuation/nymex.htm)  |10,061<br>1,780<br>1,259|
@@ -61,6 +63,7 @@ Oct 2021|[Oct 2021 Dashboard](https://github.com/ONRR/research/blob/main/onnr-do
 ## Most Viewed Pages 
 | Month | Top Pages | Pageviews| 
 | :----- | :---------------- | :-------- | 
+| **FY 2022 Totals**|[Homepage](https://www.onrr.gov/) <br> [Royalty Reporting](https://www.onrr.gov/reportpay/royalty-reporting.htm) <br>[News Releases](https://www.onrr.gov/about/newsreleases.htm) |148,655<br>22,942<br>21,525|
 | September 2022| [Homepage](https://www.onrr.gov/) <br> [Homepage Index](https://www.onrr.gov/index.htm) <br> [News Releases](https://www.onrr.gov/about/newsreleases.htm)  <br> |12,610<br>2,048<br>1,834|
 | August 2022| [Homepage](https://www.onrr.gov/) <br> [Royalty Reporting](https://www.onrr.gov/reportpay/royalty-reporting.htm) <br> [News Releases](https://www.onrr.gov/about/newsreleases.htm)  <br> |14,477<br>2,209<br>1,819|
 | July 2022| [Homepage](https://www.onrr.gov/) <br>[News Releases](https://www.onrr.gov/about/newsreleases.htm) <br> [Royalty Reporting](https://www.onrr.gov/reportpay/royalty-reporting.htm) <br> |11,999<br>1,812<br>1,635|
@@ -81,6 +84,7 @@ Oct 2021|[Oct 2021 Dashboard](https://github.com/ONRR/research/blob/main/onnr-do
 ## Referrers
 | Month | Referrer | Sessions | 
 | :----- | :---------------- | :-------- |
+| **FY 2022 Totals** |Direct<br>Google<br>Bing|125,603<br>51,062<br>33,395|
 | Sep 2022 |Direct<br>Google<br>Bing|11,589<br>4,076<br>2,942|
 | Aug 2022 |Direct<br>Google<br>Bing|11,472<br>4,764<br>3,461|
 | Jul 2022 |Direct<br>Google<br>Bing|9,697<br>4,049<br>2,906|
@@ -122,6 +126,7 @@ Percentages are percentages of total sessions.  Browsers used by 10% or more of 
 
 | Month | Desktop Browsers | Mobile Browsers | Tablet Browsers |
 | :---- | :--------------- | :-------------- | :-------------- | 
+| **FY 2022 Totals** |**Chrome (49.64%)** <br> **Edge (24.74%)** <br> **Internet Explorer (14.96%)** <br>Firefox (1.76%) | Safari (2.43%) <br> Chrome (1.50%)   | Internet Explorer (2.97%) |
 | Sep 2022 |**Chrome (51.57%)**<br>**Edge (34.04%)** <br> Internet Explorer (5.98%) <br>Firefox (1.68%) <br>Safari (1.13%)| Safari (2.41%) <br>Chrome (1.78%)  |  |
 | Aug 2022 |**Chrome (49.79%)**<br>**Edge (34.70%)** <br> Internet Explorer (7.59%) <br>Firefox (1.90%)| Safari (2.21%)<br>Chrome (1.56%)  | Internet Explorer (1.05%) |
 | Jul 2022 |**Chrome (48.57%)**<br>**Edge (33.05%)** <br> Internet Explorer (9.19%) <br>Firefox (1.66%)| Safari (2.37%)<br>Chrome (1.91%)  | Internet Explorer (1.37%) |
@@ -141,6 +146,7 @@ Percentages are percentages of total sessions.  Browsers used by 10% or more of 
 ## Downloads
 | Month | Top Files | Downloads | 
 | :----- | :--------------------- | :--------- | 
+| **FY 2022 Totals**|[Active Leases](https://www.onrr.gov/ReportPay/PDFDocs/ALwState.pdf)<br>[Cross-Reference Lease to Agreement Number](https://www.onrr.gov/reportpay/PDFDocs/XREF.xlsx)<br>[2014](https://www.onrr.gov/reportpay/PDFDocs/2014.pdf)|3,025<br>1,594<br>1,565|
 | Sep 2022|[Active Leases](https://www.onrr.gov/ReportPay/PDFDocs/ALwState.xlsx)<br>[Cross-Reference Lease to Agreement Number](https://www.onrr.gov/reportpay/PDFDocs/XREF.xlsx)<br>[Onshore Production Contacts](https://www.onrr.gov/reportpay/PDFDocs/OnshoreProductionContacts.pdf)<br>|292<br>220<br>120|
 | Aug 2022|[Active Leases](https://www.onrr.gov/ReportPay/PDFDocs/ALwState.xlsx)<br>[Cross-Reference Lease to Agreement Number](https://www.onrr.gov/reportpay/PDFDocs/XREF.xlsx)<br>[Reporter Training Agenda](https://www.onrr.gov/reportpay/training/pdf/Reporter.Training.Agenda.and.Registration.Information.pdf)<br>|279<br>200<br>200|
 | Jul 2022|[Active Leases](https://www.onrr.gov/ReportPay/PDFDocs/ALwState.xlsx)<br>[Cross-Reference Lease to Agreement Number](https://www.onrr.gov/reportpay/PDFDocs/XREF.xlsx)<br>[Active Leases by State](https://www.onrr.gov/reportpay/PDFDocs/saaname.xlsx)<br>|246<br>161<br>118|
@@ -160,6 +166,7 @@ Percentages are percentages of total sessions.  Browsers used by 10% or more of 
 ## Outbound Links
 | Month | Top Links | Count | 
 | :----- | :--------------------- | :--------- | 
+| **FY 2022 Totals**|[eCommerce](https://onrrreporting.onrr.gov)<br>[Data Warehouse Portal](https://portal.onrr.gov)<br>[NRRD Portal](https://revenuedata.doi.gov) |81,614<br>50,045<br>4,397|
 | Sep 2022|[eCommerce](https://onrrreporting.onrr.gov)<br>[WebCenter Portal](https://portal.onrr.gov)<br>[Beta Site](https://beta.onrr.gov) |6,801<br>4,850<br>427|
 | Aug 2022|[eCommerce](https://onrrreporting.onrr.gov)<br>[WebCenter Portal](https://portal.onrr.gov)<br>[NRRD Portal](https://revenuedata.doi.gov) |7,940<br>5,801<br>363|
 | Jul 2022|[eCommerce](https://onrrreporting.onrr.gov)<br>[WebCenter Portal](https://portal.onrr.gov)<br>[NRRD Portal](https://revenuedata.doi.gov) |6,878<br>4,426<br>337|
@@ -179,7 +186,8 @@ Percentages are percentages of total sessions.  Browsers used by 10% or more of 
 ## Site Searches
 | Month | Total Unique Searches | Top Terms | 
 | :----- | :--------------------- | :--------- | 
-| Aug 2022|1,524|emarf (40), change password (33), cross reference (15)|
+| **FY 2022 Totals**|19,108|emarf(450), change password (204), unbundling (167)| 
+| Sep 2022|1,524|emarf (40), change password (33), cross reference (15)|
 | Aug 2022|1,877|change password (54), emarf (37), cross reference (27)|
 | Jul 2022|1,532|change password (52), 4444 (27), emarf (20)|
 | Jun 2022|1,596|emarf (44), refund (18), 4444 (16)|
