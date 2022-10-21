@@ -46,7 +46,7 @@ For a request's timeline, we will work on your request as soon as possible. We a
 
 ## Examples of GitHub requests
 
-### Example - Clear request to update an existing document
+### Example - clear request to update an existing document
 
 Why is the request easy for us to understand?
 * Detailed issue title
