@@ -46,9 +46,20 @@ For a request's timeline, we will work on your request as soon as possible. We a
 
 ## Examples of GitHub requests
 
-### Example - clear request
+### Example - Clear request to update an existing document
 
-Why is the request easy for use to understand?
+Why is the request easy for us to understand?
+* Detailed issue title
+* Gives the webpage url where the update needs to be made
+* Directs us to the exact file that needs updating
+* Specifies that this is an update and not a new document that needs to be added
+* Document file names match
+
+![Image of the unclear request fixed to be more clear](https://github.com/ONRR/research/blob/main/assets/img/Using%20GitHub%20Instructions/UnclearRequest_Fixed.png)
+
+### Example - clear request to add new content
+
+Why is the request easy for us to understand?
 * Detailed issue title
 * Gives exact URL web location for where the update should go
 * Gives exact language that needs to be added
@@ -56,28 +67,7 @@ Why is the request easy for use to understand?
 
 ![Image of a clear GitHub request](https://github.com/ONRR/research/blob/main/assets/img/Using%20GitHub%20Instructions/ClearRequest.png)
 
-### Example - unclear request
 
-Why is this request difficult for us to understand?
-* Title is vague
-* Does not give the webpage url where the update needs to be made
-* We have to guess that it goes here https://www.onrr.gov/reportpay/forms/index.htm
-* There are many documents on this webpage
-* The attached doc file name does not match any file names that are currently on the site
-* We don’t know if this is a new document, or if it is supposed to be replacing one already existing on the site
-
-![Image of an unclear GitHub request](https://github.com/ONRR/research/blob/main/assets/img/Using%20GitHub%20Instructions/UnclearRequest.png)
-
-### Example - clarifying the unclear request
-
-Clarifications:
-* More detailed issue title
-* Gives the webpage url where the update needs to be made
-* Directs us to the exact file that needs updating
-* Specifies that this is an update and not a new document that needs to be added
-* Document file names match
-
-![Image of the unclear request fixed to be more clear](https://github.com/ONRR/research/blob/main/assets/img/Using%20GitHub%20Instructions/UnclearRequest_Fixed.png)
 
 
 
