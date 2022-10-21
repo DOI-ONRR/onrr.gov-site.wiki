@@ -57,10 +57,10 @@ For a request's timeline, we will work on your request as soon as possible. We a
 
 Why is the request easy for us to understand?
 * Detailed issue title
-* Gives the webpage url where the update needs to be made
-* Directs us to the exact file that needs updating
+* Gives exact URL web location for where the update should go
+* Directs us to the exact file URL that needs updating
 * Specifies that this is an update and not a new document that needs to be added
-* Document file names match
+* The new document file name matches the old file
 
 ![Image of the unclear request fixed to be more clear](https://github.com/ONRR/research/blob/main/assets/img/Using%20GitHub%20Instructions/UnclearRequest_Fixed.png)
 
