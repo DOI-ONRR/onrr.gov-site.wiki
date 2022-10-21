@@ -2,20 +2,27 @@ We use GitHub to manage our workflow and keep track of our updates to the websit
 
 ## Setting up a GitHub account
 
-### Step 1: Create an account
+### Create an account
 Follow the directions on github to [create an account](https://github.com/join?source=header-home).
 
-### Step 2: Sign up for email notifications
+### Sign up for email notifications
 Once you set up your account, [sign up](https://github.com/settings/notifications) for email notifications so you will receive notification of anything related to an issue you created or if someone else needs your help or review of an issue.  
 
-### Step 3: Request an update to ONRR.gov
+## Submitting GitHub requests to onrr.gov
+
 When you need to make an update to the site, go into GitHub and [create a new issue](https://github.com/ONRR/onrr.gov-site/issues/new). GitHub has [instructions on creating issues](https://help.github.com/en/github/managing-your-work-on-github/creating-an-issue) if you need more help.
 
-Once you create the issue, we will either make the requested change or reach out to you for clarification.  
+### ODDD's process once a request is received
+* The request is submitted through GitHub
+* ODDD’s supervisor assigns the issue to someone in our team
+* The assignee checks details of the request and checks accessibility if any documents are included 
+* If the document contains accessibility errors, we ask that it gets corrected 
+* If the document is accessible, we make the update in the development website
+* We tag you in the issue with a link to the dev site to request your approval
+* Once we receive approval, we publish the update to the live site 
+* Once the update is live, we notify the requestor
+* We make sure the update looks accurate on the live site before closing the issue
 
-Once the change is made in the development site, we will comment on your issue with an @yourusername and the development site link.  
-
-You will receive an email that it is ready for your review so either respond to the email that you approve the change or comment back to us in GitHub that you approve the change and then we will go live. We will close the issue once the change is live on onrr.gov.
 
 ## Best practices for writing your GitHub requests
 When you are typing out your GitHub request, please keep in mind that the ODDD team completes requests from every group within ONRR. We might not be as immediately familiar with the content you want updated/added as you, the Subject Matter Expert, are. Here are some guidelines to help make your instructions to us as clear as possible. Our goal here is to foster better communication!  
