@@ -8,7 +8,7 @@ Follow the directions on github to [create an account](https://github.com/join?s
 ### Sign up for email notifications
 Once you set up your account, [sign up](https://github.com/settings/notifications) for email notifications so you will receive notification of anything related to an issue you created or if someone else needs your help or review of an issue.  
 
-## Submitting GitHub requests to onrr.gov
+## Submitting GitHub requests to update onrr.gov
 
 When you need to make an update to the site, go into GitHub and [create a new issue](https://github.com/ONRR/onrr.gov-site/issues/new). GitHub has [instructions on creating issues](https://help.github.com/en/github/managing-your-work-on-github/creating-an-issue) if you need more help.
 
