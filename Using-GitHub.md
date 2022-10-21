@@ -72,7 +72,7 @@ Why is the request easy for us to understand?
 * Gives exact language that needs to be added
 * Gives the hyperlink with the exact language that should go to that hyperlink url
 
-![Image of a clear GitHub request](https://github.com/ONRR/research/blob/main/assets/img/Using%20GitHub%20Instructions/ClearRequest.png)
+![Image of a clear GitHub request](https://github.com/ONRR/research/blob/main/assets/img/Using%20GitHub%20Instructions/ClearRequest_v2.png)
 
 
 
