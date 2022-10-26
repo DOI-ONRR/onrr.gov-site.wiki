@@ -62,7 +62,18 @@ Why is the request easy for us to understand?
 * Specifies that this is an update and not a new document that needs to be added
 * The new document file name matches the old file
 
-![Image of the unclear request fixed to be more clear](https://github.com/ONRR/research/blob/main/assets/img/Using%20GitHub%20Instructions/UnclearRequest_Fixed.png)
+![Image of a clear request to update an existing document](https://github.com/ONRR/research/blob/main/assets/img/Using%20GitHub%20Instructions/UnclearRequest_Fixed.png)
+
+### Example - clear request to update contact information
+
+Why is the request easy for us to understand?
+* Detailed issue title
+* Gives exact URL web location for where the update should go
+* Directs us to the exact location (header) where the contact information is location within that webpage
+* Specifies that this is an update and what contact information need to be removed
+* Gives exact updated contact information to add 
+
+![Image of a clear request to update contact information](https://github.com/ONRR/research/blob/main/assets/img/Using%20GitHub%20Instructions/ContactRequest.PNG)
 
 ### Example - clear request to add new content
 
