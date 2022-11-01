@@ -6,6 +6,9 @@
 * [Product risks](Product-framing#risks)
 * [Prioritization scale](Prioritization-Scale)
 
+#### Development
+* [Technical overview](Technical-overview)
+
 #### Using GitHub
 * [Getting started with GitHub](Using-github)
 * [GitHub labels](Github-Labels)
