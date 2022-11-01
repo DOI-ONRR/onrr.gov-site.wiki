@@ -10,14 +10,14 @@ We use [Directus](https://directus.io/), [VueJs](https://vuejs.org/), [PostgreSQ
 - Security 
 - Performance 
  
-## Development Environment 
+## Development environment 
  
 - [VueJs](https://vuejs.org/) - Static site generator and our development environment setup 
 - [PostgreSQL](https://www.postgresql.org/) - Provides the backend database that the CMS connects to 
 - [CircleCI](https://app.circleci.com/projects/project-dashboard/github/ONRR/) - Provides continuous integration, run tests, builds frontend application, deploys to cloud.gov 
 - [Directus](https://directus.io/) - Open source headless CMS 
  
-## Frontend Overview 
+## Frontend overview 
  
 - [VueJs](https://vuejs.org/) - Frontend of application 
 - [VuetifyJs](https://vuetifyjs.com/en/) - UI Library with beautifully handcrafted Material Components 
@@ -25,13 +25,13 @@ We use [Directus](https://directus.io/), [VueJs](https://vuejs.org/), [PostgreSQ
 - [Sass](https://sass-lang.com/) - CSS with super powers 
 - [EditorJs](https://editorjs.io/) - Open source customizable and hackable block style editor 
  
-## API/Backend Overview 
+## API/Backend overview 
  
 - [Directus](https://directus.io/) - Provides Out of the box and custom API endpoints 
 - [PostgresSql](https://www.postgresql.org/) - Database 
 - [Cloud.gov](https://cloud.gov/) - Hosting solution 
  
-## Testing Overview 
+## Testing overview 
  
 - Previews - User Acceptance testing, each code branch has a preview site generated 
 - [ESLint](https://eslint.org/) - Code syntax and formatting 
