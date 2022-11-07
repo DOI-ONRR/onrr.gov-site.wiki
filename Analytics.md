@@ -88,7 +88,7 @@ Oct 2021|[Oct 2021 Dashboard](https://github.com/ONRR/research/blob/main/onnr-do
 ## Referrers
 | Month | Referrer | Sessions | 
 | :----- | :---------------- | :-------- |
-| Sep 2022 |Direct<br>Google<br>Bing|29,439<br>3,961<br>2,900|
+| Oct 2022 |Direct<br>Google<br>Bing|29,439<br>3,961<br>2,900|
 | **FY 2022 Totals** |Direct<br>Google<br>Bing|125,603<br>51,062<br>33,395|
 | Sep 2022 |Direct<br>Google<br>Bing|11,589<br>4,076<br>2,942|
 | Aug 2022 |Direct<br>Google<br>Bing|11,472<br>4,764<br>3,461|
