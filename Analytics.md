@@ -7,6 +7,7 @@ Monthly analytics from October 2021 - Present are here. Please check our [analyt
 
 **Month**|**Page Views**|**Sessions**|**Users**|
 :-----:|:-----:|:-----:|:-----:|
+Oct 2022|164,319|128,645|28,603|
 **FY 2022 Totals**|**395,927**|**226,132**|**80,507**|
 Sep 2022|36,226|20,813|9,690|
 Aug 2022|36,041|21,235|9,333|
@@ -27,6 +28,7 @@ Oct 2021|29,494|16,506|7,972|||||||||
 ## Monthly Dashboard Report
 **Month**|**Report**|
 :-----:|:-----:|
+Oct 2022|[Oct 2022 Dashboard](https://github.com/ONRR/research/blob/main/onnr-dot-gov-research/analytics/FY23/onrr.gov_2022_10.pdf)|
 Sep 2022|[Sep 2022 Dashboard](https://github.com/ONRR/research/blob/main/onnr-dot-gov-research/analytics/FY22/onrr.gov_2022_09.pdf)|
 Aug 2022|[Aug 2022 Dashboard](https://github.com/ONRR/research/blob/main/onnr-dot-gov-research/analytics/FY22/onrr.gov_2022_08.pdf)|
 Jul 2022|[Jul 2022 Dashboard](https://github.com/ONRR/research/blob/main/onnr-dot-gov-research/analytics/FY22/onrr.gov_2022_07.pdf)|
