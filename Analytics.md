@@ -66,7 +66,7 @@ Oct 2021|[Oct 2021 Dashboard](https://github.com/ONRR/research/blob/main/onnr-do
 ## Most Viewed Pages 
 | Month | Top Pages | Pageviews| 
 | :----- | :---------------- | :-------- | 
-| October 2022| [Homepage](https://www.onrr.gov/) <br> [Beta Site](https://www.beta.onrr.gov) <br> [Homepage Index](https://www.onrr.gov/index.htm  <br> |23,977<br>6,018<br>5,163|
+| October 2022| [Homepage](https://www.onrr.gov/) <br> [Beta Site](https://www.beta.onrr.gov) <br> [Homepage Index](https://www.onrr.gov/index.htm)  <br> |23,977<br>6,018<br>5,163|
 | **FY 2022 Totals**|[Homepage](https://www.onrr.gov/) <br> [Royalty Reporting](https://www.onrr.gov/reportpay/royalty-reporting.htm) <br>[News Releases](https://www.onrr.gov/about/newsreleases.htm) |148,655<br>22,942<br>21,525|
 | September 2022| [Homepage](https://www.onrr.gov/) <br> [Homepage Index](https://www.onrr.gov/index.htm) <br> [News Releases](https://www.onrr.gov/about/newsreleases.htm)  <br> |12,610<br>2,048<br>1,834|
 | August 2022| [Homepage](https://www.onrr.gov/) <br> [Royalty Reporting](https://www.onrr.gov/reportpay/royalty-reporting.htm) <br> [News Releases](https://www.onrr.gov/about/newsreleases.htm)  <br> |14,477<br>2,209<br>1,819|
