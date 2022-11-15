@@ -23,7 +23,7 @@ We use [Directus](https://directus.io/), [VueJs](https://vuejs.org/), [PostgreSQ
 - [VuetifyJs](https://vuetifyjs.com/en/) - UI Library with beautifully handcrafted Material Components 
 - [Apollo Client](https://www.apollographql.com/docs/react/) - Connect to our backend graphql server 
 - [Sass](https://sass-lang.com/) - CSS with super powers 
-- [EditorJs](https://editorjs.io/) - Open source customizable and hackable block style editor 
+- [EditorJs](https://editorjs.io/) - Open source customizable block style editor 
  
 ## API/Backend overview 
  
