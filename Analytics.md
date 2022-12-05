@@ -32,6 +32,7 @@ Oct 2021|29,494|16,506|7,972|||||||||
 ## Monthly Dashboard Report
 **Month**|**Report**|
 :-----:|:-----:|
+Nov 2022|[Nov 2022 Dashboard](https://github.com/ONRR/research/blob/main/onnr-dot-gov-research/analytics/FY23/onrr.gov_2022_11.pdf)|
 Oct 2022|[Oct 2022 Dashboard](https://github.com/ONRR/research/blob/main/onnr-dot-gov-research/analytics/FY23/onrr.gov_2022_10.pdf)|
 Sep 2022|[Sep 2022 Dashboard](https://github.com/ONRR/research/blob/main/onnr-dot-gov-research/analytics/FY22/onrr.gov_2022_09.pdf)|
 Aug 2022|[Aug 2022 Dashboard](https://github.com/ONRR/research/blob/main/onnr-dot-gov-research/analytics/FY22/onrr.gov_2022_08.pdf)|
@@ -49,6 +50,7 @@ Oct 2021|[Oct 2021 Dashboard](https://github.com/ONRR/research/blob/main/onnr-do
 ## Landing Pages 
 | Month | Top Landing Pages | Sessions | 
 | :----- | :---------------- | :-------- |
+| November 2022| [Homepage](https://www.onrr.gov/) <br> [404](https://www.onrr.gov/404) <br> [homepage Index](https://www.onrr.gov/index.htm)|16,583<br>2,905<br>1,261|
 | October 2022| [Homepage](https://www.onrr.gov/) <br> [Beta Site](https://www.beta.onrr.gov) <br> [NYMEX](https://www.onrr.gov/valuation/nymex.htm)|25,846<br>7,300<br>2,993|
 | **FY 2022 Totals**| [Homepage](https://www.onrr.gov/)<br> [News Releases](https://www.onrr.gov/about/newsreleases.htm)<br> [NYMEX](https://www.onrr.gov/valuation/nymex.htm)<br>  |125,153<br>21,002<br>14,970|
 | September 2022| [Homepage](https://www.onrr.gov/) <br> [News Releases](https://www.onrr.gov/about/newsreleases.htm) <br> Not Set  |10,976<br>1,786<br>1,324|
@@ -70,6 +72,7 @@ Oct 2021|[Oct 2021 Dashboard](https://github.com/ONRR/research/blob/main/onnr-do
 ## Most Viewed Pages 
 | Month | Top Pages | Pageviews| 
 | :----- | :---------------- | :-------- | 
+| November 2022| [Homepage](https://www.onrr.gov/) <br> [404](https://www.onrr.gov/404) <br> [Valuation](https://www.onrr.gov/references/valuation)  <br> |15,428<br>2,494<br>1,967|
 | October 2022| [Homepage](https://www.onrr.gov/) <br> [Beta Site](https://www.beta.onrr.gov) <br> [Homepage Index](https://www.onrr.gov/index.htm)  <br> |23,977<br>6,018<br>5,163|
 | **FY 2022 Totals**|[Homepage](https://www.onrr.gov/) <br> [Royalty Reporting](https://www.onrr.gov/reportpay/royalty-reporting.htm) <br>[News Releases](https://www.onrr.gov/about/newsreleases.htm) |148,655<br>22,942<br>21,525|
 | September 2022| [Homepage](https://www.onrr.gov/) <br> [Homepage Index](https://www.onrr.gov/index.htm) <br> [News Releases](https://www.onrr.gov/about/newsreleases.htm)  <br> |12,610<br>2,048<br>1,834|
@@ -92,6 +95,7 @@ Oct 2021|[Oct 2021 Dashboard](https://github.com/ONRR/research/blob/main/onnr-do
 ## Referrers
 | Month | Referrer | Sessions | 
 | :----- | :---------------- | :-------- |
+| Nov 2022 |Direct<br>Google<br>Bing|11,871<br>3,777<br>2,520|
 | Oct 2022 |Direct<br>Google<br>Bing|29,439<br>3,961<br>2,900|
 | **FY 2022 Totals** |Direct<br>Google<br>Bing|125,603<br>51,062<br>33,395|
 | Sep 2022 |Direct<br>Google<br>Bing|11,589<br>4,076<br>2,942|
@@ -114,6 +118,7 @@ Oct 2021|[Oct 2021 Dashboard](https://github.com/ONRR/research/blob/main/onnr-do
 Percentage of users.
 | Month | Desktop | Tablet | Mobile | 
 | :----- | :------- | :------ | :------ |
+| Nov 2022| 93.96% | 5.59% | 0.45% |
 | Oct 2022| 97.84% | 1.81% | 0.35% |
 | **FY 2022 Totals**| 90.45% | 2.41% | 7.14% |  
 | Sep 2022| 93.87% | 0.98% | 5.14% |
