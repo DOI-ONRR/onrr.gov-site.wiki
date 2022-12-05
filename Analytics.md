@@ -7,7 +7,7 @@ Monthly analytics from October 2021 - Present are here. Please check our [analyt
 
 NOTE:
 * The major spike in pageviews, sessions and users in October 2022 are due to: 1) the release of ONRR's new [vulnerability disclosure policy](https://onrr.gov/vulnerability-disclosure-policy) and [Bugcrowd page](https://bugcrowd.com/onrr-vdp) on October 21-22; and 2) the [FY22 disbursements press release](https://onrr.gov/press-releases/FY2022.Disbursements.Press.Release.pdf) was initially supposed to be released on October 28 and there was a flurry of activity associated with this press release. This press release was published on November 4.
-* In November 2022, we launched the new redesign of [onrr.gov](https://onrr.gov). We are currently working on incorporating all analytics and search functionality to the new site, and some analytics were not properly logged for this month.
+* In November 2022, we launched the new redesign of [onrr.gov](https://onrr.gov). We are currently working on incorporating all analytics and search functionality to the new site, and some analytics were not properly tracked for this month.
 
 **Month**|**Page Views**|**Sessions**|**Users**|
 :-----:|:-----:|:-----:|:-----:|
