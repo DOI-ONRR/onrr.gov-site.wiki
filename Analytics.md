@@ -50,7 +50,7 @@ Oct 2021|[Oct 2021 Dashboard](https://github.com/ONRR/research/blob/main/onnr-do
 ## Landing Pages 
 | Month | Top Landing Pages | Sessions | 
 | :----- | :---------------- | :-------- |
-| November 2022| [Homepage](https://www.onrr.gov/) <br> [404](https://www.onrr.gov/404) <br> [homepage Index](https://www.onrr.gov/index.htm)|16,583<br>2,905<br>1,261|
+| November 2022| [Homepage](https://www.onrr.gov/) <br> [404](https://www.onrr.gov/404) <br> [Homepage Index](https://www.onrr.gov/index.htm)|16,583<br>2,905<br>1,261|
 | October 2022| [Homepage](https://www.onrr.gov/) <br> [Beta Site](https://www.beta.onrr.gov) <br> [NYMEX](https://www.onrr.gov/valuation/nymex.htm)|25,846<br>7,300<br>2,993|
 | **FY 2022 Totals**| [Homepage](https://www.onrr.gov/)<br> [News Releases](https://www.onrr.gov/about/newsreleases.htm)<br> [NYMEX](https://www.onrr.gov/valuation/nymex.htm)<br>  |125,153<br>21,002<br>14,970|
 | September 2022| [Homepage](https://www.onrr.gov/) <br> [News Releases](https://www.onrr.gov/about/newsreleases.htm) <br> Not Set  |10,976<br>1,786<br>1,324|
@@ -142,6 +142,7 @@ Percentages are percentages of total sessions.  Browsers used by 10% or more of 
 
 | Month | Desktop Browsers | Mobile Browsers | Tablet Browsers |
 | :---- | :--------------- | :-------------- | :-------------- | 
+| Nov 2022 |**Chrome (67.64%)** <br> **Edge (23.05%)** <br> Internet Explorer (1.92%) <br> Firefox (1.45%) <br> Mozilla Compatible Agent (1.42%) <br> Safari (1.35%) | Safari (1.35%) <br> Chrome (1.03%)  |  |
 | Oct 2022 |**Chrome (91.03%)**<br> Edge (5.51%) <br> Internet Explorer (1.97%) <br> |   |  |
 | **FY 2022 Totals** |**Chrome (49.64%)** <br> **Edge (24.74%)** <br> **Internet Explorer (14.96%)** <br>Firefox (1.76%) | Safari (2.43%) <br> Chrome (1.50%)   | Internet Explorer (2.97%) |
 | Sep 2022 |**Chrome (51.57%)**<br>**Edge (34.04%)** <br> Internet Explorer (5.98%) <br>Firefox (1.68%) <br>Safari (1.13%)| Safari (2.41%) <br>Chrome (1.78%)  |  |
