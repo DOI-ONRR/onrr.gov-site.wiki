@@ -69,15 +69,15 @@
     * Action: Fix at least 2 accessibility issues identified in the previous fiscal year.
 # Content and workflow process 
 1. Efficient, documented, replicable processes to update and maintain content on the website. (Business/technical)
-  a. Amount of ODDD time used to update content and perform routine maintenance on site
-   i.Number of issues closed related to bugs vs. maintenance/data updates vs. enhancements?
+* Amount of ODDD time used to update content and perform routine maintenance on site
+   * Number of issues closed related to bugs vs. maintenance/data updates vs. enhancements?
    * Action: Track velocity categorization on spreadsheet
-  b. Improve quality of GitHub requests 
+* Improve quality of GitHub requests 
    * Action: automated a checklist in GitHub when opening a new issue
    * Action: communicate and educate ONRR with the GitHub process
-  c. Ability for more than all members of the ODDD team and content owners to make data updates (with ONRR furnished equipment)
+* Ability for more than all members of the ODDD team and content owners to make data updates (with ONRR furnished equipment)
    * Action: Implement VPN sign in for Directus
-  d. Consistent workflow process for content update and requestor reviews.
+* Consistent workflow process for content update and requestor reviews.
    * Action: Document and implement a process
 
 2. Vulnerability Disclosure Policy
