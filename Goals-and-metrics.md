@@ -84,7 +84,7 @@
   * Action: Add ONRR VDP page to onrr.gov.
   * Action: Monitor Bugcrowd and respond to vulnerability submissions within 3 business days.
 
-# Outreach:
+# Outreach
 1. Promote the website and encourage collaboration.
   * Action: Create spreadsheet with SME contacts for each webpage.
   * Action: Contact SME’s to notify them of any issues identified in the annual content audit.
