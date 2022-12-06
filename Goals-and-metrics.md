@@ -54,7 +54,7 @@
 2. Users can find the information on the site that they are looking for. (User experience) 
 * Usability testing/User interviews 
     * Action: Track number of user interviews in each study
-    * Number of inquiries or emails to ONRR web email account 
+* Number of inquiries or emails to ONRR web email account 
     * Action: Track emails or reports
 3. Decisions based on analytics
     * Action: Track monthly analytics
