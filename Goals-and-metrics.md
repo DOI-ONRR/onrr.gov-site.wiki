@@ -48,25 +48,38 @@
 <tbody>
 </table>
 
-# User Experience/Customer Service 
+# User experience/customer service 
 1. Users come to the site when looking for information related to reporting and what ONRR does. 
 * Action: Track number of ONRR.gov users  
 2. Users can find the information on the site that they are looking for. (User experience) 
 * Usability testing/User interviews 
     * Action: Track number of user interviews in each study
-* Number of confused emails to ONRR web email account or other ONRR teams (Royalty, Communications, etc.) 
+    * Number of inquiries or emails to ONRR web email account 
     * Action: Track emails or reports
-* Reduced use of search for things that can be easily found on the website 
-    * Action: Track search term usage 
-3. Users can understand the information presented on site (comprehension) 
-* Target reading grade level - 10   
-    * Action: Write site content to level 10 or lower 
-# Content
-4. Content that is accurate and not stale 
-* Action: Reduced number of open issues for inaccurate content 
-* Action: Reduced number of linked and unlinked documents 
-5. Reduced section 508 (accessibility) errors (Technical/User experience) 
-* Action: Reduce number of 508 compliance errors on site and in ONRR owned linked documents 
+3. Decisions based on analytics
+    * Action: Track monthly analytics
+    * Action: Track search.gov
+# Accessibility 
+1. Automated accessibility checks
+    * Action: Test webpages with Lighthouse and document any identified issues.
+    * Action: Run accessibility test on all documents requested to be updated and document any identified issues.
+2. Manual accessibility checks
+    * Action: Test webpages with a screen reader.
+3. Test with screen reader users
+    * Action: Fix at least 2 accessibility issues identified in the previous fiscal year.
+# Content and workflow process 
+1. Efficient, documented, replicable processes to update and maintain content on the website. (Business/technical)
+  a. Amount of ODDD time used to update content and perform routine maintenance on site
+i.	Number of issues closed related to bugs vs. maintenance/data updates vs. enhancements?
+1.	Action: Track velocity categorization on spreadsheet
+b.	Improve quality of GitHub requests 
+i.	Action: automated a checklist in GitHub when opening a new issue
+ii.	Action: communicate and educate ONRR with the GitHub process
+c.	Ability for more than all members of the ODDD team and content owners to make data updates (with ONRR furnished equipment)
+i.	Action: Implement VPN sign in for Directus
+d.	Consistent workflow process for content update and requestor reviews.
+i.	Action: Document and implement a process
+
 
 # Timely/Efficient Business and Technical Processes 
 6. Efficient, documented, replicable processes to update and maintain content on the website. (Business/technical) 
