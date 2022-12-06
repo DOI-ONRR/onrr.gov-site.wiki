@@ -70,31 +70,29 @@
 # Content and workflow process 
 1. Efficient, documented, replicable processes to update and maintain content on the website. (Business/technical)
   a. Amount of ODDD time used to update content and perform routine maintenance on site
-i.	Number of issues closed related to bugs vs. maintenance/data updates vs. enhancements?
-1.	Action: Track velocity categorization on spreadsheet
-b.	Improve quality of GitHub requests 
-i.	Action: automated a checklist in GitHub when opening a new issue
-ii.	Action: communicate and educate ONRR with the GitHub process
-c.	Ability for more than all members of the ODDD team and content owners to make data updates (with ONRR furnished equipment)
-i.	Action: Implement VPN sign in for Directus
-d.	Consistent workflow process for content update and requestor reviews.
-i.	Action: Document and implement a process
+   i.Number of issues closed related to bugs vs. maintenance/data updates vs. enhancements?
+   * Action: Track velocity categorization on spreadsheet
+  b. Improve quality of GitHub requests 
+   * Action: automated a checklist in GitHub when opening a new issue
+   * Action: communicate and educate ONRR with the GitHub process
+  c. Ability for more than all members of the ODDD team and content owners to make data updates (with ONRR furnished equipment)
+   * Action: Implement VPN sign in for Directus
+  d. Consistent workflow process for content update and requestor reviews.
+   * Action: Document and implement a process
+
+2. Vulnerability Disclosure Policy
+  * Action: Add ONRR VDP page to onrr.gov.
+  * Action: Monitor Bugcrowd and respond to vulnerability submissions within 3 business days.
+
+# Outreach:
+1. Promote the website and encourage collaboration.
+  * Action: Create spreadsheet with SME contacts for each webpage.
+  * Action: Contact SME’s to notify them of any issues identified in the annual content audit.
+  * Action: Hold 1 session annually internally to demonstrate GitHub request submission.
+  * Action: Publish at least 1 blog post related to onrr.gov to share knowledge.
+  * Action: Submit at least 2 proposals to present at conferences or forums. 
 
 
-# Timely/Efficient Business and Technical Processes 
-6. Efficient, documented, replicable processes to update and maintain content on the website. (Business/technical) 
-* Amount of Data Display time used to update content and perform routine maintenance on site 
-    * Number of issues closed related to bugs vs. maintenance/data updates vs. enhancements? 
-        * Action: Track velocity categorization on spreadsheet 
-    * Amount of time it takes to update content after received from the content owner 
-        * Action: Track amount of time it takes to make updates 
-* Number of updates that are made on schedule--timeline from when request is submitted to when content is updated on website 
-    * Action: Track amount of time it takes to make updates 
-* Ability for more than all members of the Data Display team and content owners to make data updates (with ONRR furnished equipment) 
-    * Action: Implement a content management system 
-* Consistent documented process for content update reviews. 
-    * Action: Document and implement a process 
-* Load time (Technical/User experience) 
-    * Action: Track the time it takes to load the site 
+
 
  
