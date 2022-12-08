@@ -357,21 +357,21 @@ To add button links:
 4. Click on the “inline link” option
 5. Once in the inline link editor, click box next to "Button:" and add the desired link into the text box
 
-![Image of the inline like editor, with the box next to button checked and a url in the text box](https://github.com/ONRR/research/tree/main/assets/img/CMS%20User%20Guide/button_1.PNG)
+![Image of the inline like editor, with the box next to button checked and a url in the text box](https://github.com/ONRR/research/blob/main/assets/img/CMS%20User%20Guide/button_1.PNG)
 
 6. After you add the desired link in the text box, click the "Create External Link" button. A grey button preview will now appear at the top of the inline link editor. 
 7. Then, click "Add" to add the button to the page and save your work in the inline link editor
 
-![Image of the inline like editor, with the button preview](https://github.com/ONRR/research/tree/main/assets/img/CMS%20User%20Guide/button_2.PNG)
+![Image of the inline like editor, with the button preview](https://github.com/ONRR/research/blob/main/assets/img/CMS%20User%20Guide/button_2.PNG)
 
 8. After adding the button, you will see the grey button in your page block.
 
-![Image of the page block showing the grey button](https://github.com/ONRR/research/tree/main/assets/img/CMS%20User%20Guide/button_3.PNG)
+![Image of the page block showing the grey button](https://github.com/ONRR/research/blob/main/assets/img/CMS%20User%20Guide/button_3.PNG)
 
 9. Save your work. Remember to click all “Check Mark” buttons at the top right of each page to save your work!
 10. In preview, dev, and the live site, the button will with the correct design formatting (blue button with white type).
 
-![Image of the live site showing a functional button](https://github.com/ONRR/research/tree/main/assets/img/CMS%20User%20Guide/button_4.PNG)
+![Image of the live site showing a functional button](https://github.com/ONRR/research/blob/main/assets/img/CMS%20User%20Guide/button_5.PNG)
 
 # Adding documents and proper tagging
 
