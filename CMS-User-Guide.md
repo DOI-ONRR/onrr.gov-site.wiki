@@ -13,6 +13,7 @@ The [Content Management System](https://dev-onrr-cms.app.cloud.gov/admin/content
   * [Creating tables](#Creating-tables)
   * [Adding external links](#Adding-external-links)
   * [Adding internal links](#Adding-internal-links)
+  * [Adding button links](#Adding-button-links)
   * [Adding documents and proper tagging](#Adding-documents-and-proper-tagging)
   * [Linking to PDFs and other documents](#Linking-to-PDFs-and-other-documents)
   * [Updating pricing collections](#Updating-pricing-collections)
@@ -346,6 +347,8 @@ To add internal links:
 ![Image of the text, now with a hyperlink](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/intlink_3.png)
 
 7. That’s it! Remember to click all “Check Mark” buttons at the top right of each page to save your work!
+
+# Adding button links
 
 # Adding documents and proper tagging
 
