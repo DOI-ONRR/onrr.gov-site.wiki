@@ -353,7 +353,7 @@ To add internal links:
 To add button links:
 1. Navigate to the page and page block where you want to add your button link
 2. Within the block content section, highlight the text that you want to associate with the button link
-3. Right-click on the highlighted text and an options menu will appear
+3. With the text highlighted, an options menu will appear
 4. Click on the “inline link” option
 5. Once in the inline link editor, click box next to "Button:" and add the desired link into the text box
 
