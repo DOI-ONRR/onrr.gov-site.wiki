@@ -44,7 +44,7 @@ cf service-key my-service-account my-service-key
 
 The last command will return the service account username/password pair. These steps can be used at any time to update/rotate credentials for service accounts.
 
-# Service account passwords
+# Hasura password access
 
 The username and password for Hasura instances are stored in environment variables vi cf cli. To retrieve the Hasura credentials for the hasura-sandbox app, for example, take the following steps:
 
