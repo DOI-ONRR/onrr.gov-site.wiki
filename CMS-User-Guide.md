@@ -377,9 +377,11 @@ To add button links:
 # Adding documents and proper tagging
 
 To add PDFs, Microsoft, text, and other documents:
-1. Navigate to the page where you want the document posted
-2. Within the page, scroll down to the “File Name” section
-3. Click the “Upload File” button:
+1. Use the file folder icon in the far left navigation to open the file library
+2. Select the proper folder for your file: documents, images, or a subfolder within those
+3. Use the purple + on the upper right to add a new file:
+
+
 
 ![Image of the File Name section of a page, with the Upload File button highlighted](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/docs_1.png)
 
