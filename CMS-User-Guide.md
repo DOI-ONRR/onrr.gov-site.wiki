@@ -383,7 +383,8 @@ To add PDFs, Microsoft, text, and other documents:
 
 
 
-![Image of the File Name section of a page, with the Upload File button highlighted](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/docs_1.png)
+![Screenshot of Documents section, with add new file button highlighted](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/docs_02.png)
+
 
 4. This will open a new window where you can drag and drop the document from your computer into the upload window, then click the “Done” button:
 
