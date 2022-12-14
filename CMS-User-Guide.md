@@ -383,26 +383,20 @@ To add PDFs, Microsoft, text, and other documents:
 
 
 
-![Screenshot of Documents section, with add new file button highlighted](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/docs_02.png)
+![Screenshot of Documents section, with add new file button highlighted](https://github.com/ONRR/research/blob/main/assets/img/CMS%20User%20Guide/docs_02.png)
 
 
-4. This will open a new window where you can drag and drop the document from your computer into the upload window, then click the “Done” button:
+4. In the box that opens, either drag and drop or browse for your file.
+5. On the next page, a title will have been automatically created based off the file name. If applicable, adjust the title as needed for the file naming convention of your project
 
-![Image of the Upload File window](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/docs_2.png)
+![Image of the File window, with Title and Tags input fields highlighted](https://github.com/ONRR/research/blob/main/assets/img/CMS%20User%20Guide/docs_04.png)
 
-5. The file will now appear under the “File Name” section of the page
-6. Click on the document, and a Page File window will appear for you to edit the file’s metadata
-    - Update the Title to be clear and concise
-    - Add Tags to help describe the document location with the website page hierarchy and general content
-        - For example, documents associated with the Indian Payor Handbook have tags consisting of “Handbook” Indian Payor Handbook” “IPH”
-        - While not all tags have spaces in between works, we are now implementing spacing going forward
-
-![Image of the Page File window, with Title and Tags input fields highlighted](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/docs_3.png)
 
 7. Remember to click all “Check Mark” buttons at the top right of each page to save your work!
 8. Your document is now uploaded properly
-9. You can search for and edit documents within the “pdfs” File Library
-    - Documents need to be initially added to a page, but then editing and updating can occur within the File Library
+9. You can search for and edit documents within the File Library
+    - When you use the "Replace File" function, the file being replaced will be removed from the CMS and the new file will be live on the website right away. 
+  
 
 ![Image of the pdfs File Library](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/docs_4.png)
 
