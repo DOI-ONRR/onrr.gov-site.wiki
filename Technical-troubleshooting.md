@@ -32,4 +32,16 @@ the following commands:
 
 # Passwords
 
+# Updating CMS
+
+Follow the instructions below in Circle Ci to trigger the CMS to update, this will need to be done with a new plugin or feature is added to the CMS. 
+
+1. In CircleCIi, select the dev branch and click on trigger pipeline
+2. Click add parameters
+3. Select "boolean" for Parameter Type, in the "Name" write the command "run_cms_updates", for value select "True"
+
+![image](https://user-images.githubusercontent.com/40175688/207657547-bac07076-df63-4725-ab80-20b6ae08a309.png)
+![image](https://user-images.githubusercontent.com/40175688/207657581-73c02ed3-5fca-40ec-a1fa-d98c59010fa7.png)
+
+
 
