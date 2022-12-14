@@ -4,9 +4,8 @@ This page is for documenting technical solutions or tips to technical issues rel
 
 # Table of Contents
   * [Restaging application updates](#Restaging-application-updates)
-  * [Passwords](#Passwords)
-    * [Hasura password access](#Hasura)
-    * [Cloud gov service account](#Service-account)
+  * [Service account passwords](#Service-account-passwords)
+  * [Hasura password access](#Hasura-password)
   * [Updating CMS](#Updating-CMS)
 
 # Restaging application updates 
@@ -30,7 +29,20 @@ the following commands:
 
   cf target -o doi-onrr -s dev ; cf restage --strategy rolling preview-onrr-frontend
 
-# Passwords
+# Service account passwords
+
+The service account service creates unique cloud.gov credentials for each service key. Service account passwords expire every 90 days. If you see an error like:
+
+Error Code: 403
+Raw Response: {"error":"access_denied","error_description":"Your current password has expired. Please reset your password."}
+
+Then you’ll need to delete the existing service key, recreate it, and update the username/password in your deployment scripts. For example:
+
+cf delete-service-key my-service-account my-service-key
+cf create-service-key my-service-account my-service-key
+cf service-key my-service-account my-service-key
+
+The last command will return the service account username/password pair. These steps can be used at any time to update/rotate credentials for service accounts.
 
 # Updating CMS
 
