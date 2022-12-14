@@ -8,7 +8,7 @@
 
 #### Development
 * [Technical overview](Technical-overview)
-* [Technical troubleshooting](Technical-troubleshooting)
+* [Technical solutions](Technical-solutions)
 
 #### Using GitHub
 * [Getting started with GitHub](Using-github)
