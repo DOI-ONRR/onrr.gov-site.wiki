@@ -1,12 +1,13 @@
 # Introduction
 
-This page is for documenting technical solutions or tips to technical issues related to cloud.gov, databases, CMS, etc. 
+This page is for documenting technical solutions or tips to technical issues related to cloud.gov, databases, CircleCI, CMS, etc. 
 
 # Table of Contents
   * [Restaging application updates](#Restaging-application-updates)
   * [Service account passwords](#Service-account-passwords)
   * [Hasura password access](#Hasura-password)
   * [Updating CMS](#Updating-CMS)
+  * [CircleCi pipeline faliures](#CircleCi-pipeline-faliures)
 
 # Restaging application updates 
 
@@ -64,4 +65,5 @@ Follow the instructions below in Circle Ci to trigger the CMS to update, this wi
 ![image](https://user-images.githubusercontent.com/40175688/207657581-73c02ed3-5fca-40ec-a1fa-d98c59010fa7.png)
 
 
-
+# Circleci Pipeline Failures
+It can be very helpful and may be necessary to ssh to the circleci instance where a build pipeline failure occurs. Follow the guidance provided by circleci [here](https://circleci.com/docs/ssh-access-jobs/) and GitHub [here](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account) to learn how to debug pipeline issues over ssh.
