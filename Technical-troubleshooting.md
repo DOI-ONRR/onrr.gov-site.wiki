@@ -44,6 +44,14 @@ cf service-key my-service-account my-service-key
 
 The last command will return the service account username/password pair. These steps can be used at any time to update/rotate credentials for service accounts.
 
+# Service account passwords
+
+The username and password for Hasura instances are stored in environment variables vi cf cli. To retrieve the Hasura credentials for the hasura-sandbox app, for example, take the following steps:
+
+1. Target the dev space: `cf target -s dev`
+2. Display environment variables: `cf env hasura-sandbox`
+3. See `HASURA_GRAPHQL_ADMIN_SECRET` under the User-provided section of the output.
+
 # Updating CMS
 
 Follow the instructions below in Circle Ci to trigger the CMS to update, this will need to be done with a new plugin or feature is added to the CMS. 
