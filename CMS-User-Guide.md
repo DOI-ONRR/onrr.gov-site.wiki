@@ -383,7 +383,7 @@ To add button links:
 
 To add PDFs, Microsoft, text, and other documents:
 1. Use the file folder icon in the far left navigation to open the file library
-2. Select the proper folder for your file: documents, images, or a subfolder within those
+2. Select the correct folder for your file: documents, collections, or a subfolder within those
 3. Use the purple + on the upper right to add a new file:
 
 
@@ -391,7 +391,7 @@ To add PDFs, Microsoft, text, and other documents:
 ![Screenshot of Documents section, with add new file button highlighted](https://github.com/ONRR/research/blob/main/assets/img/CMS%20User%20Guide/docs_02.png)
 
 
-4. In the box that opens, either drag and drop or browse for your file.
+4. In the box that opens, either drag and drop or browse for your file
 5. On the next page, a title will have been automatically created based off the file name. If applicable, adjust the title as needed for the file naming convention of your project
 
 ![Image of the File window, with Title and Tags input fields highlighted](https://github.com/ONRR/research/blob/main/assets/img/CMS%20User%20Guide/docs_04.png)
@@ -403,7 +403,7 @@ To add PDFs, Microsoft, text, and other documents:
     - When you use the "Replace File" function, the file being replaced will be removed from the CMS and the new file will be live on the website right away. 
   
 
-![Image of the pdfs File Library](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/docs_4.png)
+
 
 # Linking to PDFs and other documents
 
