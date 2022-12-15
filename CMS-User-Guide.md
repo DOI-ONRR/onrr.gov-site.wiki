@@ -113,13 +113,18 @@ To create expansion panels within a page:
     - Set the status to published
     - Create a tab block label 
 7. Still within the “Creating Item in Expansion Panel” window, you will first need to create an “Expansion Panel Block Label” for each accordion you want to have.
+    - Create a unique name for the block label. This name will display on the webpage
     - The labels will appear in orange within the Expansion Panel Blocks
 
 ![Image of a completed expansion panel block showing the orange expansion panel labels with card and content blocks beneath](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/acc_2.png)
 
-8. Add content you want within a given accordion below the appropriate orange Expansion Panel Label   
-9. Remember to click all “Check Mark” buttons at the top right of each page to save your work!
-10. Great examples of accordions can be found in the following CMS pages:
+8. Add content you want within a given accordion below the appropriate orange Expansion Panel Label
+9. If the accordion needs to default to open, return to the Expansion Panel. In the Open by Default Field, click on Select an Item. From the Select Item list that opens, find and select the unique Expansion Panel Block Label you just created. Hit the check button in the upper right
+
+![Screenshot of select item window with the select and check button highlighted](https://github.com/ONRR/research/blob/main/assets/img/CMS%20User%20Guide/accordions_01.png)
+
+10. Remember to click all “Check Mark” buttons at the top right of each page to save your work!
+11. Great examples of accordions can be found in the following CMS pages:
     - The Unbundling tab of Valuation and Pricing, for a single accordion used as a warning
         - https://dev-onrr-cms.app.cloud.gov/admin/content/pages/50
     - The Indian Payor Handbook Chapters 2 and 3, for complex accordions within 2nd level tabs
