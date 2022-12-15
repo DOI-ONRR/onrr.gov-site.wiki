@@ -112,7 +112,7 @@ To create expansion panels within a page:
 6. This will open a “Creating Item in Expansion Panel” window
     - Set the status to published
     - Create a tab block label 
-7. Still within the “Creating Item in Expansion Panel” window, you will first need to create an “Expansion Panel Block Label” for each accordion you want to have.
+7. Still within the “Creating Item in Expansion Panel” window, you will first need to create an “Expansion Panel Block Label” for each accordion you want to have
     - Create a unique name for the block label. This name will display on the webpage
     - The labels will appear in orange within the Expansion Panel Blocks
 
@@ -392,7 +392,10 @@ To add PDFs, Microsoft, text, and other documents:
 
 
 4. In the box that opens, either drag and drop or browse for your file
-5. On the next page, a title will have been automatically created based off the file name. If applicable, adjust the title as needed for the file naming convention of your project
+5. On the next page, enter a title and tags for the document
+    - Title – give the file a clear and unique title
+    - Tags – Always include tags for the hierarchy of the file location plus any helpful descriptions
+    
 
 ![Image of the File window, with Title and Tags input fields highlighted](https://github.com/ONRR/research/blob/main/assets/img/CMS%20User%20Guide/docs_04.png)
 
