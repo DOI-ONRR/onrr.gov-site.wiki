@@ -18,17 +18,17 @@ A rolling restage operation is the quickest way to upgrade without incurring dow
 You can restage your applications by opening the command line and entering
 the following commands:
 
-  cf target -o doi-onrr -s dev ; cf restage --strategy rolling dev-nrrd
+  `cf target -o doi-onrr -s dev ; cf restage --strategy rolling dev-nrrd`
 
-  cf target -o doi-onrr -s dev ; cf restage --strategy rolling dev-blog-nrrd
+  `cf target -o doi-onrr -s dev ; cf restage --strategy rolling dev-blog-nrrd`
 
-  cf target -o doi-onrr -s dev ; cf restage --strategy rolling preview-data
+  `cf target -o doi-onrr -s dev ; cf restage --strategy rolling preview-data`
 
-  cf target -o doi-onrr -s dev ; cf restage --strategy rolling dev-onrr-frontend
+  `cf target -o doi-onrr -s dev ; cf restage --strategy rolling dev-onrr-frontend`
 
-  cf target -o doi-onrr -s dev ; cf restage --strategy rolling dev-onrr-cms
+  `cf target -o doi-onrr -s dev ; cf restage --strategy rolling dev-onrr-cms`
 
-  cf target -o doi-onrr -s dev ; cf restage --strategy rolling preview-onrr-frontend
+  `cf target -o doi-onrr -s dev ; cf restage --strategy rolling preview-onrr-frontend`
 
 # Service account passwords
 
@@ -39,9 +39,11 @@ Raw Response: {"error":"access_denied","error_description":"Your current passwor
 
 Then you’ll need to delete the existing service key, recreate it, and update the username/password in your deployment scripts. For example:
 
-cf delete-service-key my-service-account my-service-key
-cf create-service-key my-service-account my-service-key
-cf service-key my-service-account my-service-key
+`cf delete-service-key my-service-account my-service-key`
+
+`cf create-service-key my-service-account my-service-key`
+
+`cf service-key my-service-account my-service-key`
 
 The last command will return the service account username/password pair. These steps can be used at any time to update/rotate credentials for service accounts.
 
