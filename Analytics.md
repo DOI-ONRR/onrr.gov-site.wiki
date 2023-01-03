@@ -53,6 +53,7 @@ Oct 2021|[Oct 2021 Dashboard](https://github.com/ONRR/research/blob/main/onnr-do
 ## Landing Pages 
 | Month | Top Landing Pages | Sessions | 
 | :----- | :---------------- | :-------- |
+| December 2022| [Homepage](https://www.onrr.gov/) <br> not set <br> [Valuation](https://www.onrr.gov/references/valuation)|11,371<br>4,062<br>1,057|
 | November 2022| [Homepage](https://www.onrr.gov/) <br> [404](https://www.onrr.gov/404) <br> [Homepage Index](https://www.onrr.gov/index.htm)|16,583<br>2,905<br>1,261|
 | October 2022| [Homepage](https://www.onrr.gov/) <br> [Beta Site](https://www.beta.onrr.gov) <br> [NYMEX](https://www.onrr.gov/valuation/nymex.htm)|25,846<br>7,300<br>2,993|
 | **FY 2022 Totals**| [Homepage](https://www.onrr.gov/)<br> [News Releases](https://www.onrr.gov/about/newsreleases.htm)<br> [NYMEX](https://www.onrr.gov/valuation/nymex.htm)<br>  |125,153<br>21,002<br>14,970|
@@ -75,6 +76,7 @@ Oct 2021|[Oct 2021 Dashboard](https://github.com/ONRR/research/blob/main/onnr-do
 ## Most Viewed Pages 
 | Month | Top Pages | Pageviews| 
 | :----- | :---------------- | :-------- | 
+| December 2022| [Homepage](https://www.onrr.gov/) <br> [Valuation](https://www.onrr.gov/references/valuation) <br> [Revenue](https://www.onrr.gov/reporting/revenue)  <br> |15,492<br>5,522<br>3,129|
 | November 2022| [Homepage](https://www.onrr.gov/) <br> [404](https://www.onrr.gov/404) <br> [Valuation](https://www.onrr.gov/references/valuation)  <br> |15,428<br>2,494<br>1,967|
 | October 2022| [Homepage](https://www.onrr.gov/) <br> [Beta Site](https://www.beta.onrr.gov) <br> [Homepage Index](https://www.onrr.gov/index.htm)  <br> |23,977<br>6,018<br>5,163|
 | **FY 2022 Totals**|[Homepage](https://www.onrr.gov/) <br> [Royalty Reporting](https://www.onrr.gov/reportpay/royalty-reporting.htm) <br>[News Releases](https://www.onrr.gov/about/newsreleases.htm) |148,655<br>22,942<br>21,525|
@@ -98,6 +100,7 @@ Oct 2021|[Oct 2021 Dashboard](https://github.com/ONRR/research/blob/main/onnr-do
 ## Referrers
 | Month | Referrer | Sessions | 
 | :----- | :---------------- | :-------- |
+| Dec 2022 |Direct<br>Google<br>Bing|8,684<br>3,397<br>2,458|
 | Nov 2022 |Direct<br>Google<br>Bing|11,871<br>3,777<br>2,520|
 | Oct 2022 |Direct<br>Google<br>Bing|29,439<br>3,961<br>2,900|
 | **FY 2022 Totals** |Direct<br>Google<br>Bing|125,603<br>51,062<br>33,395|
@@ -121,8 +124,9 @@ Oct 2021|[Oct 2021 Dashboard](https://github.com/ONRR/research/blob/main/onnr-do
 Percentage of users.
 | Month | Desktop | Tablet | Mobile | 
 | :----- | :------- | :------ | :------ |
-| Nov 2022| 93.96% | 5.59% | 0.45% |
-| Oct 2022| 97.84% | 1.81% | 0.35% |
+| Dec 2022| 92.89% | 0.36% | 6.75% |
+| Nov 2022| 93.96% | 0.45% | 5.59% |
+| Oct 2022| 97.84% | 0.35% | 1.81% |
 | **FY 2022 Totals**| 90.45% | 2.41% | 7.14% |  
 | Sep 2022| 93.87% | 0.98% | 5.14% |
 | Aug 2022| 93.18% | 1.19% | 5.63% |
@@ -145,6 +149,7 @@ Percentages are percentages of total sessions.  Browsers used by 10% or more of 
 
 | Month | Desktop Browsers | Mobile Browsers | Tablet Browsers |
 | :---- | :--------------- | :-------------- | :-------------- | 
+| Dec 2022 |**Chrome (39.12%)** <br> **Edge (34.46%)** <br> **not set (19.19%)** <br> Safari (2.03%) <br> Firefox (1.62%) | Safari (1.62%) <br> Chrome (1.41%)  |  |
 | Nov 2022 |**Chrome (67.64%)** <br> **Edge (23.05%)** <br> Internet Explorer (1.92%) <br> Firefox (1.45%) <br> Mozilla Compatible Agent (1.42%) <br> Safari (1.35%) | Safari (1.35%) <br> Chrome (1.03%)  |  |
 | Oct 2022 |**Chrome (91.03%)**<br> Edge (5.51%) <br> Internet Explorer (1.97%) <br> |   |  |
 | **FY 2022 Totals** |**Chrome (49.64%)** <br> **Edge (24.74%)** <br> **Internet Explorer (14.96%)** <br>Firefox (1.76%) | Safari (2.43%) <br> Chrome (1.50%)   | Internet Explorer (2.97%) |
