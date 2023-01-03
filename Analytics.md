@@ -195,7 +195,8 @@ Percentages are percentages of total sessions.  Browsers used by 10% or more of 
 ## Outbound Links
 | Month | Top Links | Count | 
 | :----- | :--------------------- | :--------- | 
-| Dec 2022|[eCommerce](https://onrrreporting.onrr.gov)<br>[WebCenter Portal](https://portal.onrr.gov)<br>[emarf](https://emarf.onrr.gov) |959<br>396<br>30693mmerce](https://onrrreporting.onrr.gov)<br>[WebCenter Portal](https://portal.onrr.gov)<br>[NRRD Portal](https://revenuedata.doi.gov) |3,893<br>3,168<br>306|
+| Dec 2022|[eCommerce](https://onrrreporting.onrr.gov)<br>[WebCenter Portal](https://portal.onrr.gov)<br>[emarf](https://emarf.onrr.gov) |959<br>396<br>93|
+| Nov 2022|[eCommerce](https://onrrreporting.onrr.gov)<br>[WebCenter Portal](https://portal.onrr.gov)<br>[NRRD Portal](https://revenuedata.doi.gov) |3,893<br>3,168<br>306|
 | Oct 2022|[eCommerce](https://onrrreporting.onrr.gov)<br>[WebCenter Portal](https://portal.onrr.gov)<br>[NRRD Portal](https://revenuedata.doi.gov) |6,901<br>4,997<br>1,433|
 | **FY 2022 Totals**|[eCommerce](https://onrrreporting.onrr.gov)<br>[Data Warehouse Portal](https://portal.onrr.gov)<br>[NRRD Portal](https://revenuedata.doi.gov) |81,614<br>50,045<br>4,397|
 | Sep 2022|[eCommerce](https://onrrreporting.onrr.gov)<br>[WebCenter Portal](https://portal.onrr.gov)<br>[Beta Site](https://beta.onrr.gov) |6,801<br>4,850<br>427|
