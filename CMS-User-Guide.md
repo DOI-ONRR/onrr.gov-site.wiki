@@ -468,6 +468,8 @@ For documents that need to be replaced with an updated version of the same docum
 5. Make sure the title stays the same (sometimes an update can change the title)
 6. Add notes about your update in the Description box.
 
+NOTE: You can update images in this exact same way.
+
 ![Image of the replace file function within the Documents folder of the CMS](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/DocUpdate_1.PNG)
 
 ## Archiving documents
