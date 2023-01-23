@@ -16,6 +16,7 @@ The [Content Management System](https://dev-onrr-cms.app.cloud.gov/admin/content
   * [Adding button links](#Adding-button-links)
   * [Adding documents and proper tagging](#Adding-documents-and-proper-tagging)
   * [Linking to PDFs and other documents](#Linking-to-PDFs-and-other-documents)
+  * [Updating and archiving documents](#Updating-and-archiving-documents)
   * [Updating pricing collections](#Updating-pricing-collections)
       * [Indian Gas Major Portion Pricing](#Indian-Gas-Major-Portion-Pricing)
       * [Indian Gas Index Zone Pricing](#Indian-Gas-Index-Zone-Pricing)
@@ -452,6 +453,10 @@ Now that your document is properly uploaded and tagged, you are ready to link th
 
 15. Remember to click all “Check Mark” buttons at the top right of each page to save your work!
 16. Troubleshooting Note: If you see multiple “PDF” icons on the dev site, it means you added and improperly deleted the linked document multiple times. To fix this, you will have to delete the entire line of text (or list) and start over. It is a frustrating bug that will hopefully get fixed.
+
+# Updating and archiving documents
+
+info here
 
 # Updating pricing collections
 
