@@ -456,7 +456,34 @@ Now that your document is properly uploaded and tagged, you are ready to link th
 
 # Updating and archiving documents
 
-info here
+## Updating documents
+
+Many documents on onrr.gov are updated on a regularly basis. We have documents that are updated monthly, quarterly, and annually.
+
+For documents that need to be replaced with an updated version of the same document:
+1. Navigate to the "Documents" folder within the File Library of the CMS.
+2. Find the document you need to update by using the search.
+3. Click the purple "Replace File" button.
+4. Upload the updated file.
+5. Make sure the title stays the same (sometimes an update can change the title)
+6. Add notes about your update in the Description box.
+
+![Image of the replace file function within the Documents folder of the CMS](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/DocUpdate_1.PNG)
+
+## Archiving documents
+
+Sometimes we get SME requests to completely remove a document from the website
+
+To remove a document:
+1. Navigate to the "Documents" folder within the File Library of the CMS.
+2. Find the document you need to remove by using the search.
+3. Drag that document to the "Archive - Documents" folder that is nested within the "Documents" folder.
+4. Add a note within the Description box on why it's being archived.
+5. Remember to remove any instance of the document link within webpages.
+
+NOTE: You can archive images in this exact same way.
+
+![Image of the archive file function within the Documents folder of the CMS](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/DocUpdate_1.PNG)
 
 # Updating pricing collections
 
