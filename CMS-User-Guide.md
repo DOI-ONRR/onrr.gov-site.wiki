@@ -472,7 +472,7 @@ For documents that need to be replaced with an updated version of the same docum
 
 ## Archiving documents
 
-Sometimes we get SME requests to completely remove a document from the website
+Sometimes we get SME requests to completely remove a document from the website.
 
 To remove a document:
 1. Navigate to the "Documents" folder within the File Library of the CMS.
@@ -483,7 +483,7 @@ To remove a document:
 
 NOTE: You can archive images in this exact same way.
 
-![Image of the archive file function within the Documents folder of the CMS](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/DocUpdate_1.PNG)
+![Image of the archive file function within the Documents folder of the CMS](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/DocUpdate_2.PNG)
 
 # Updating pricing collections
 
