@@ -19,7 +19,7 @@ Our team follows [user-centered design and development practices](https://github
 
 ## Team
 
-We maintain a list of [current and past team members and contributors](https://github.com/ONRR/nrrd/blob/dev/humans.txt).
+We maintain a list of [current and past team members and contributors](https://github.com/ONRR/nrrd/blob/dev/humans.txt). To learn more about our team, please see the NRRD wiki's [joining our team webpage](https://github.com/ONRR/nrrd/wiki/Joining-the-Open-Data,-Design,-and-Development-(ODDD)-project-team).
 
 We work in two-week sprints. You can track what we’re working on now by visiting our [milestones](https://github.com/ONRR/onrr.gov-site/milestones).
 
