@@ -12,7 +12,7 @@ ONRR.gov is the main website for the Office of Natural Resources Revenue (ONRR) 
 
 We are transitioning onrr.gov from Dreamweaver on a Bureau of Safety and Environmental Enforcement (BSEE) server to a modern, ONRR-controlled framework. We are also incorporating [user-centered design](https://github.com/ONRR/nrrd/wiki/User-Centered-Design-Process), [508 compliance](https://github.com/ONRR/onrr.gov-site/wiki/Accessibility), and a [Content Management System (CMS)](https://github.com/ONRR/onrr.gov-site/wiki/CMS-user-guide) into the new site.
 
-To read a full history of ODDD's project background, please see the [NRRD wiki summary](https://github.com/ONRR/nrrd/wiki#project-background).
+To read a full history of ODDD's project background, please see the [NRRD wiki](https://github.com/ONRR/nrrd/wiki#project-background).
 
 
 ## Participating in User Research
