@@ -47,6 +47,10 @@ Then you’ll need to delete the existing service key, recreate it, and update t
 
 The last command will return the service account username/password pair. These steps can be used at any time to update/rotate credentials for service accounts.
 
+It is desirable to have a single service account with access to multiple spaces. After creating a service key in the `prod` space, allow the same service key to access `dev` with the following command:
+
+`cf set-space-role <service key username> doi-onrr dev SpaceDeveloper`
+
 # Hasura password access
 
 The username and password for Hasura instances are stored in environment variables vi cf cli. To retrieve the Hasura credentials for the hasura-sandbox app, for example, take the following steps:
