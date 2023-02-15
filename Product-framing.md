@@ -7,7 +7,7 @@ Native Americans and the public need to understand their revenues and ensure we 
 We communicate the role of the Office of Natural Resources Revenue. We deliver trusted and easy to use information and customer service. This enables companies who lease federal and Indian lands to accurately report production and pay revenue due.
 
 ## User types and scenarios
-![image](https://user-images.githubusercontent.com/39419003/181292219-32cf40ec-368a-48d8-a423-b208e1fefed1.png)
+![image](https://user-images.githubusercontent.com/39419003/219092580-125cd41e-d4fd-4d0b-9cb5-20b5e56c34f8.png)
 
 
 ### Industry Reporters (payor/operator, 3rd party reporters, record title holder)
@@ -27,7 +27,7 @@ We communicate the role of the Office of Natural Resources Revenue. We deliver t
 * An economist from the Market & Spatial Analytics team updates monthly NYMEX prices. 
 * An employee from the Indian Outreach office posts new outreach events to the website. 
 
-### Question / Answerers
+### Inquisitor
 #### Someone wanting to learn about ONRR, new or prospective employee, interest in events/trainings, needing system access, troubleshooting error or compliance/enforcement actions after filing. ONRR customer service rep providing answers or sending information, or a journalist.
 * An internal employee from the Reference and Reporting Management (RRM) Production Team would like to prepare and conduct training for first time reporters. They use onrr.gov as a resource to guide reporters with instruction and other information.
 * A royalty team member gets a question from an industry reporter about how to report. The royalty team member goes to onrr.gov to find the answer and sends the reporter a link to the information.
@@ -36,7 +36,7 @@ We communicate the role of the Office of Natural Resources Revenue. We deliver t
 * Journalist goes to onrr.gov to find out who is the contact for public relations to get a quote for an article. 
 
 ### ONRR’s Partners
-#### STRAC auditors, sister agencies, IIMO, Tribal leaders, etc. 
+#### STRAC auditors, sister agencies, IIMO & tribes, disbursement recipient, etc. 
 * An allottee wants to attend an event or learn about what ONRR does for them.
 * A tribal leader wants to find out who to call with a problem they're having with one of their lessees.
 
