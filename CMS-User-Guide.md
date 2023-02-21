@@ -222,8 +222,11 @@ To create cards within a page:
 3. Once your image is added to the Images File Library, click on the image and fill out the following information:
     - Title – give the image a clear title
     - Description – add the appropriate Alt Text for 508 Compliance here
-    - Tags – Always include tags for the hierarchy of the image location plus any helpful descriptions
-        - Example, for Kimbra Davis’s director picture, tags include “About ONRR” “Organization & Leadership” “Leadership” “Director Pic” “Kimbra Davis”
+    - Tags – Used to internally find/sort images or externally produce search results that leads users to their desired image via search engine indexing. When tagging images, always include tags for the breadcrumbs of the image location in addition to any helpful descriptions.
+        - Tags should include spaces between words.
+        - Tags should use capitalization related to the location titles or proper nouns and names.
+        - Tags should use ampersand (or "&") if it is used in a breadcrumb location title or proper noun or name. Otherwise, descriptive tags should spell "and".
+        - Tag example for Kimbra Davis’s director picture, tags include “About ONRR” “Organization & Leadership” “Leadership” “Director Pic” “Kimbra Davis”
 
 ![Example of the Image data needed to be filled out, as explained in Step 3 above](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/image_3.png)
 
@@ -395,7 +398,11 @@ To add PDFs, Microsoft, text, and other documents:
 4. In the box that opens, either drag and drop or browse for your file
 5. On the next page, enter a title and tags for the document
     - Title – give the file a clear and unique title
-    - Tags – Always include tags for the hierarchy of the file location plus any helpful descriptions
+    - Tags – Used to internally find/sort documents or externally produce search results that leads users to their desired document via search engine indexing. When tagging documents, always include tags for the breadcrumbs of the document location in addition to any helpful descriptions.
+        - Tags should include spaces between words.
+        - Tags should use capitalization related to the location titles or proper nouns and names.
+        - Tags should use ampersand (or "&") if it is used in a breadcrumb location title or proper noun or name. Otherwise, descriptive tags should spell "and".
+        - Tag example for Minerals Revenue Reporter Handbook pdf, tags include “Reporting” “Oil & Gas Revenue” “References” "prepare Report of Sales and Royalty Remittance"
     
 
 ![Image of the File window, with Title and Tags input fields highlighted](https://github.com/ONRR/research/blob/main/assets/img/CMS%20User%20Guide/docs_04.png)
