@@ -10,7 +10,7 @@ We communicate the role of the Office of Natural Resources Revenue. We deliver t
 ![image](https://user-images.githubusercontent.com/39419003/219092580-125cd41e-d4fd-4d0b-9cb5-20b5e56c34f8.png)
 
 
-### Industry Reporters (payor/operator, 3rd party reporters, record title holder)
+### Reporters (payor/operator, large company, mom & pop company, 3rd party reporters, record title holder)
 #### Logs on to systems, file reports, accesses old reports, submit payments, use reporting resources such as pricing info, handbooks, rules & regulations, reporter letters, reference lists & codes, etc
 * A new reporter comes to the site for the first time looking for how to get set up to start filing reports. They find a checklist of steps to take and the forms they need to fill out to gain system access. They also find a training class to sign up for and some videos to watch to get started.
 * The reporter has a OGOR report that is due next Friday and needs to file, so they go to onrr.gov to file the report. They have a question about the report, so they look for the contact information of the production representative at ONRR to call them.
@@ -22,7 +22,7 @@ We communicate the role of the Office of Natural Resources Revenue. We deliver t
 * The reporter has a P&R report that is due next Friday and needs to file, so they go to onrr.gov to file the report. They have a question about the report, so they look for the contact information of the royalty representative at ONRR to call them.
 * The reporter needs to enter adjustments to a past P&R. They log onto the ONRR ecommerce portal to make these changes. The reporter refers to the reporting handbook to review how to report correctly.
 
-### Technical SMEs
+### Subject Matter Expert
 #### Content owners of specific webpages and responsible for managing content, updating data, requesting document updates, Indian outreach events etc. 
 * An economist from the Market & Spatial Analytics team updates monthly NYMEX prices. 
 * An employee from the Indian Outreach office posts new outreach events to the website. 
@@ -34,6 +34,7 @@ We communicate the role of the Office of Natural Resources Revenue. We deliver t
 * A compliance representative notices an issue when conducting a review and notifies the reporter. Reporter contacts the rep and asks questions. Rep points the reporter to onrr.gov to information to answer the question.
 * Potential employee goes to onrr.gov to learn about the agency.
 * Journalist goes to onrr.gov to find out who is the contact for public relations to get a quote for an article. 
+* Crude oil marketer goes to onrr.gov to download NYMEX prices to price oil. 
 
 ### ONRR’s Partners
 #### STRAC auditors, sister agencies, IIMO & tribes, disbursement recipient, etc. 
