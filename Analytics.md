@@ -11,6 +11,7 @@ NOTE:
 
 **Month**|**Page Views**|**Sessions**|**Users**|
 :-----:|:-----:|:-----:|:-----:|
+Feb 2023|62,076|18,220|7,701|
 Jan 2023|56,970|18,919|7,355|
 Dec 2022|49,649|16,227|6,348|
 Nov 2022|55,825|20,817|10,085|
@@ -35,6 +36,7 @@ Oct 2021|29,494|16,506|7,972|||||||||
 ## Monthly Dashboard Report
 **Month**|**Report**|
 :-----:|:-----:|
+Feb 2023|[Feb 2023 Dashboard](https://github.com/ONRR/research/blob/main/onnr-dot-gov-research/analytics/FY23/onrr.gov_2023_02.pdf)|
 Jan 2023|[Jan 2023 Dashboard](https://github.com/ONRR/research/blob/main/onnr-dot-gov-research/analytics/FY23/onrr.gov_2023_01.pdf)|
 Dec 2022|[Dec 2022 Dashboard](https://github.com/ONRR/research/blob/main/onnr-dot-gov-research/analytics/FY23/onrr.gov_2022_12.pdf)|
 Nov 2022|[Nov 2022 Dashboard](https://github.com/ONRR/research/blob/main/onnr-dot-gov-research/analytics/FY23/onrr.gov_2022_11.pdf)|
@@ -55,6 +57,7 @@ Oct 2021|[Oct 2021 Dashboard](https://github.com/ONRR/research/blob/main/onnr-do
 ## Landing Pages 
 | Month | Top Landing Pages | Sessions | 
 | :----- | :---------------- | :-------- |
+| February 2023| not set <br> [Homepage](https://www.onrr.gov/) <br> [Valuation](https://www.onrr.gov/references/valuation)|37,909<br>12,278<br>1,480|
 | January 2023| not set <br> [Homepage](https://www.onrr.gov/) <br> [Valuation](https://www.onrr.gov/references/valuation)|17,205<br>12,915<br>1,440|
 | December 2022| [Homepage](https://www.onrr.gov/) <br> not set <br> [Valuation](https://www.onrr.gov/references/valuation)|11,371<br>4,062<br>1,057|
 | November 2022| [Homepage](https://www.onrr.gov/) <br> [404](https://www.onrr.gov/404) <br> [Homepage Index](https://www.onrr.gov/index.htm)|16,583<br>2,905<br>1,261|
@@ -79,6 +82,7 @@ Oct 2021|[Oct 2021 Dashboard](https://github.com/ONRR/research/blob/main/onnr-do
 ## Most Viewed Pages 
 | Month | Top Pages | Pageviews| 
 | :----- | :---------------- | :-------- | 
+| February 2023| [Homepage](https://www.onrr.gov/) <br> [Valuation](https://www.onrr.gov/references/valuation) <br> [Revenue](https://www.onrr.gov/reporting/revenue)  <br> |16,388<br>7,473<br>3,235|
 | January 2023| [Homepage](https://www.onrr.gov/) <br> [Valuation](https://www.onrr.gov/references/valuation) <br> [Revenue](https://www.onrr.gov/reporting/revenue)  <br> |17,520<br>6,996<br>3,308|
 | December 2022| [Homepage](https://www.onrr.gov/) <br> [Valuation](https://www.onrr.gov/references/valuation) <br> [Revenue](https://www.onrr.gov/reporting/revenue)  <br> |15,492<br>5,522<br>3,129|
 | November 2022| [Homepage](https://www.onrr.gov/) <br> [404](https://www.onrr.gov/404) <br> [Valuation](https://www.onrr.gov/references/valuation)  <br> |15,428<br>2,494<br>1,967|
@@ -104,6 +108,7 @@ Oct 2021|[Oct 2021 Dashboard](https://github.com/ONRR/research/blob/main/onnr-do
 ## Referrers
 | Month | Referrer | Sessions | 
 | :----- | :---------------- | :-------- |
+| Feb 2023 |Direct<br>Google<br>Bing|10,015<br>3,860<br>2,580|
 | Jan 2023 |Direct<br>Google<br>Bing|9,914<br>4,188<br>2,947|
 | Dec 2022 |Direct<br>Google<br>Bing|8,684<br>3,397<br>2,458|
 | Nov 2022 |Direct<br>Google<br>Bing|11,871<br>3,777<br>2,520|
@@ -129,6 +134,7 @@ Oct 2021|[Oct 2021 Dashboard](https://github.com/ONRR/research/blob/main/onnr-do
 Percentage of users.
 | Month | Desktop | Tablet | Mobile | 
 | :----- | :------- | :------ | :------ |
+| Feb 2023| 92.63% | 0.31% | 7.06% |
 | Jan 2023| 91.80% | 0.33% | 7.87% |
 | Dec 2022| 92.89% | 0.36% | 6.75% |
 | Nov 2022| 93.96% | 0.45% | 5.59% |
@@ -155,6 +161,7 @@ Percentages are percentages of total sessions.  Browsers used by 10% or more of 
 
 | Month | Desktop Browsers | Mobile Browsers | Tablet Browsers |
 | :---- | :--------------- | :-------------- | :-------------- | 
+| Feb 2023 |**not set (66.34%)** <br> **Chrome (15.39%)** <br> **Edge (14.44%)** |  |  |
 | Jan 2023 |**not set (46.43%)** <br> **Chrome (25.36%)** <br> **Edge (23.18%)** <br> Safari (1.27%) | Safari (1.56%)  |  |
 | Dec 2022 |**Chrome (39.12%)** <br> **Edge (34.46%)** <br> **not set (19.19%)** <br> Safari (2.03%) <br> Firefox (1.62%) | Safari (1.62%) <br> Chrome (1.41%)  |  |
 | Nov 2022 |**Chrome (67.64%)** <br> **Edge (23.05%)** <br> Internet Explorer (1.92%) <br> Firefox (1.45%) <br> Mozilla Compatible Agent (1.42%) <br> Safari (1.35%) | Safari (1.35%) <br> Chrome (1.03%)  |  |
@@ -179,7 +186,8 @@ Percentages are percentages of total sessions.  Browsers used by 10% or more of 
 ## Downloads
 | Month | Top Files | Downloads | 
 | :----- | :--------------------- | :--------- | 
-| Jan 20223|[Oil and Gas Reporter Training Agenda](https://www.onrr.gov/document/Oil.and.Gas.Reporter.Training.Agenda_Registration.Links.pdf)<br>[Form ONRR-4444](https://onrr.gov/document/ONRR4444.pdf)<br>[Minerals Revenue Handbook](https://www.onrr.gov/document/RRM-Printable.Minerals.Revenue.Handbook.pdf)<br>|1,237<br>365<br>365|
+| Feb 2023|[Oil and Gas Reporter Training Agenda](https://www.onrr.gov/document/Oil.and.Gas.Reporter.Training.Agenda_Registration.Links.pdf)<br>[Active Agreements](https://onrr.gov/document/saaname.xlsx)<br>[[ONRR-4054 Oil and Gas Operations Report (OGOR)](https://dev-onrr-cms.app.cloud.gov/document/Basic.OGOR.pptx)](https://www.onrr.gov/document/Basic.OGOR.pptx)<br>|1,423<br>774<br>736|
+| Jan 2023|[Oil and Gas Reporter Training Agenda](https://www.onrr.gov/document/Oil.and.Gas.Reporter.Training.Agenda_Registration.Links.pdf)<br>[Form ONRR-4444](https://onrr.gov/document/ONRR4444.pdf)<br>[Minerals Revenue Handbook](https://www.onrr.gov/document/RRM-Printable.Minerals.Revenue.Handbook.pdf)<br>|1,237<br>365<br>365|
 | Dec 2022|[Minerals Revenue Handbook](https://onrr.gov/document/RRM-Printable.Minerals.Revenue.Handbook.pdf)<br>[Minerals Revenue Handbook](https://www.onrr.gov/document/RRM-Printable.Minerals.Revenue.Handbook.pdf)<br>[Active Leases](https://www.onrr.gov/document/ALwState.xlsx)<br>|163<br>161<br>116|
 | Nov 2022|[Active Leases](https://www.onrr.gov/ReportPay/PDFDocs/ALwState.xlsx)<br>[Cross-Reference Lease to Agreement Number](https://www.onrr.gov/reportpay/PDFDocs/XREF.xlsx)<br>[Federal Onshore Production Contacts](https://www.onrr.gov/reportpay/PDFDocs/Federal.Onshore.Production.Assignments.pdf)<br>|158<br>118<br>80|
 | Oct 2022|[Active Leases](https://www.onrr.gov/ReportPay/PDFDocs/ALwState.xlsx)<br>[Cross-Reference Lease to Agreement Number](https://www.onrr.gov/reportpay/PDFDocs/XREF.xlsx)<br>[Form ONRR-2014](https://www.onrr.gov/reportpay/PDFDocs/2014.pdf)<br>|265<br>173<br>119|
@@ -203,6 +211,7 @@ Percentages are percentages of total sessions.  Browsers used by 10% or more of 
 ## Outbound Links
 | Month | Top Links | Count | 
 | :----- | :--------------------- | :--------- | 
+| Feb 2023|[eCommerce](https://onrrreporting.onrr.gov)<br>[WebCenter Portal](https://portal.onrr.gov)<br>[emarf](https://emarf.onrr.gov) |1,372<br>700<br>159|
 | Jan 2023|[eCommerce](https://onrrreporting.onrr.gov)<br>[WebCenter Portal](https://portal.onrr.gov)<br>[emarf](https://emarf.onrr.gov) |1,639<br>899<br>170|
 | Dec 2022|[eCommerce](https://onrrreporting.onrr.gov)<br>[WebCenter Portal](https://portal.onrr.gov)<br>[emarf](https://emarf.onrr.gov) |959<br>396<br>93|
 | Nov 2022|[eCommerce](https://onrrreporting.onrr.gov)<br>[WebCenter Portal](https://portal.onrr.gov)<br>[NRRD Portal](https://revenuedata.doi.gov) |3,893<br>3,168<br>306|
