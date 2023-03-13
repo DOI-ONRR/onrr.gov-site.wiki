@@ -537,6 +537,7 @@ NOTE: You can archive images in this exact same way.
 
 4. In this display there are several fields to fill out
     - Under “Status” select “Published”
+    - Under "Date" select the first of the month for the month you are uploading
     - Under “Spreadsheet” select “Upload File from Device” and upload the month that you want to add. There is a separate spreadsheet for each month and year so there will be 12 spreadsheets to upload annually. Refer to existing spreadsheets for an example if you are asked to create these spreadsheets. 
     - Once the spreadsheet is uploaded, click the “Check Mark” at the top of the page, and all data should auto-populate
 5.  Remember to click all “Check Mark” buttons at the top right to save your work!
