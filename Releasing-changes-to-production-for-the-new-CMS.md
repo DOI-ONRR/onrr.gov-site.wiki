@@ -1,68 +1,72 @@
-These are instructions for the new workflow needed to release changes to production in our new Content Management System (CMS). 
+These are instructions for the new workflow needed to release changes to production in the Content Management System (CMS), Directus. 
 
 For more information about how to modify content in the CMS, please view our [CMS user guide](https://github.com/ONRR/onrr.gov-site/wiki/CMS-User-Guide).
 
-## Preview Site
+## Add or Change Content
 
-### When you receive a GitHub issue (or other task) that requires you to change content within the CMS:
-* First, navigate to the correct CMS page.
-* Once on the correct CMS page, make sure to UNCLICK the "reviewed" box under the Production section.
+### Use the CMS
+A change to the CMS is identified (via GitHub request or internal innovative effort), which indicates that you must change content within the CMS, then you take the following steps:
+* First, navigate to the correct CMS page or collection.
+* Make content changes that are needed within the CMS page or collection.
+* If the change is within a collection, navigate to the appropriate collection and click on the plus button for a new entry.
 
-![Screen capture of the reviewed box unclicked on a CMS page.](https://github.com/ONRR/research/blob/main/assets/img/CMS%20Workflow/Preview_1.PNG)
+![IMAGE1](https://user-images.githubusercontent.com/122935097/225448705-82be806d-22c5-4cfa-8899-c735d4b9ac21.png)
 
-* Make whatever content changes are needed within the CMS page.
-* Be sure to click the purple check button at the top right of the CMS page to save your changes.
+* Click the purple check button at the top right of the CMS page, or after adding a new entry to a collection, to save your changes to the Development site or “dev site”. If you are making a change to a specific page block, you must click the purple check button at the top right for that specific page block and then again for the page that it lives under. 
 
-### After you save the CMS page:
-* Check to make sure your changes are on the preview site: https://preview-onrr-frontend.app.cloud.gov/
-* At this point, your changes should ONLY be available on the preview site. (That is the purpose of UNCLICKING the "reviewed" box in the CMS.)
-* Check the Development Site: https://dev-onrr-frontend.app.cloud.gov/
-* In the Development Site, you should see this "Draft" display below:
+![CMS-Release-WikiUpdate-Image001](https://user-images.githubusercontent.com/122935097/225448804-1bbc2405-2640-43d0-b453-b9b7b722b9f6.JPG)
 
-![Screen capture of the "Draft" display on the dev site.](https://github.com/ONRR/research/blob/main/assets/img/CMS%20Workflow/Preview_2.PNG)
+* Review the page's "Status":
 
-### SME review
-* If your task requires SME review and approval, send them the appropriate Preview Site link.
-* Once you get SME approval, you can move your changes to the Development Site.
+Status Name  | Status Purpose | Additional Comments
+------------- | ------------ | ------------
+Published  | Allows CMS user to make an immediate change that will appear on the dev site. | Published status will be used for typical edits and changes that meet the immediate need of issue creator or innovative effort. _Note: Published status will be used most of the time._
+Unpublished  | Allows CMS user to make gradual changes to a page or page block that will not be shown on the dev site, until status is changed. | Unpublished status can negatively impact the menu bar. If a page is present on the main menu bar and is selected as Unpublished, the menu bar may disappear. If specific elements of a page block are selected as Unpublished, it should not impact the website negatively.
+Archived  | Allows CMS user to store a press release within the archive tab on the website: https://onrr.gov/about/public-affairs?tabs=press-release-archive | Archive status is only used for the press releases collection. This status is used when the Public Affairs manager requests for older press release to move to the archive tab on the website. _Note: this archived status is used differently than [archiving a document](https://github.com/DOI-ONRR/onrr.gov-site/wiki/CMS-User-Guide#archiving-documents) or image, which is discussed in the CMS wiki about archiving a document._
 
-## Development Site
+![CMS-Release-WikiUpdate-Image005](https://user-images.githubusercontent.com/122935097/225450617-eade81a6-62cd-43c1-bfc1-aff2856661ae.JPG)
 
-### In order to move your Preview Site changes to the Development Site:
-* Navigate to the correct CMS page.
-* CLICK the "reviewed" box under the Production section.
-* Then click the purple check button at the top right of the CMS page to save your changes.
 
-![Screen capture of the CMS page with the "reviewed" box clicked.](https://github.com/ONRR/research/blob/main/assets/img/CMS%20Workflow/Dev_1.PNG)
+* Check the Dev site to make sure your changes are correct: https://dev-onrr-frontend.app.cloud.gov/
+_Note: your changes have not been published on the live site that is publicly available._
 
-### After you save the CMS page:
-* Check the Development Site: https://dev-onrr-frontend.app.cloud.gov/
-* You should now see your changes that were previously only on the Preview Site now in the Development Site.
+### Request SME review Content
+* If your task requires SME review and approval, send them the appropriate Dev site link.
+* Once you get SME approval, you can publish your changes.
 
-## Production Site
+### Publish Changes to a Page in the Flow Tool
+* Now that you know the page’s changes present on the Dev site are correct, in the CMS, find that page.
+* Check the box on the left side that indicates that the page is selected. Note that by checking the box for the page, changes made in specific page blocks will be included.
+* In the right panel, select the Flow tool and expand the drop down. Then, click the purple Publish button.
 
-### When you are ready for your changes to go live:
-* Navigate to the onrr.gov-site on CircleCI: https://app.circleci.com/pipelines/github/ONRR/onrr.gov-site?branch=main
-  * Make sure the project is set to "onrr.gov-site"
-  * Make sure the branch is set to "main"
+![CMS-Release-WikiUpdate-Image002](https://user-images.githubusercontent.com/122935097/225445092-0d39d502-4fcb-4ac9-87d1-8dc061b79351.JPG)
+* Confirm that the changes appear on the live site: https://onrr.gov/
+* If the changes appear on the live site correctly, notify the issue creator and close out the GitHub issue.
 
-![Screen capture of CircleCi.](https://github.com/ONRR/research/blob/main/assets/img/CMS%20Workflow/Production_1.PNG)
+### Publish Changes to a Collection in the Flow Tool
+* After you know the changes to the collection are present on the Dev site are correct, in the CMS, find the page that the collection is located.
+* Check the box on the left side that indicates that the correct page is selected. Note that by checking the box for the page, changes made in specific content areas where the collection lives will be included.
+* In the right panel, select the Flow tool and expand the drop down. Then, click the purple Publish button.
 
-* Click the "Trigger Pipeline" button.
-* The following pop-up will usually appear, click the blue "Trigger Pipeline" button.
 
-![Screen capture of CircleCi's Trigger Pipeline popup and button](https://github.com/ONRR/research/blob/main/assets/img/CMS%20Workflow/Production_2.png)
+## Delete Document or Image
+A document or image within the CMS has been identified to be deleted or to be replaced, then you should take the following steps:
+* Select the document and [archive the document](https://github.com/DOI-ONRR/onrr.gov-site/wiki/CMS-User-Guide#archiving-documents).
 
-* CircleCi will then build the workflow, with your changes incorporated.
-* If CircleCi fails to build your workload, click the "rerun workflow from start" button on the far right. It will usually successfully build after a few tries. 
+![CMS-Release-WikiUpdate-Image006](https://user-images.githubusercontent.com/122935097/225446671-ef112524-3425-4521-82e9-2877cc274895.JPG)
+* Remove the document hyperlink from any page where it is featured or linked to.
 
-![Screen capture of CircleCi, with the "rerun workflow from start" button highlighted.](https://github.com/ONRR/research/blob/main/assets/img/CMS%20Workflow/Production_3.PNG)
+## Delete Page, Content within a Page, or Collection Entry
+A page, content within a page, or an entry to a collection has been identified to be deleted. An ONRR employee submits a GitHub issue to delete a page, then you should take the following steps:
+* Navigate to the specific page related to the submitted GitHub issue.
+* Check the box on the left side that indicates that the page is selected.
+* Select the grey trashcan icon in the top right corner.
 
-**NOTE**: Any changes that are currently in the Development Site will be pulled into Production. Be sure to only move changes to the Development Site that are ready for Production.
+![CMS-Release-WikiUpdate-Image003](https://user-images.githubusercontent.com/122935097/225447671-16f6980b-1a8b-4193-9584-d69dcd09dd96.JPG)
 
-### After CircleCI finishes building:
-* Check the Production Site: https://prod-onrr-frontend.app.cloud.gov/
-* You should now see your changes that were previously on the Preview and Development Sites now on the Production Site.
-* The changes should also appear on the beta site: https://beta.onrr.gov/
-* Once the new site officially launches, changes should also appear on the live site: https://onrr.gov/
+* Select the Delete button. _**Note: this action is permanent and cannot be undone; be certain that this is the correct page or page content.**_
+
+
+![CMS-Release-WikiUpdate-Image004](https://user-images.githubusercontent.com/122935097/225447733-c3353f9d-41c3-412a-9727-641b3926bf28.JPG)
 
 
