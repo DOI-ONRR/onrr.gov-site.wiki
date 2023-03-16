@@ -1,4 +1,9 @@
-These are instructions for the new workflow needed to release changes to production in the Content Management System (CMS), Directus. 
+These are instructions for the new workflow needed to release changes to production in the Content Management System (CMS), Directus.
+
+The workflow diagram, below, illustrates the general steps to releasing changes to production:
+
+
+<img src="https://user-images.githubusercontent.com/122935097/225727783-02b2db18-246f-4203-9033-ba987b111204.png" width="600">
 
 For more information about how to modify content in the CMS, please view our [CMS user guide](https://github.com/ONRR/onrr.gov-site/wiki/CMS-User-Guide).
 
