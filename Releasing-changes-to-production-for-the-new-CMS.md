@@ -15,7 +15,7 @@ A change to the CMS is identified (via GitHub request or internal innovative eff
 * Make content changes that are needed within the CMS page or collection.
 * If the change is within a collection, navigate to the appropriate collection and click on the plus button for a new entry.
 
-![IMAGE1](https://user-images.githubusercontent.com/122935097/225448705-82be806d-22c5-4cfa-8899-c735d4b9ac21.png)
+![CMS-Release-WikiUpdate-Image007](https://user-images.githubusercontent.com/122935097/225732396-92790f01-2960-4795-9095-12e156130da7.JPG)
 
 * Click the purple check button at the top right of the CMS page, or after adding a new entry to a collection, to save your changes to the Development site or “dev site”. If you are making a change to a specific page block, you must click the purple check button at the top right for that specific page block and then again for the page that it lives under. 
 
