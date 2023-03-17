@@ -3,7 +3,7 @@ These are instructions for the new workflow needed to release changes to product
 The workflow diagram, below, illustrates the general steps to releasing changes to production:
 
 
-<img src="https://user-images.githubusercontent.com/122935097/225727783-02b2db18-246f-4203-9033-ba987b111204.png" width="600">
+![CMS-ProdRelease-WorkFlow-V3](https://user-images.githubusercontent.com/122935097/225918162-c68536c8-7398-4f14-9831-b4eeaacc20a7.png)
 
 For more information about how to modify content in the CMS, please view our [CMS user guide](https://github.com/ONRR/onrr.gov-site/wiki/CMS-User-Guide).
 
@@ -27,7 +27,7 @@ Status Name  | Status Purpose | Additional Comments
 ------------- | ------------ | ------------
 Published  | Allows CMS user to make an immediate change that will appear on the dev site. | Published status will be used for typical edits and changes that meet the immediate need of issue creator or innovative effort. _Note: Published status will be used most of the time._
 Unpublished  | Allows CMS user to make gradual changes to a page or page block that will not be shown on the dev site, until status is changed. | Unpublished status can negatively impact the menu bar. If a page is present on the main menu bar and is selected as Unpublished, the menu bar may disappear. If specific elements of a page block are selected as Unpublished, it should not impact the website negatively.
-Archived  | Allows CMS user to store a press release within the archive tab on the website: https://onrr.gov/about/public-affairs?tabs=press-release-archive | Archive status is only used for the press releases collection. This status is used when the Public Affairs manager requests for older press release to move to the archive tab on the website. _Note: this archived status is used differently than [archiving a document](https://github.com/DOI-ONRR/onrr.gov-site/wiki/CMS-User-Guide#archiving-documents) or image, which is discussed in the CMS wiki about archiving a document._
+Archived  | Allows CMS user to store a press release within the archive tab on the website: https://onrr.gov/about/public-affairs?tabs=press-release-archive | Archive status is only used for the press releases collection. This status is used when the Public Affairs manager requests for older press release to move to the archive tab on the website. _Note: this archived status is used differently than archiving a document or image, which is discussed in the CMS wiki about [archiving a document](https://github.com/DOI-ONRR/onrr.gov-site/wiki/CMS-User-Guide#archiving-documents)._
 
 ![CMS-Release-WikiUpdate-Image005](https://user-images.githubusercontent.com/122935097/225450617-eade81a6-62cd-43c1-bfc1-aff2856661ae.JPG)
 
