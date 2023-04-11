@@ -17,6 +17,7 @@ The [Content Management System](https://dev-onrr-cms.app.cloud.gov/admin/content
   * [Adding documents and proper tagging](#Adding-documents-and-proper-tagging)
   * [Linking to PDFs and other documents](#Linking-to-PDFs-and-other-documents)
   * [Updating and archiving documents](#Updating-and-archiving-documents)
+  * [Updating press release collection](Updating-press-release-collection)
   * [Updating pricing collections](#Updating-pricing-collections)
       * [Indian Gas Major Portion Pricing](#Indian-Gas-Major-Portion-Pricing)
       * [Indian Gas Index Zone Pricing](#Indian-Gas-Index-Zone-Pricing)
