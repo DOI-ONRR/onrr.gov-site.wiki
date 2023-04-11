@@ -495,6 +495,11 @@ NOTE: You can archive images in this exact same way.
 
 ![Image of the archive file function within the Documents folder of the CMS](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/DocUpdate_2.PNG)
 
+# Updating press release collection
+1.  Navigate to the press release collection
+2.  Click on the “Plus” to add a new item as shown below:
+![Image of the Press Release Collection in the CMS](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/Press_release_collection.PNG)
+
 # Updating pricing collections
 
 ## Indian Gas Major Portion Pricing
