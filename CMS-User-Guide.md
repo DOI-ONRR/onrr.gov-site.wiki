@@ -496,29 +496,7 @@ NOTE: You can archive images in this exact same way.
 ![Image of the archive file function within the Documents folder of the CMS](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/DocUpdate_2.PNG)
 
 # Updating press release collection
-1.  Navigate to the press release collection
-2.  Click on the “Plus” to add a new item as shown below:
-![Image of the Press Release Collection in the CMS](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/Press_release_collection.PNG)
-3.  Clicking the “Plus” button will open a new “Creating Item in Press Releases” display, as shown below:
-![Image of creating a new item in press release collection in the CMS](https://github.com/DOI-ONRR/research/blob/main/assets/img/CMS%20User%20Guide/Creating_item_in_press_releases.png)
-4.  In this display there are several fields to fill out
-o	Under “Status” select “Published”
-o	Under “Title” copy and paste the title from the press release document
-o	Under “Date” add the date from the press release document
-o	Under “File” select “Upload File from Device” and upload the press release document.
-![Image of uploading a new file in press release collection in the CMS](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/Upload_file.PNG)
-5.   Under “Excerpt” copy and paste the first paragraph from the press release document. 
-6.   This is what a completed entry looks like once you’ve added all information.
-![Image of a completed press release entry in press release collection in the CMS](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/Filled_press_release.PNG)
-7.   Remember to click all “Check Mark” buttons at the top right to save your work!
-8.   Go to the main press release collection page in the CMS and verify that your new press release appears at the top of the page. Click on the left-hand menu at the top to view the order. Drag your press release to the top of the page if it isn’t already there. 
-![Image of the press release collection after adding a new press release in the CMS](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/Press_release_collection_2.PNG)
-9.   Verify that the press release appears in [dev](https://dev-onrr-frontend.app.cloud.gov/about/public-affairs) at the top of the collection and on the [home page]( https://dev-onrr-frontend.app.cloud.gov/). 
-10.  Once you have verified that the press release looks correct in dev, go to the main press release collection in the CMS. Click on the check box as shown below to select the press release. Then expand the “Flows” menu on the right-hand side as shown below. Click the purple “Publish” button to publish your press release to the live site. 
-![Image of publishing a new press release flow from the press release collection in the CMS](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/Publish_press_release_flow.PNG)
-11.  Verify that your press release shows up properly on the live site in the [Press Release collection] (https://onrr.gov/about/public-affairs)and on the [home page]( https://onrr.gov/). The images below show how the press release should appear. 
-![Image of the press release collection on the homepage](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/Press_release_collection_homepage.PNG)
-![Image of the press release collection on the public affairs homepage](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/Press_release_collection_public_affairs.PNG)
+
 # Updating pricing collections
 
 ## Indian Gas Major Portion Pricing
