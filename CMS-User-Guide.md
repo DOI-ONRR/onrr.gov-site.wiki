@@ -539,6 +539,32 @@ NOTE: You can archive images in this exact same way.
 
 ![Image of the press release collection on the public affairs homepage](https://github.com/DOI-ONRR/research/blob/0e604c75097e69d6a874616a28e5210820de5eb9/assets/img/CMS%20User%20Guide/Press_release_collection_public_affairs.png?raw=true)
 
+## Adding the GOMESA press release (or disbursements press release)
+1. Follow the steps in the “Adding a new press release”. Once completed follow steps 2-1 to add the rest of the relevant information to the website. 
+2. Under “Pages” on the left-hand menu in the CMS, find the “Home” page and open it by clicking on the line item. Once on the “Home” page, navigate to and open the Card Block “Revenue Statistics”.
+
+![Image showing the homepage and the revenue statistics card block in the cms](https://github.com/DOI-ONRR/research/blob/0e604c75097e69d6a874616a28e5210820de5eb9/assets/img/CMS%20User%20Guide/Homepage_revenue_statistics.png?raw=true)
+
+3. In “Revenue Statistics”, navigate to the Content Block “Homepage Statistics” and open it.
+4. Update “Status” to “Published” as shown below step 6.
+5. Within “Block Content” update “Fiscal year xxxx GOMESA disbursements to the year in the press release and update the disbursements amount (shown in the image below step 6). 
+6. Relink “GOMESA Press Release” to the new file. Refer to the [Adding internal links](https://github.com/DOI-ONRR/onrr.gov-site/wiki/CMS-user-guide#Adding-internal-links) in the CMS user guide for help (shown in the image below step 6).
+
+![Image showing homepage statistics card block in the cms](https://github.com/DOI-ONRR/research/blob/0e604c75097e69d6a874616a28e5210820de5eb9/assets/img/CMS%20User%20Guide/Homepage_statistics_card_block.png?raw=true)
+
+7. Remember to click all “Check Mark” buttons at the top right to save your work!
+8. Verify that the information appears properly in [dev](https://dev-onrr-frontend.app.cloud.gov/).
+
+![Image showing revenue statistics in dev](https://github.com/DOI-ONRR/research/blob/0e604c75097e69d6a874616a28e5210820de5eb9/assets/img/CMS%20User%20Guide/Revenue_statistics_verification.png?raw=true)
+
+9. Once you have verified that the information is correct in dev, go to the main “Pages” page in the CMS. Click on the check box next to “Home” as shown below to select the “Home” page. Then expand the “Flows” menu on the right-hand side as shown below. Click the purple “Publish” button to publish your information to the live site.
+
+![Image showing revenue statistics publishing flow](https://github.com/DOI-ONRR/research/blob/0e604c75097e69d6a874616a28e5210820de5eb9/assets/img/CMS%20User%20Guide/Revenue_statistics_publish_flow.png?raw=true)
+
+10.  Verify that the information appears properly on the homepage and check the press release link to make sure it opens the file and goes to the right document.
+
+![Image showing final revenue statistics on the homepage](https://github.com/DOI-ONRR/research/blob/0e604c75097e69d6a874616a28e5210820de5eb9/assets/img/CMS%20User%20Guide/Revenue_statistics_final_verification.png?raw=true)
+
 # Updating pricing collections
 
 ## Indian Gas Major Portion Pricing
