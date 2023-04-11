@@ -500,7 +500,7 @@ NOTE: You can archive images in this exact same way.
 2.  Click on the “Plus” to add a new item as shown below:
 ![Image of the Press Release Collection in the CMS](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/Press_release_collection.PNG)
 3.  Clicking the “Plus” button will open a new “Creating Item in Press Releases” display, as shown below:
-![Image of creating a new item in press release collection in the CMS](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/Create_item_in_press_releases.PNG)
+![Image of creating a new item in press release collection in the CMS](https://github.com/DOI-ONRR/research/blob/main/assets/img/CMS%20User%20Guide/Creating_item_in_press_releases.png)
 4.  In this display there are several fields to fill out
 o	Under “Status” select “Published”
 o	Under “Title” copy and paste the title from the press release document
@@ -544,7 +544,7 @@ o	Under “File” select “Upload File from Device” and upload the press rel
 
 6. This is what a completed month looks like once you’ve added all information
 
-![Image of a completed moth, with Status, Spreadsheet, Date, and Index Zones filled out](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/IGMP_5.png)
+![Image of a completed month, with Status, Spreadsheet, Date, and Index Zones filled out](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/IGMP_5.png)
 
 7. Remember to click all “Check Mark” buttons at the top right to save your work!
 8. Repeat steps 1-5 for each month that you are adding to the site
