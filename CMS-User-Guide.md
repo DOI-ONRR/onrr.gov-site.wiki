@@ -17,6 +17,7 @@ The [Content Management System](https://dev-onrr-cms.app.cloud.gov/admin/content
   * [Adding documents and proper tagging](#Adding-documents-and-proper-tagging)
   * [Linking to PDFs and other documents](#Linking-to-PDFs-and-other-documents)
   * [Updating and archiving documents](#Updating-and-archiving-documents)
+  * [Updating collections](#Updating-collections)
   * [Updating press release collection](#Updating-press-release-collection)
   * [Updating pricing collections](#Updating-pricing-collections)
       * [Indian Gas Major Portion Pricing](#Indian-Gas-Major-Portion-Pricing)
@@ -494,6 +495,36 @@ To remove a document:
 NOTE: You can archive images in this exact same way.
 
 ![Image of the archive file function within the Documents folder of the CMS](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/DocUpdate_2.PNG)
+
+# Updating collections
+Note: this is a general description of how to update a collection; while the images show a specific collection, this is generally applicable to all collections.
+1. Review the document (PDF or Excel) to ensure it is 508 compliant and that the document reflects the correct format, using previous formats as guidance.
+2. Navigate to the collection that you will update in the Content panel. 
+
+![image](https://user-images.githubusercontent.com/122935097/231872621-bd1961db-b429-4a71-aa5b-6493accf1406.png)
+
+3. Click on the purple "Plus" button in the top right corner to add the new file.
+
+![image](https://user-images.githubusercontent.com/122935097/231873123-7abd2d6a-8e04-4239-8c88-752b17bd1477.png)
+
+4. Clicking the "Plus" button will open a new display. 
+5. In this display there are several fields to fill out:
+      * Under “Status”, select “Published”
+      * Under “Spreadsheet” or "File", upload the document that you want to add.
+      * Review the details, such as the title, date, etc. to ensure they are correct. 
+      * Click on the purple "check" button on the top right corner to save the addition.
+
+![image](https://user-images.githubusercontent.com/122935097/231873478-1470fd8c-cec1-42e8-b924-7dddb7d936a0.png)
+
+6. After the update is saved, at the top of the list in this collection, you should see the file that you just uploaded.
+      * If the file you just uploaded is located somewhere else in the collection list, you should use the two gray parallel lines to the left of the file name to drag it to the top of the list.
+
+![image](https://user-images.githubusercontent.com/122935097/231874186-79cef356-d7ea-4e8a-a311-b275637bfc6c.png)
+
+7. Review all of the files to ensure they are in the correct order (with the file you uploaded recently at the top). If any files are out of order, reorder them in the list.
+8. Go to the page that holds the collection on the Dev site and check that the content has been updated with the file you uploaded. Send this link to the SME for review.
+9. After the SME reviews the changes and approves, select the updated collection entry by checking the box to the left of its name, and then expanding the flow tool on the right panel and clicking the Publish button.
+
 
 # Updating press release collection
 
