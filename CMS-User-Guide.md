@@ -28,7 +28,8 @@ The [Content Management System](https://dev-onrr-cms.app.cloud.gov/admin/content
       * [Adding a new contact in the collection](#Adding-a-new-contact-in-the-collection)
       * [Updating a contact in the collection](#Updating-a-contact-in-the-collection)
       * [Adding the contacts collection to a page](#Adding-the-contacts-collection-to-a-page)
-
+  * [Handbooks](#Handbooks)
+      * [Updating table of contents](#Updating-table-of-contacts)
 
 # Building a new webpage
 
@@ -779,3 +780,13 @@ Adding new contacts should only be done by the ODDD team.
 * Select the page (required), tab (optional), and accordion (optional) for the contacts you want to display on the page.
 ![Image of the Contacts collection category selections. Page selected is Indian Services, Tab selected is Federal Indian Minerals Office (FIMO), Accordion selected is Albequerque, NM, and Status selected is Published.](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/Contacts_CollectionCategories.png)  
 3. Remember to click all “Check Mark” buttons at the top right to save your work!
+
+# Handbooks
+## Updating table of contents
+The table of contents for each handbook pulls from the complete pdf of the handbook. When changes are made to the handbook content, check to see if the page numbers or references have changed. If they have changed follow the steps below to update.
+1. Navigate to the handbook that has been changed under the handbooks collection.
+2. Click on the "Import/Export" button on the right hand side and export all items as a csv file. 
+3. Open up the downloaded file and update information as needed. Save the file. Do not change any of the column names. Ignore cells that have been formatted as dates instead of page numbers.
+4. Click on "Import/Export" button on the right hand side and import the file. It will update the table of contents for the handbook. 
+5. Review your changes in dev and ask your SME to review as well. Once approved, check all items and then select the "Flow" button on the right hand side. Clicking on the "Flow" button will reveal a "Publish" button. Click "Publish" and your changes will be released to the live site. 
+6. Confirm live site has updated properly. 
