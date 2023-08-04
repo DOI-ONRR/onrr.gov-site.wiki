@@ -281,6 +281,7 @@ Percentages are percentages of total sessions.  Browsers used by 10% or more of 
 ## Site Searches
 | Month | Total Unique Searches | Top Terms | 
 | :----- | :--------------------- | :--------- | 
+| Jul 2023|1,283|ecommerce (48), emarf (16), 2014 (15)|
 | Jun 2023|1,653|emarf (47), ecommerce (29), ogor (18)|
 | May 2023|1,670|emarf (45), unbundling (31), lease (21)|
 | Apr 2023|1,460|unbundling (29), emarf (25), ecommerce (22)|
