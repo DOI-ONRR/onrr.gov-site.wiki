@@ -756,7 +756,7 @@ Adding new contacts should only be done by the ODDD team.
 6. Remember to click all “Check Mark” buttons at the top right to save your work!
 
 ## Updating a contact in the collection
-1. Navigate to the Contacts collection
+1. Navigate to the Contacts collection.
 
 ![Image of Content menu with Contacts selected.](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/Contacts_ContactNavigation.png)   
 
@@ -769,10 +769,10 @@ Adding new contacts should only be done by the ODDD team.
 4. Remember to click all “Check Mark” buttons at the top right to save your work!
 
 ## Adding the contacts collection to a page
-1. Navigate to the page and page block where you want to add your table
+1. Navigate to the page and page block where you want to add your table.
 2. Within the block content section:
 * click the grey “Plus” button on the left side, 
-* and then click the collections icon
+* and then click the collections icon.
 ![Image of the content block icon bar with the collections icon highlighted.](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/Contacts_CollectionIcon.png) 
 * Select the Contacts collection.
 
