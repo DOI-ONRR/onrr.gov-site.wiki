@@ -246,7 +246,7 @@ To create cards within a page:
 
 ![Image of the Block Content, with the Plus button and add image icon highlighted](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/image_4.png)
 
-![Image of the Opload File from Device window, with Choose File from Library highlighted](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/image_5.png)
+![Image of the Upload File from Device window, with Choose File from Library highlighted](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/image_5.png)
 
 ![Image of the Images File Library, with the search and save functions highlighted](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/image_6.png)
 
@@ -662,7 +662,8 @@ Note: this is a general description of how to update a collection; while the ima
     - Under “Spreadsheet” select “Upload File from Device” and upload the month that you want to add. There is a separate spreadsheet for each month and year so there will be 12 spreadsheets to upload annually. Refer to existing spreadsheets for an example if you are asked to create these spreadsheets. 
     - Once the spreadsheet is uploaded, click the “Check Mark” at the top of the page, and all data should auto-populate
 5.  Remember to click all “Check Mark” buttons at the top right to save your work!
-6.  Repeat steps 1-5 for each month that you are adding to the site. 
+6.  Repeat steps 1-5 for each month that you are adding to the site.
+Note: if you need to update any of the prices, you will need to enter the data points manually or delete the month(s) that need to be updated and then go through steps 1-5 for each month you need to update.  
 
 ## NYMEX Pricing
 
