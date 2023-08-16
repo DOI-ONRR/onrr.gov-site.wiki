@@ -30,6 +30,7 @@
 * [Content style guide](Content-guide)
 * [Accessibility policy](Accessibility-Policy)
 * [Accessibility resources](Accessibility)
+ *  [ANDI Snippet Instructions](ANDI)
 
 #### Measurement and evaluation
 * [Goals and metrics](Goals-and-metrics)
