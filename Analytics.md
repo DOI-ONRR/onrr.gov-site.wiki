@@ -11,6 +11,7 @@ NOTE:
 
 **Month**|**Page Views**|**Sessions**|**Users**|
 :-----:|:-----:|:-----:|:-----:|
+Aug 2023|83,052|21,677|9,299|
 Jul 2023|43,855|17,113|7,522|
 Jun 2023|51,826|18,974|7,557|
 May 2023|51,095|19,144|7,744|
@@ -41,6 +42,7 @@ Oct 2021|29,494|16,506|7,972|||||||||
 ## Monthly Dashboard Report
 **Month**|**Report**|
 :-----:|:-----:|
+Aug 2023|[Aug 2023 Dashboard](https://github.com/ONRR/research/blob/main/onnr-dot-gov-research/analytics/FY23/onrr.gov_2023_08.pdf)|
 Jul 2023|[Jul 2023 Dashboard](https://github.com/ONRR/research/blob/main/onnr-dot-gov-research/analytics/FY23/onrr.gov_2023_07.pdf)|
 Jun 2023|[Jun 2023 Dashboard](https://github.com/ONRR/research/blob/main/onnr-dot-gov-research/analytics/FY23/onrr.gov_2023_06.pdf)|
 May 2023|[May 2023 Dashboard](https://github.com/ONRR/research/blob/main/onnr-dot-gov-research/analytics/FY23/onrr.gov_2023_05.pdf)|
