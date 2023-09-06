@@ -29,7 +29,7 @@
 #### Content guidance
 * [Content style guide](Content-guide)
 * [Accessibility policy](Accessibility-Policy)
-* [Accessibility resources](Accessibility)
+* [Accessibility resources](https://github.com/DOI-ONRR/nrrd/wiki/Accessibility)
  *  [ANDI Snippet Instructions](ANDI)
 
 #### Measurement and evaluation
