@@ -28,6 +28,7 @@ The [Content Management System](https://dev-onrr-cms.app.cloud.gov/admin/content
       * [Adding a new contact in the collection](#Adding-a-new-contact-in-the-collection)
       * [Updating a contact in the collection](#Updating-a-contact-in-the-collection)
       * [Adding the contacts collection to a page](#Adding-the-contacts-collection-to-a-page)
+      * [Bulk update contacts using import/export](#Bulk-update-contacts-using-import/export)
   * [Handbooks](#Handbooks)
       * [Updating table of contents](#Updating-table-of-contacts)
 
@@ -781,6 +782,41 @@ Adding new contacts should only be done by the ODDD team.
 * Select the page (required), tab (optional), and accordion (optional) for the contacts you want to display on the page.
 ![Image of the Contacts collection category selections. Page selected is Indian Services, Tab selected is Federal Indian Minerals Office (FIMO), Accordion selected is Albequerque, NM, and Status selected is Published.](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/Contacts_CollectionCategories.png)  
 3. Remember to click all “Check Mark” buttons at the top right to save your work!
+
+# Bulk update contacts using import/export
+
+There are 4 contact groups that DISC requests ODDD to update: Royalty, Offshore Production, Onshore Production, and Leases & Agreements. These contacts are kept in the following [spreadsheet (limited access)]( https://doimspp.sharepoint.com/:x:/r/sites/NRRD/_layouts/15/Doc.aspx?sourcedoc=%7BFE85082C-23BF-4AA8-8CD0-C716C3D4A48B%7D&file=Contacts%20Spreadsheet%20-%20To%20Update.xlsx&action=default&mobileredirect=true). Sometimes these contact groups have major updates and it is easier for ODDD to make these updates as a bulk upload. Here’s how to bulk update contacts:
+
+1. Copy the correct tab on the following [DISC spreadsheet (limited access)]( https://doimspp.sharepoint.com/:x:/r/sites/NRRD/_layouts/15/Doc.aspx?sourcedoc=%7BFE85082C-23BF-4AA8-8CD0-C716C3D4A48B%7D&file=Contacts%20Spreadsheet%20-%20To%20Update.xlsx&action=default&mobileredirect=true) into a new, separate Excel and **save it as a CSV**.
+2. Within the contacts collection in the CMS, search for the appropriate keyword. 
+* For example, if you are updating Onshore Production contacts, search for onshore. 
+* Since we have around 600 contacts, be patient with the collection loading. 
+![Image of the contacts collection with contacts filtered to the "onshore" keyword.](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/bulkcontact1.png)
+3. Once the search has loaded and only showing results for your keyword, check to make sure the number of contacts listed in the CMS results match the contacts listed in your CSV file.
+* If the numbers do not match, check both the CMS and your CSV to understand why. 
+* In the CMS, there might be contacts with draft or archived status that might need to be deleted.
+* In the CSV, you can double check with DISC to see if additional contacts have been added or if some have been removed.
+![Image of the contacts collection with contacts filtered to the "onshore" keyword and the item count highlighted.](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/bulkcontact2.png)
+4. Once you have the contact count reconciled, delete the old contacts in the CMS. 
+* To bulk delete, click the box to the left of “Date Uploaded” and then click the trash can icon to the right of the search
+![Image of the contacts collection with the bulk update box and delete button highlighted.](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/bulkcontact3.png)
+* You will then get a confirmation window. When you are 100% sure you want to delete, press the red delete button. 
+![Image of the delete confirmation window](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/bulkcontact4.png)
+5. Next, import your CSV.
+* Click the expand arrow on the Import/Export option in the right-hand menu. 
+* Drag and drop your file into the Import bar and then click “Start Import”.
+* The CSV contacts will be imported into the CMS.
+![Image of the import/export option](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/bulkcontact5.png)
+6. All the new imports are in draft status. To bulk update the statuses to Published:
+* Click the box to the left of “Date Uploaded” and then click the pencil icon to the right of the search.
+* In the batch edit box, click the check box next to Status and set the status to Published. 
+* Click the purple check button to save your work. 
+![Image of the batch edit window](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/bulkcontact6.png)
+7. Check the dev site to make sure your updates are displayed.
+8. Send the dev site to the SME for approval.
+9. Once the SME approves, trigger the CircleCi pipeline for onrr.gov main to update the live site.
+10. Check the live site before letting the SME know changes are live.
+
 
 # Handbooks
 ## Updating table of contents
