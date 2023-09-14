@@ -795,7 +795,7 @@ There are 4 contact groups that DISC requests ODDD to update: Royalty, Offshore 
 3. Once the search has loaded and only showing results for your keyword, check to make sure the number of contacts listed in the CMS results match the contacts listed in your CSV file.
   * If the numbers do not match, check both the CMS and your CSV to understand why. 
   * In the CMS, there might be contacts with draft or archived status that might need to be deleted.
-  * In the CSV, you can double check with DISC to see if additional contacts have been added or if some have been removed.
+  * In the CSV, you can double check with DISC to see if additional contacts have been added or if some have been removed. DISC usually highlights the cells that they have changed. 
 ![Image of the contacts collection with contacts filtered to the "onshore" keyword and the item count highlighted.](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/bulkcontact2.png)
 4. Once you have the contact count reconciled, delete the old contacts in the CMS. 
   * To bulk delete, click the box to the left of “Date Uploaded” and then click the trash can icon to the right of the search
