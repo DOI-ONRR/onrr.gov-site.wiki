@@ -806,7 +806,9 @@ There are 4 contact groups that DISC requests ODDD to update: Royalty, Offshore 
   * Click the expand arrow on the Import/Export option in the right-hand menu. 
   * Drag and drop your file into the Import bar and then click “Start Import”.
   * The CSV contacts will be imported into the CMS.
+
 ![Image of the import/export option](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/bulkcontact5.png)
+
 6. All the new imports are in draft status. To bulk update the statuses to Published:
   * Click the box to the left of “Date Uploaded” and then click the pencil icon to the right of the search.
   * In the batch edit box, click the check box next to Status and set the status to Published. 
