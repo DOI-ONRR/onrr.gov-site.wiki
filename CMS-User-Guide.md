@@ -816,7 +816,7 @@ There are 4 contact groups that DISC requests ODDD to update: Royalty, Offshore 
 ![Image of the batch edit window](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/bulkcontact6.png)
 7. Check the dev site to make sure your updates are displayed.
 8. Send the dev site to the SME for approval.
-9. Once the SME approves, trigger the CircleCi pipeline for onrr.gov main to update the live site.
+9. Once the SME approves, you can either use the Publish Flow function or trigger the CircleCi pipeline for onrr.gov main to update the live site. If there are hundreds of updates made, triggering CircleCi is usually more efficient. 
 10. Check the live site before letting the SME know changes are live.
 
 
