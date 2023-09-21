@@ -12,7 +12,7 @@
     + [Differentiating text](#Differentiating-text)
     + [Footnotes](#footnotes)
     + [Glossary items](#glossary-items)
-    + [Hyperlinks](#hyperlinks)
+    + [Hyperlinks](#links)
     + [Numbers](#numbers)
     + [Punctuation](#punctuation)
     + [Subscript and superscript](#subscript-and-superscript)
@@ -50,13 +50,7 @@ We also design with reading level in mind.  We use the free [Hemingway Editor](h
 
 ### Accessibility
 
-- Government websites are accessed by people with all backgrounds. It’s important to be inclusive in language and design. 
-- “See” and “view” assume sightedness. Many users read websites with screen readers. Instead, use words like “show,” and “open.” 
-- Avoid directional words like “above” and “below,” which hold no meaning to users reading on a screenreader.
-- Use descriptive links instead of 'click here' or 'read more.' People using screenreaders can survey just the links on the page, and could hear "Link, click here" over and over again. Use descriptive links instead, such as '[See this year's revenue data,](https://revenuedata.doi.gov/explore/#revenue)' instead of 'To see this year's revenue data, [click here](https://revenuedata.doi.gov/explore/#revenue).'
-- Use [semantic markup](https://accessibility.18f.gov/headings/) to create tables, flowcharts, and other site content, even if the original is an image. Text in images isn't accessible and often requires extensive `alt` text to make accessible.
-- Use `alt` text for all images that convey meaningful information. `Alt` text can be omitted in cases where images or icons are visually decorative and provide no meaningful information to the user (in those cases, you should ask if the image or icon is worth using at all).
-- Try not to publish content in the form of PDF files if there's an alternative. The content in PDF documents is not predictably structured, since they can be generated from multiple source documents using various software. PDF's comprised of scanned pages are _not_ accessible, unless they have been processed with [text recognition](https://en.wikipedia.org/wiki/Optical_character_recognition).
+We have written [accessibility guidance](https://github.com/DOI-ONRR/nrrd/wiki/Accessibility)
 
 ### Designing for Cognitive Disabilities
 
@@ -108,9 +102,7 @@ More than any other writing technique, using active voice and specifying who is 
 
 ### Alt text
 
-Alt text adds a caption or description of a photo.  This helps to add context and detail, and is especially helpful for users who are blind.  Alt text is picked up by screen reading software and communicates the description of the image out loud.
-
-Writing alt text is inclusive design, so be sure to keep the purpose of your alt text in mind.  Alt text should be simple, informative and concise, but does not need to be short.  It is alright to allow up to six or even eight sentences to describe the contents of an image.
+We cover alt text in our [accessibility guidance](https://github.com/DOI-ONRR/nrrd/wiki/Accessibility)
 
 
 ### Bulleted lists
@@ -182,8 +174,7 @@ _Avoid using footnotes if another pattern can be used to achieve the same or sim
 
 ### Links
 
-- Keep links as content-rich as possible. Use descriptive links (see the [accessibility](#accessibility) section).
-- When a term with an acronym is linked (e.g., `Multi-Stakeholder Group (MSG)`), only the main term should be part of the link.
+We cover links in our [accessibility guidance](https://github.com/DOI-ONRR/nrrd/wiki/Accessibility).
 
 ### Numbers
 
