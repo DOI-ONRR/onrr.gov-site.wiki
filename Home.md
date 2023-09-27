@@ -17,7 +17,7 @@ To read a full history of ODDD's project background, please see the [NRRD wiki](
 
 ## Participating in User Research
 
-Our team follows [user-centered design and development practices](https://github.com/ONRR/nrrd/wiki/User-Centered-Design-Process) as best we can. We’re always looking for research participants to help us improve the site for users. If you’re interested in participating in a user research interview, please email us at onrrweb@onrr.gov.
+Our team follows [human centered design and development practices](https://github.com/DOI-ONRR/research/wiki/Human-centered-design-process) as best we can. We’re always looking for research participants to help us improve the site for users. If you’re interested in participating in a user research interview, please email us at onrrweb@onrr.gov.
 
 ## Team
 
