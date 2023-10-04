@@ -136,7 +136,7 @@ Oct 2021|[Oct 2021 Dashboard](https://github.com/ONRR/research/blob/main/onnr-do
 ## Referrers
 | Month | Referrer | Sessions | 
 | :----- | :---------------- | :-------- |
-| Sep 2023 |Direct<br>Google<br>Bing|8,840<br>3,825<br>2,303|
+| Sep 2023 |Direct<br>Google<br>Bing|9,612<br>3,825<br>2,303|
 | Aug 2023 |Direct<br>Google<br>Bing|12,395<br>4,566<br>2,970|
 | Jul 2023 |Direct<br>Google<br>Bing|9,754<br>3,643<br>2,240|
 | Jun 2023 |Direct<br>Google<br>Bing|10,587<br>4,158<br>2,466|
@@ -299,7 +299,7 @@ Percentages are percentages of total sessions.  Browsers used by 10% or more of 
 ## Site Searches
 | Month | Total Unique Searches | Top Terms | 
 | :----- | :--------------------- | :--------- | 
-| Sep 2023|1,248|emarf (50), product codes (12), interest (12)|
+| Sep 2023|1,284|emarf (50), product codes (12), interest (12)|
 | Aug 2023|1,905|emarf (47), ecommerce (45), 4444 (33)|
 | Jul 2023|1,283|ecommerce (48), emarf (16), 2014 (15)|
 | Jun 2023|1,653|emarf (47), ecommerce (29), ogor (18)|
