@@ -71,7 +71,7 @@ Oct 2021|[Oct 2021 Dashboard](https://github.com/ONRR/research/blob/main/onnr-do
 ## Landing Pages 
 | Month | Top Landing Pages | Sessions | 
 | :----- | :---------------- | :-------- |
-| August 2023| (not set) <br> [Homepage](https://www.onrr.gov/) <br>  [Valuation](https://www.onrr.gov/references/valuation)|15,898<br>12,652<br>928|
+| September 2023| (not set) <br> [Homepage](https://www.onrr.gov/) <br>  [Valuation](https://www.onrr.gov/references/valuation)|15,898<br>12,652<br>928|
 | August 2023| [Homepage](https://www.onrr.gov/) <br> (not set) <br> [Valuation](https://www.onrr.gov/references/valuation)|15,992<br>12,217<br>1,115|
 | July 2023| [Homepage](https://www.onrr.gov/) <br> (not set) <br> [Valuation](https://www.onrr.gov/references/valuation)|12,914<br>10,345<br>1,216|
 | June 2023| [Homepage](https://www.onrr.gov/) <br> (not set) <br> [Valuation](https://www.onrr.gov/references/valuation)|14,027<br>9,741<br>1,356|
