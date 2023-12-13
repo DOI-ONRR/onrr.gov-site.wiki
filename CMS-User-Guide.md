@@ -687,6 +687,9 @@ Note: if you need to update any of the prices, you will need to enter the data p
 # Contacts
 ## Adding a new contact in the collection
 Adding new contacts should only be done by the ODDD team.
+
+For Github issues that involve updating contacts, use the "Contact Info" label.
+
 1. Navigate to the Contacts collection
 2. Click on the “Plus” to add a new item as shown below: 
 ![Image of the main CMS page, with the Contacts location and Plus button highlighted.](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/Contacts_ContactsCollection.png) 
