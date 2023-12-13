@@ -1,5 +1,7 @@
 This page is to track site analytics. 
 
+Use the "Metrics" label for Github issues related to pulling and presenting analytics.
+
 Monthly analytics from October 2022 - Present are here. Please check our [analytics archive](https://github.com/ONRR/onrr.gov-site/wiki/analytics-archive) for monthly analytics from October 2018 - September 2022.
 
 ## Users, sessions & page views
