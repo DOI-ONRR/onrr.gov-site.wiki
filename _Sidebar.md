@@ -12,7 +12,6 @@
 
 #### Using GitHub
 * [Getting started with GitHub](Using-github)
-* [GitHub labels](Github-Labels)
 
 #### Legacy site
 * [How to update onrr.gov legacy site](How-to-Update-ONRR.gov)
