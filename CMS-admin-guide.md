@@ -1,5 +1,7 @@
 This is a guide for CMS Administrators to document troubleshooting and problem-solving processes.
 
+Use the label "CMS" on Github issues that involve admin changes or developer work on the CMS.
+
 # Directus pagination issues
 * Directus has a feature where it creates pagination in pages where there are many instances of content/card/tab/accordion blocks. This feature removes all the manual organizing we do within a page, so we need to increase the limit of block instances allowed within a page.
 * In order to increase the number of instances that can be on a page, within the CMS go to:
