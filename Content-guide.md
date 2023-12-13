@@ -32,6 +32,8 @@ This content guide builds on the [18F Content Guide](https://content-guide.18f.g
 
 We generally follow the [Chicago Manual of Style](https://www.chicagomanualofstyle.org/book/ed17/frontmatter/toc.html).
 
+When updating or adding content, add the "Content" label to your Github issue. Also add the "Enhancement or "Maintenance" label, based on the context of the changes being made.
+
 ### Inclusive design principles 
 
 Not all corners of the internet are accessible to everyone. We design inclusively to communicate to users that we want them to be able to use our services regardless of ability level.  It says a lot to someone with deteriorating eyesight when you go out of your way to include them.
