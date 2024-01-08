@@ -1,9 +1,9 @@
-We use GitHub to manage our workflow and keep track of our updates to the website. While it might be a new tool for you, it helps us to organize and manage our work. You can always see requests you've made and who is assigned to work on your issue. Please reach out to any team member if you need assistance working with GitHub via GitHub or by email at onrrweb@onrr.gov.
+We use GitHub to manage our workflow and keep track of our updates to the website. While it might be a new tool for you, it helps us to organize and manage our work. You can always see requests you've made and who is assigned to work on your issue. Please reach out to any team member if you need assistance working with GitHub by email at onrrweb@onrr.gov.
 
 ## Setting up a GitHub account
 
 ### Create an account
-Follow the directions on github to [create an account](https://github.com/join?source=header-home).
+Follow the directions on github to [create an account](https://docs.github.com/en/get-started/quickstart/creating-an-account-on-github).
 
 ### Sign up for email notifications
 Once you set up your account, [sign up](https://github.com/settings/notifications) for email notifications so you will receive notification of anything related to an issue you created or if someone else needs your help or review of an issue.  
