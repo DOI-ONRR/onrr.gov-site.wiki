@@ -109,7 +109,7 @@ Oct 2022|[Oct 2022 Dashboard](https://github.com/ONRR/research/blob/main/onnr-do
 ## Referrers
 | Month | Referrer | Sessions | 
 | :----- | :---------------- | :-------- |
-| Jan 2024 |Direct<br>Google<br>Bing|18,836<br>2,456<br>1,272|
+| Jan 2024 |Direct<br>Google<br>Bing|18,836<br>2,465<br>1,272|
 | Dec 2023 |Direct<br>Google<br>Bing|15,397<br>1,970<br>1,179|
 | Nov 2023 |Direct<br>Google<br>Bing|9,590<br>3,490<br>2,246|
 | Oct 2023 |Direct<br>Google<br>Bing|10,388<br>3,961<br>2,403|
@@ -135,7 +135,7 @@ Oct 2022|[Oct 2022 Dashboard](https://github.com/ONRR/research/blob/main/onnr-do
 Percentage of users.
 | Month | Desktop | Tablet | Mobile | 
 | :----- | :------- | :------ | :------ |
-| Jan 2024| 93.94% | 0.12% | 5.94% |
+| Jan 2024| 93.94% | 0.13% | 5.94% |
 | Dec 2023| 93.40% | 0.13% | 6.47% |
 | Nov 2023| 94.38% | 0.22% | 5.41% |
 | Oct 2023| 94.74% | 0.10% | 5.16% |
