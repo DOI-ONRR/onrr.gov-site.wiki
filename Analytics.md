@@ -113,7 +113,7 @@ Oct 2022|[Oct 2022 Dashboard](https://github.com/ONRR/research/blob/main/onnr-do
 ## Referrers
 | Month | Referrer | Sessions | 
 | :----- | :---------------- | :-------- |
-| Feb 2024 |Direct<br>Google<br>Bing|16,774<br>2,367<br>11,096|
+| Feb 2024 |Direct<br>Google<br>Bing|16,774<br>2,367<br>1,096|
 | Jan 2024 |Direct<br>Google<br>Bing|18,836<br>2,465<br>1,272|
 | Dec 2023 |Direct<br>Google<br>Bing|15,397<br>1,970<br>1,179|
 | Nov 2023 |Direct<br>Google<br>Bing|9,590<br>3,490<br>2,246|
@@ -220,7 +220,7 @@ Percentages are percentages of total sessions.  Browsers used by 10% or more of 
 ## Outbound Links
 | Month | Top Links | Count | 
 | :----- | :--------------------- | :--------- |
-| Feb 2024|[eCommerce](https://onrrreporting.onrr.gov)<br>[WebCenter Portal](https://portal.onrr.gov)<br>[emarf](https://emarf.onrr.gov) |7,301<br>54,565<br>259|
+| Feb 2024|[eCommerce](https://onrrreporting.onrr.gov)<br>[WebCenter Portal](https://portal.onrr.gov)<br>[emarf](https://emarf.onrr.gov) |7,301<br>4,565<br>259|
 | Jan 2024|[eCommerce](https://onrrreporting.onrr.gov)<br>[WebCenter Portal](https://portal.onrr.gov)<br>[emarf](https://emarf.onrr.gov) |8,829<br>5,042<br>398|
 | Dec 2023|[eCommerce](https://onrrreporting.onrr.gov)<br>[WebCenter Portal](https://portal.onrr.gov)<br>[emarf](https://emarf.onrr.gov) |3,255<br>1,369<br>108|
 | Nov 2023|[Natural Resource Revenue Data](https://revenuedata.doi.gov)<br>[eCommerce](https://onrrreporting.onrr.gov)<br>[Department of the Interior](https://doi.gov) |24<br>9<br>4| 
