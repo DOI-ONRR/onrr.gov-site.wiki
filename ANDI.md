@@ -8,7 +8,13 @@ The Trusted Tester training requires installing ANDI (Accessible Name & Descript
 5. Click New snippet to create a new snippet.
 5. Right-click it and select Rename, type ANDI and then press Enter.
 6. Copy & paste ANDI’s JavaScript URL into the Code Editor pane. 
-javascript:void((function(){andiScript=document.createElement(‘script’);andiScript.setAttribute(‘src’,’[https://www.ssa.gov/accessibility/andi/andi.js’](https://www.ssa.gov/accessibility/andi/andi.js'));document.body.appendChild(andiScript)})());
+```
+javascript:void((function(){
+  andiScript=document.createElement('script');
+  andiScript.setAttribute('src', 'https://www.ssa.gov/accessibility/andi/andi.js');
+  document.body.appendChild(andiScript)
+})());
+```
 7. Press Ctrl + Enter on your keyboard, to save the ANDI snippet and run it.
 
 **To launch ANDI to evaluate a webpage:**
