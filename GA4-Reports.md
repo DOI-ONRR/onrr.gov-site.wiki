@@ -28,4 +28,9 @@ DAP is constantly improving GA4. Some of our GA4 metrics still need improvement.
 
 * **Downloads:** This was an ongoing DAP developer issue, but as of March 24 I believe it has been fixed!
 * **Outbound Links:** This was an ongoing DAP developer issue, but as of March 24 I believe it has been fixed!
-* **Site Searches:** We have to view this in the Gov-Wide profile (Not DOI-Agency or ODDD). DAP is working on a fix.
+* **Site Searches:** We have to view this in the Gov-Wide profile (Not DOI-Agency or ODDD). DAP is working on a fix. We are still going to utilize search.gov even if GA4 metrics start being more accurate. 
+
+### Site Searches
+* Data is available from search.gov. https://search.usa.gov/login, which you have to have an account for.
+* For total searches, login to search.gov and go Analytics -> set month -> generate report. 
+* To get Total Unique Searches, go to Monthly Reports and select the correct month.
