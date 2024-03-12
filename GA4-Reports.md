@@ -10,7 +10,7 @@
 
 Below is a table showing the details of the analytics we pull every month. Each metric is within a separate tab of the Exploration.
 
-**Metric**|**Rows**|**Columns**|**Values**|**Filters **
+**Metric**|**Rows**|**Columns**|**Values**|**Filters**
 :-----:|:-----:|:-----:|:-----:|:-----:
 Pageviews, Sessions, Users|Landing page + query string| |Views, Sessions, Total users|Hostname contains onrr.gov
 Landing Page|Landing page + query string| |Sessions|Hostname contains onrr.gov
