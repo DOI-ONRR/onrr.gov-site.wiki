@@ -1,0 +1,31 @@
+# DAP - GA4 Reports for [onrr.gov](https://www.onrr.gov/).
+
+* Navigate to the "Explore" section of Google Analytics.
+* Make sure you are in the "ONRR: Open Data, Design, & Development" property
+* Within this property, you will see a shared Exploration titled "ONRR Monthly Analytics"
+* Click on this "ONRR Monthly Analytics" Exploration to view the monthly analytics. 
+* Be sure to update the date range to the correct month.
+
+## Exploration details
+
+Below is a table showing the details of the analytics we pull every month. Each metric is within a separate tab of the Exploration.
+
+**Metric**|**Rows**|**Columns**|**Values**|**Filters **
+:-----:|:-----:|:-----:|:-----:|:-----:
+Pageviews, Sessions, Users|Landing page + query string| |Views, Sessions, Total users|Hostname contains onrr.gov
+Landing Page|Landing page + query string| |Sessions|Hostname contains onrr.gov
+Most Viewed Pages|Landing page + query string| |Views|Hostname contains onrr.gov
+Referring Pages|Page Referrer| |Sessions, Entrances|Hostname contains onrr.gov
+Devices|Device Category| |Total Users|Hostname contains onrr.gov
+Browsers|Browser + Device Category| |Sessions|Hostname contains onrr.gov
+Downloads|Event Name & File Name| |Event Count|Hostname contains onrr.gov; Event name contains file_download
+Outbound Links|Event Name & Outbound & Link URL| |Event Count|Hostname contains onrr.gov; Event name exactly matches click
+Site Searches|Event Name & Serch Term| |Event Count|Page path + query string contains affiliate=onrr.gov; Event name exactly matches view_search_results
+
+## Notes on specific metrics
+
+DAP is constantly improving GA4. Some of our GA4 metrics still need improvement. Here are details.
+
+* **Downloads:** This was an ongoing DAP developer issue, but as of March 24 I believe it has been fixed!
+* **Outbound Links:** This was an ongoing DAP developer issue, but as of March 24 I believe it has been fixed!
+* **Site Searches:** We have to view this in the Gov-Wide profile (Not DOI-Agency or ODDD). DAP is working on a fix.
