@@ -145,7 +145,7 @@ Oct 2022|[Oct 2022 Dashboard](https://github.com/ONRR/research/blob/main/onnr-do
 Percentage of users.
 | Month | Desktop | Tablet | Mobile | 
 | :----- | :------- | :------ | :------ |
-| mar 2024| 92.00% | 0.38% | 7.72% |
+| Mar 2024| 92.00% | 0.38% | 7.72% |
 | Feb 2024| 92.18% | 0.22% | 7.65% |
 | Jan 2024| 93.94% | 0.13% | 5.94% |
 | Dec 2023| 93.40% | 0.13% | 6.47% |
