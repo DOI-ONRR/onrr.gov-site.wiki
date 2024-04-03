@@ -27,7 +27,7 @@ Site Searches|Event Name & Serch Term| |Event Count|Page path + query string con
 DAP is constantly improving GA4. Some of our GA4 metrics still need improvement. Here are details.
 
 * **Downloads:** This was an ongoing DAP developer issue, but as of March 24 I believe it has been fixed!
-* **Outbound Links:** This was an ongoing DAP developer issue, but as of March 24 I believe it has been fixed!
+* **Outbound Links:** This is an ongoing DAP developer issue. GA360 and DOI Agency Property are similar. The ODDD property is getting the same hits but event count is very different.
 * **Site Searches:** We have to view this in the Gov-Wide profile (Not DOI-Agency or ODDD). DAP is working on a fix. We are still going to utilize search.gov even if GA4 metrics start being more accurate. 
 
 ### Site Searches
