@@ -2,13 +2,13 @@
 
 * Navigate to the "Explore" section of Google Analytics.
 * Make sure you are in the "ONRR: Open Data, Design, & Development" property
-* Within this property, you will see a shared Exploration titled "ONRR Monthly Analytics"
-* Click on this "ONRR Monthly Analytics" Exploration to view the monthly analytics. 
+* Within this property, you will see a shared exploration titled "ONRR Monthly Analytics"
+* Click on this "ONRR Monthly Analytics" exploration to view the monthly analytics. 
 * Be sure to update the date range to the correct month.
 
 ## Exploration details
 
-Below is a table showing the details of the analytics we pull every month. Each metric is within a separate tab of the Exploration.
+Below is a table showing the details of the analytics we pull every month. Each metric is within a separate tab of the exploration.
 
 **Metric**|**Rows**|**Columns**|**Values**|**Filters**
 :-----:|:-----:|:-----:|:-----:|:-----:
