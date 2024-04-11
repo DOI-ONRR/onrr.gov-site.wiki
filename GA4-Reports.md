@@ -1,4 +1,4 @@
-# DAP - GA4 Reports for [onrr.gov](https://www.onrr.gov/).
+# DAP - GA4 reports for [onrr.gov](https://www.onrr.gov/).
 
 * Navigate to the "Explore" section of Google Analytics.
 * Make sure you are in the "ONRR: Open Data, Design, & Development" property
