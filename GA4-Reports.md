@@ -20,14 +20,14 @@ Devices|Device Category| |Total Users|Hostname contains onrr.gov
 Browsers|Browser + Device Category| |Sessions|Hostname contains onrr.gov
 Downloads|Event Name & File Name| |Event Count|Hostname contains onrr.gov; Event name contains file_download
 Outbound Links|Event Name & Outbound & Link URL| |Event Count|Hostname contains onrr.gov; Event name exactly matches click
-Site Searches|Event Name & Serch Term| |Event Count|Page path + query string contains affiliate=onrr.gov; Event name exactly matches view_search_results
+Site Searches|Event Name & Search Term| |Event Count|Page path + query string contains affiliate=onrr.gov; Event name exactly matches view_search_results
 
 ## Notes on specific metrics
 
 DAP is constantly improving GA4. Some of our GA4 metrics still need improvement. Here are details.
 
 * **Downloads:** This was an ongoing DAP developer issue, but as of March 24 I believe it has been fixed!
-* **Outbound Links:** This is an ongoing DAP developer issue. GA360 and DOI Agency Property are similar. The ODDD property is getting the same hits but event count is very different.
+* **Outbound Links:** This is an ongoing DAP developer issue. UA and DOI Agency Property are similar. The ODDD property is getting the same hits but event count is very different.
 * **Site Searches:** We have to view this in the Gov-Wide profile (Not DOI-Agency or ODDD). DAP is working on a fix. We are still going to utilize search.gov even if GA4 metrics start being more accurate. 
 
 ### Site Searches
