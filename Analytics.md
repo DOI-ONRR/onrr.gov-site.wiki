@@ -180,7 +180,7 @@ Percentages are percentages of total sessions.  Browsers used by 10% or more of 
 
 | Month | Desktop Browsers | Mobile Browsers | Tablet Browsers |
 | :---- | :--------------- | :-------------- | :-------------- | 
-| Apr 2024 |**Edge (47.99%)** <br> **Chrome (46.17%)** <br> Firefox (1.14%) | Safari (2.05%) <br> Chrome (1.18%) |  |
+| Apr 2024 |**Edge (48.22%)** <br> **Chrome (46.17%)** <br> Firefox (1.14%) | Safari (2.05%) <br> Chrome (1.18%) |  |
 | Mar 2024 |**Edge (47.66%)** <br> **Chrome (45.89%)** <br> Firefox (1.34%) | Safari (2.16%) <br> Chrome (1.57%) |  |
 | Feb 2024 |**Chrome (45.74%)** <br> **Edge (45.72%)** <br> Safari (1.93%) <br> Firefox (1.00%)| Safari (1.93%) <br> Chrome (1.57%) |  |
 | Jan 2024 |**not set (38.80%)** <br> **Chrome (29.20%)** <br> **Edge (27.43%)** <br> Safari (1.79%) | Safari (1.07%) |  |
