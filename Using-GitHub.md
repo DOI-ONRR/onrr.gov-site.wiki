@@ -14,7 +14,7 @@ When you need to make an update to the site, go into GitHub and [create a new is
 
 ### ODDD's process once a request is received:
 * The request is submitted through GitHub.
-* ODDD’s supervisor assigns the issue to someone in our team.
+* ODDD’s supervisor assigns the issue to an ODDD team member.
 * The assignee checks details of the request and checks accessibility if any documents are included.
 * If the document contains accessibility errors, we ask that it gets corrected.
 * If the document is accessible, we make the update in the development website.
