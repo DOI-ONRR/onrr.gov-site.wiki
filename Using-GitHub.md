@@ -12,7 +12,7 @@ Once you set up your account, [sign up](https://github.com/settings/notification
 
 When you need to make an update to the site, go into GitHub and [create a new issue](https://github.com/ONRR/onrr.gov-site/issues/new). GitHub has [instructions on creating issues](https://help.github.com/en/github/managing-your-work-on-github/creating-an-issue) if you need more help.
 
-### ODDD's process once a request is received
+### ODDD's process once a request is received:
 * The request is submitted through GitHub.
 * ODDD’s supervisor assigns the issue to someone in our team.
 * The assignee checks details of the request and checks accessibility if any documents are included.
