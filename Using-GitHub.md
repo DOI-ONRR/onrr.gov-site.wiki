@@ -13,15 +13,15 @@ Once you set up your account, [sign up](https://github.com/settings/notification
 When you need to make an update to the site, go into GitHub and [create a new issue](https://github.com/ONRR/onrr.gov-site/issues/new). GitHub has [instructions on creating issues](https://help.github.com/en/github/managing-your-work-on-github/creating-an-issue) if you need more help.
 
 ### ODDD's process once a request is received
-* The request is submitted through GitHub
-* ODDD’s supervisor assigns the issue to someone in our team
-* The assignee checks details of the request and checks accessibility if any documents are included 
-* If the document contains accessibility errors, we ask that it gets corrected 
-* If the document is accessible, we make the update in the development website
-* We tag you in the issue with a link to the dev site to request your approval
-* Once we receive approval, we publish the update to the live site 
-* Once the update is live, we notify the requestor
-* We make sure the update looks accurate on the live site before closing the issue
+* The request is submitted through GitHub.
+* ODDD’s supervisor assigns the issue to someone in our team.
+* The assignee checks details of the request and checks accessibility if any documents are included.
+* If the document contains accessibility errors, we ask that it gets corrected.
+* If the document is accessible, we make the update in the development website.
+* We tag you in the issue with a link to the dev site to request your approval.
+* Once we receive approval, we publish the update to the live site.
+* Once the update is live, we notify the requestor.
+* We make sure the update looks accurate on the live site before closing the issue.
 
 
 ## Best practices for writing your GitHub requests
