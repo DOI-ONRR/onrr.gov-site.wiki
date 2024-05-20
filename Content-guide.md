@@ -104,7 +104,7 @@ More than any other writing technique, using active voice and specifying who is 
 
 ### Alt text
 
-We cover alt text in our [accessibility guidance](https://github.com/DOI-ONRR/nrrd/wiki/Accessibility)
+We cover alt text in our [accessibility guidance](https://github.com/DOI-ONRR/nrrd/wiki/Accessibility).
 
 
 ### Bulleted lists
