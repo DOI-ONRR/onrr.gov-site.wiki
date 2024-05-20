@@ -151,7 +151,7 @@ For this behavior to work, the numbers cannot be separated by other elements. Th
 
 ### Differentiating text
 
-On occasion, you will need to differentiate text within a paragraph.  One example of this is a bill's regular text, along with amendments and corrections (for example, the [updates to FOGRMA](https://www.onrr.gov/Laws_R_D/PubLaws/PL97451.htm)).
+On occasion, you will need to differentiate text within a paragraph.  One example of this is a bill's regular text, along with amendments and corrections (for example, the [updates to FOGRMA](https://www.onrr.gov/references/statutes/fogrma-amendments)).
 
 To do this:
 * Text #1, the main text, is kept as regular text.  It is not bold or italic and is black in color.
