@@ -52,7 +52,7 @@ We also design with reading level in mind.  We use the free [Hemingway Editor](h
 
 ### Accessibility
 
-We have written [accessibility guidance](https://github.com/DOI-ONRR/nrrd/wiki/Accessibility)
+We have written [accessibility guidance](https://github.com/DOI-ONRR/nrrd/wiki/Accessibility).
 
 ### Designing for Cognitive Disabilities
 
