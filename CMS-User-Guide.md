@@ -45,7 +45,7 @@ To create a new webpage:
 ![Image of the ‘Creating Item in Pages’ display, showing the sections described in Step 4 below](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/webpage_2.png)
 
 4. Fill out the following information:
-    - Set the Status to ‘Published’  
+    - Set the Status to "Published"
         - Note: this might change soon
     - Set an appropriate webpage title
     - Set the slug to what you want to url title to be
