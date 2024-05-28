@@ -29,8 +29,8 @@ When you are typing out your GitHub request, please keep in mind that the ODDD t
 
 For a request's timeline, we will work on your request as soon as possible. We ask that you allow 24 hours for your request to be completed to account for other work priorities and staffing resources on our team. 
 
-### Make sure your content is 508-compliant:
-* Any content you want added/updated to the site needs to be Section 508 Compliant.
+### Make sure your content is Section 508-compliant:
+* Any content you want added/updated to the site needs to be [Section 508 Compliant](https://www.section508.gov/).
 * Please do accessibility checks and make sure your content passes those checks BEFORE submitting a GitHub request.
 * Here are our instructions for [checking PDF accessibility](https://github.com/ONRR/onrr.gov-site/wiki/Checking-the-accessibility-of-a-PDF).
 * If your content is not accessible, you are required to make it accessible before we can post it on the website. Please refer to our [accessibility policy](https://github.com/ONRR/onrr.gov-site/wiki/Accessibility-Policy).
