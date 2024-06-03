@@ -66,7 +66,7 @@ Oct 2022|[Oct 2022 Dashboard](https://github.com/ONRR/research/blob/main/onnr-do
 ## Landing Pages 
 | Month | Top Landing Pages | Sessions | 
 | :----- | :---------------- | :-------- |
-| May 2024| [Homepage](https://www.onrr.gov/) <br> (not set) <br>  [Reporting](https://www.onrr.gov/reporting)|12,254<br>2,1452<br>596|
+| May 2024| [Homepage](https://www.onrr.gov/) <br> (not set) <br>  [Reporting](https://www.onrr.gov/reporting)|12,254<br>2,145<br>596|
 | April 2024| [Homepage](https://www.onrr.gov/) <br> (not set) <br>  [Training Schedule](https://www.onrr.gov/references/training?tabs=training-schedule)|12,783<br>2,012<br>664|
 | March 2024| [Homepage](https://www.onrr.gov/) <br> (not set) <br>  [Valuation-NYMEX](https://www.onrr.gov/references/valuation?tabs=pricing,nymex-oil-prices)|11,456<br>1,806<br>430|
 | February 2024| [Homepage](https://www.onrr.gov/) <br> (not set) <br>  [Valuation-NYMEX](https://www.onrr.gov/references/valuation?tabs=pricing,nymex-oil-prices)|11,781<br>1,884<br>475|
@@ -273,7 +273,7 @@ Percentages are percentages of total sessions.  Browsers used by 10% or more of 
 ## Site Searches
 | Month | Total Unique Searches | Top Terms | 
 | :----- | :--------------------- | :--------- |
-| May 2024|1,634|training (32), emarf (31), 4444 (29), 2014 (14), cross reference (14)| 
+| May 2024|1,634|training (31), emarf (31), 4444 (29), 2014 (14), cross reference (14)| 
 | Apr 2024|1,490|emarf (38), 2014 (24), 4444 (18), payor handbook volume iii (16)|
 | Mar 2024|1,278|emarf (28), 4444 (15), ogor (14), mart (14)|
 | Feb 2024|1,243|redacted_phone (19), emarf (18), ogor (12)|
