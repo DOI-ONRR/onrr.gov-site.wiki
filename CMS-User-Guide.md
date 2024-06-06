@@ -627,6 +627,7 @@ Note: this is a general description of how to update a collection; while the ima
 
 7. Remember to click all “Check Mark” buttons at the top right to save your work!
 8. Repeat steps 1-5 for each month that you are adding to the site
+9. Newly uploaded files will be at the bottom of the list. Move the new files to the top of the list, so they are in chronological order going backward from the most recent month.
 
 ## Indian Gas Index Zone Pricing
 
@@ -646,6 +647,7 @@ Note: this is a general description of how to update a collection; while the ima
     - Once the spreadsheet is uploaded, click the “Check Mark” at the top of the page, and all data should auto-populate
 5.  Remember to click all “Check Mark” buttons at the top right to save your work!
 6.  Repeat steps 1-5 for each month that you are adding to the site. 
+7.  Newly uploaded files will be at the bottom of the list. Move the new files to the top of the list, so they are in chronological order going backward from the most recent month.
 
 ## IBMP Pricing
 
@@ -664,6 +666,7 @@ Note: this is a general description of how to update a collection; while the ima
     - Once the spreadsheet is uploaded, click the “Check Mark” at the top of the page, and all data should auto-populate
 5.  Remember to click all “Check Mark” buttons at the top right to save your work!
 6.  Repeat steps 1-5 for each month that you are adding to the site.
+7.  Newly uploaded files will be at the bottom of the list. Move the new files to the top of the list, so they are in chronological order going backward from the most recent month.
 Note: if you need to update any of the prices, you will need to enter the data points manually or delete the month(s) that need to be updated and then go through steps 1-5 for each month you need to update.  
 
 ## NYMEX Pricing
@@ -683,6 +686,7 @@ Note: if you need to update any of the prices, you will need to enter the data p
     - Once the spreadsheet is uploaded, click the “Check Mark” at the top of the page, and all data should auto-populate
 5.  Remember to click all “Check Mark” buttons at the top right to save your work!
 6.  Repeat steps 1-5 for each month that you are adding to the site. 
+7.  Newly uploaded files will be at the bottom of the list. Move the new files to the top of the list, so they are in chronological order going backward from the most recent month.
 
 # Contacts
 ## Adding a new contact in the collection
