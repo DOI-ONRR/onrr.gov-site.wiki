@@ -416,6 +416,7 @@ To add PDFs, Microsoft, text, and other documents:
 8. Your document is now uploaded properly
 9. You can search for and edit documents within the File Library
     - When you use the "Replace File" function, the file being replaced will be removed from the CMS and the new file will be live on the website right away. 
+10. When you update an existing document PLEASE keep the same document name that's in the CMS, even if the SME submits it under a new document name. If they submit an existing doc under a new document name, PLEASE save and rename it to what's in the CMS before uploading. This will prevent future broken links if you do not update the file name in each webpage location.
   
 
 
