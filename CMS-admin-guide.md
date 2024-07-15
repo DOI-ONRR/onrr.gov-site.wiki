@@ -2,6 +2,14 @@ This is a guide for CMS Administrators to document troubleshooting and problem-s
 
 Use the label "CMS" on Github issues that involve admin changes or developer work on the CMS.
 
+# CircleCI publication flow process
+ODDD uses [CircleCI](https://app.circleci.com/pipelines/github/DOI-ONRR) to publish updates from dev to the live site. Here are current instructions for this publication process
+* Navigate to ODDD's [CircleCI account](https://app.circleci.com/pipelines/github/DOI-ONRR).
+* Use the filters to select:
+    * Project: onrr.gov site
+    * Branch: main
+
+
 # Directus pagination issues
 * Directus has a feature where it creates pagination in pages where there are many instances of content/card/tab/accordion blocks. This feature removes all the manual organizing we do within a page, so we need to increase the limit of block instances allowed within a page.
 * In order to increase the number of instances that can be on a page, within the CMS go to:
