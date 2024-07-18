@@ -28,7 +28,7 @@ For all documents, make sure it passes the document type’s automated testing. 
 ## Tagging within PDFs
 * Within every PDF, go into the tags panel and make sure the document is properly tagged. 
 * Empty paragraph tags should be deleted.
-* Take time to learn about best practices in created [accessible PDFs](https://helpx.adobe.com/acrobat/using/creating-accessible-pdfs.html).
+* Take time to learn about best practices for creating [accessible PDFs](https://helpx.adobe.com/acrobat/using/creating-accessible-pdfs.html).
 
 ## Non-text content [WCAG 1.1.1](https://www.w3.org/WAI/WCAG21/Understanding/non-text-content.html)
 All non-text content that is presented to the user has a text alternative that serves the equivalent purpose. (This is also called alt-text.)
