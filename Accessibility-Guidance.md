@@ -10,7 +10,7 @@ For any documents requested to be uploaded on onrr.gov, the Open Data, Design an
   If you have questions, please feel free to contact the ODDD team at [onrrweb@onrr.gov](onrrweb@onrr.gov).
 
 
-# Manual accessibility testing of documents - checklist
+# Manual accessibility testing of documents checklist
 
 While all documents on onrr.gov are required to pass automated accessibility testing before they are publicly available, manual accessibility testing is also required. Manual testing is the document owners’ responsibility.
 
