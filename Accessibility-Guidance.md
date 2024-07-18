@@ -1,4 +1,4 @@
-# Onrr.gov document accessibility policy:
+# Onrr.gov document accessibility policy
 
 As previously communicated by ONRR’s Deputy Director, as of September 1, 2020, electronic documents submitted for posting on onrr.gov must be accessible to employees and members of the public with disabilities. 
 
@@ -18,7 +18,7 @@ This checklist is designed to outline best practices that ONRR document owners s
 
 This checklist is organized by the WCAG requirement that needs testing. Each [WCAG](https://www.w3.org/WAI/WCAG21/Understanding/) requirement is linked to its explanation webpage and a brief description is included within the checklist. Take time to read each linked explanation webpage to fully understand the requirements.
 
-For each requirement, key issues to check are listed based on document type. This is not an exhaustive list, but rather a list of commonly found issues within ONRR documents. Be sure to fully check your document for each requirement, not just the common issues listed here.
+**For each requirement, key issues to check are listed based on document type. This is not an exhaustive list, but rather a list of commonly found issues within ONRR documents. Be sure to fully check your document for each requirement, not just the common issues listed here.**
 
 If you have any questions about manually testing ONRR documents, email [onrrweb@onrr.gov](mailto:onrrweb@onrr.gov) for additional help.
 
