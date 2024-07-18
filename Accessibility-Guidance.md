@@ -16,7 +16,7 @@ While all documents on onrr.gov are required to pass automated accessibility tes
 
 This checklist is designed to outline best practices that ONRR document owners should follow when manually testing. The goal of this checklist is to ease the document owners’ burden of manual testing and ensure that manual testing methodology is uniform across the agency.
 
-This checklist is organized by the WCAG requirement that needs testing. Each [WCAG](https://www.w3.org/WAI/WCAG21/Understanding/) requirement is linked to its explanation webpage and a brief description is included within the checklist. Take time to read each linked explanation webpage to fully understand the requirements.
+**This checklist is organized by the WCAG requirement that needs testing.** Each [WCAG](https://www.w3.org/WAI/WCAG21/Understanding/) requirement is linked to its explanation webpage and a brief description is included within the checklist. Take time to read each linked explanation webpage to fully understand the requirements.
 
 **For each requirement, key issues to check are listed based on document type. This is not an exhaustive list, but rather a list of commonly found issues within ONRR documents. Be sure to fully check your document for each requirement, not just the common issues listed here.**
 
