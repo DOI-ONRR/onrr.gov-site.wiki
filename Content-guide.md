@@ -15,6 +15,7 @@
     + [Hyperlinks](#links)
     + [Numbers](#numbers)
     + [Punctuation](#punctuation)
+    + [Regulatory citations](#regulatory-citations)
     + [Subscript and superscript](#subscript-and-superscript)
 - [Language use](#lanugage-use)
     + [Specific words and phrases](#specific-words-and-phrases)
@@ -193,6 +194,12 @@ We cover links in our [accessibility guidance](https://github.com/DOI-ONRR/nrrd/
 - Avoid using ampersands and slashes. Only use an ampersand when it is part of a proper noun or official name.  
 - Add a single space after each period.
 - Punctuate imperative sentences (e.g., 'Help us improve this website.'), _unless_ the imperative sentence is a call-to-action link ('Learn more about this thing →'). Punctuation on imperative links can appear stylistically messy and be [perceived as unnecessarily demanding or rude](https://newrepublic.com/article/115726/period-our-simplest-punctuation-mark-has-become-sign-anger) by users.
+
+### Regulatory citations
+
+- If "30 CFR" is included at the start of the citation, no section symbol (§) is needed. Example: 30 CFR 1202
+- If "30 CFR" is NOT included at the start of the citation, the section symbol (§) IS needed. This can occur when there is a list of citations or when "30 CFR" has already been established earlier in the sentence paragraph. Example: "If you or your affiliate sell your oil under an arm’s-length contract prior to refining, under 30 CFR 1206.52 ... If you or your affiliate do not sell the oil at arm’s length prior to refining and you determine value under §1206.53, use sales type code NARM."
+
 
 ### Subscript and superscript
 
