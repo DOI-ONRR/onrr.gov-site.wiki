@@ -197,8 +197,8 @@ We cover links in our [accessibility guidance](https://github.com/DOI-ONRR/nrrd/
 
 ### Regulatory citations
 
-- If "30 CFR" is included at the start of the citation, no section symbol (§) is needed. Example: 30 CFR 1202
-- If "30 CFR" is NOT included at the start of the citation, the section symbol (§) IS needed. This can occur when there is a list of citations or when "30 CFR" has already been established earlier in the sentence/paragraph. Example: "If you or your affiliate sell your oil under an arm’s-length contract prior to refining, under 30 CFR 1206.52 ... If you or your affiliate do not sell the oil at arm’s length prior to refining and you determine value under §1206.53, use sales type code NARM."
+- If "30 CFR" is included at the start of the citation, no section symbol (§) is needed. Example: "30 CFR 1202"
+- If "30 CFR" is NOT included at the start of the citation, the section symbol (§) IS needed. This can occur when there is a list of citations or when "30 CFR" has already been established earlier in the sentence/paragraph. Example: "... under 30 CFR 1206.52 ... If you or your affiliate do not sell the oil at arm’s length prior to refining and you determine value under §1206.53, use sales type code NARM."
 - Use plural section symbol (§§) when referencing multiple citations without "30 CFR" present. Example: "§§1206.177-181"
 
 
