@@ -31,7 +31,12 @@ For all documents, make sure it passes the document type’s automated testing. 
 * Take time to learn about best practices for creating [accessible PDFs](https://helpx.adobe.com/acrobat/using/creating-accessible-pdfs.html).
 
 ## Non-text content [WCAG 1.1.1](https://www.w3.org/WAI/WCAG21/Understanding/non-text-content.html)
-All non-text content that is presented to the user has a text alternative that serves the equivalent purpose. (This is also called alt-text.)
+All non-text content that is presented to the user has a text alternative that serves the equivalent purpose. (This is also called alt-text.) 
+
+**All Documents**
+* Make sure non-decorative images have alt-text. 
+* Make sure images that are decorative are properly marked as such. 
+* Test hiding background images to make sure relevant content is not lost.
 
 **PDF**
 * Make sure non-text content that is decorative (like horizontal line separators) is properly tagged as decorative.
