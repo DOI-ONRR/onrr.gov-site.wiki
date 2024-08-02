@@ -116,7 +116,7 @@ Headings and labels describe topic or purpose.
 * Make table headings are tagged properly.
 
 **Excel**
-* Make sure headings only span within 1 cell and not spread out over multiple cells.
+* Make sure a heading only spans 1 cell and not spread out over multiple cells.
 
 ## Language of page [WCAG 3.1.1](https://www.w3.org/WAI/WCAG21/Understanding/language-of-page) 
 The default human language of each web page can be programmatically determined.
