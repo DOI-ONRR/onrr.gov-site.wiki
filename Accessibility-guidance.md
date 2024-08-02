@@ -40,7 +40,6 @@ All non-text content that is presented to the user has a text alternative that s
 
 **PDF**
 * Make sure non-text content that is decorative (like horizontal line separators) is properly tagged as decorative.
-* Check bulleted lists to make sure they are properly tagged as lists.
 
 **Power Point**
 * In the Accessibility tab located at the top navigation ribbon, you can mark shapes, images, etc. as decorative. This functionality is located within the screen reader section of the accessibility tab.
