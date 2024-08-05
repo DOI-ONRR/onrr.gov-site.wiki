@@ -291,7 +291,8 @@ Percentages are percentages of total sessions.  Browsers used by 10% or more of 
 ## Site Searches
 | Month | Total Unique Searches | Top Terms | 
 | :----- | :--------------------- | :--------- |
-| Jun 2024|1,262|emarf (25), 4444 (17), handbook (12), interest (12)| 
+| Jul 2024|1,262|emarf (25), 4444 (17), handbook (12), interest (12)| 
+| Jun 2024|1,419|emarf (28), 4444 (25), ecommerce (14), lease (13), unbundling (13)| 
 | May 2024|1,634|training (31), emarf (31), 4444 (29), 2014 (14), cross reference (14)| 
 | Apr 2024|1,490|emarf (38), 2014 (24), 4444 (18), payor handbook volume iii (16)|
 | Mar 2024|1,278|emarf (28), 4444 (15), ogor (14), mart (14)|
