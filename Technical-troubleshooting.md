@@ -63,13 +63,9 @@ The username and password for Hasura instances are stored in environment variabl
 
 Follow the instructions below in Circle Ci to trigger the CMS to update, this will need to be done with a new plugin or feature is added to the CMS. 
 
-1. In CircleCIi, select the dev branch and click on trigger pipeline
+1. In CircleCIi, select the main branch and click on trigger pipeline
 2. Click add parameters
-3. Select "boolean" for Parameter Type, in the "Name" write the command "run_cms_updates", for value select "True"
-
-![image](https://user-images.githubusercontent.com/40175688/207657547-bac07076-df63-4725-ab80-20b6ae08a309.png)
-![image](https://user-images.githubusercontent.com/40175688/207657581-73c02ed3-5fca-40ec-a1fa-d98c59010fa7.png)
-
+3. Select "boolean" for Parameter Type, in the "Name" write the command "copy-database", for value select "True"
 
 # Circleci Pipeline Failures
 It can be very helpful and may be necessary to ssh to the circleci instance where a build pipeline failure occurs. Follow the guidance provided by circleci [here](https://circleci.com/docs/ssh-access-jobs/) and GitHub [here](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account) to learn how to debug pipeline issues over ssh.
