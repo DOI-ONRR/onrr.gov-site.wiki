@@ -45,7 +45,7 @@ All non-text content that is presented to the user has a text alternative that s
 * In the Accessibility tab located at the top navigation ribbon, you can mark shapes, images, etc. as decorative. This functionality is located within the screen reader section of the accessibility tab.
 
 ## Meaningful sequence [WCAG 1.3.2](https://www.w3.org/WAI/WCAG21/Understanding/meaningful-sequence)
-When the sequence in which content is presented affects its meaning, a correct reading sequence can be programmatically determined.
+When the sequence in which content is presented affects its meaning, a correct reading sequence can be determined via screen reader or other accessibility tool. This criteria is asking the tester to check the reading order and sequence of content.
 
 **PDF**
 * Check the reading order. Sometimes the reading order looks ok, but headers and footers can be left out in both reading order and tags pane.
@@ -62,21 +62,21 @@ Instructions provided for understanding and operating content do not rely solely
 * If directional language is necessary, check for directional language like "below/above", “to the right/left” and make sure the content it's referring to is indeed immediately below/above/left/right.
 
 ## Use of color [WCAG 1.4.1](https://www.w3.org/WAI/WCAG21/Understanding/use-of-color)
-Color is not used as the only visual means of conveying information, indicating an action, prompting a response, or distinguishing a visual element.
+Color is not used as the only visual means of conveying information, indicating an action, prompting a response, or distinguishing a visual element. This criteria is asking the tester to make sure that color is not the only way information is communicated.
 
 **All document types**
 * Make sure that color is not the only means of conveying the information.
 * Example of a failure would be a form where boxes are greyed out, but there is no other indication that those boxes should not be filled out except for the grey color.
 
 ## Contrast - minimum [WCAG 1.4.3](https://www.w3.org/WAI/WCAG21/Understanding/contrast-minimum)
-The visual presentation of text and images of text has a contrast ratio of at least 4.5:1.
+The visual presentation of text and images of text has a contrast ratio of at least 4.5:1. This criteria is asking the tester to check color contrast and make sure the contrast ratios are acceptable.
 
 **All document types**
 * Use the [Color Contrast Analyzer](https://www.tpgi.com/color-contrast-checker/) to test all foreground and background colors. Remember that this includes images of text as well.
 * Logos (like the ONRR logo) are excluded from this criterion.
 
 ## Images of text [WCAG 1.4.5](https://www.w3.org/WAI/WCAG21/Understanding/images-of-text)
-If the technologies being used can achieve the visual presentation, text is used to convey information rather than images of text.
+If the technologies being used can achieve the visual presentation, text is used to convey information rather than images of text. This criteria is asking the tester to make sure that text is not displayed as an image.
 
 **All document types**
 * Make sure that text is not displayed as an image. 
@@ -87,7 +87,7 @@ If the technologies being used can achieve the visual presentation, text is used
 * Make sure that text-heavy figures are properly tagged if not formatted as an image. 
 
 ## Pages titled [WCAG 2.4.2](https://www.w3.org/WAI/WCAG21/Understanding/page-titled)
-Pages have titles that describe topic or purpose.
+Pages have titles that describe topic or purpose. This criteria is asking the tester to verify that documents have a title and that title is descriptive of the document's content.
 	
 **All document types**
 * Make sure document has a title that is descriptive of what the document contains.
@@ -99,13 +99,13 @@ Pages have titles that describe topic or purpose.
 * Check via File > Info > Properties for document titles.
 
 ## Link purpose – in context [WCAG 2.4.4](https://www.w3.org/WAI/WCAG21/Understanding/link-purpose-in-context)
-The purpose of each link can be determined from the link text alone or from the link text together with its programmatically determined link context.
+The purpose of each link can be determined from the link text alone or from the link text together with its programmatically determined link context. This criteria is asking the tester to make sure all links have clear text descriptions.
 
 **All document types**
 * Make sure all links have clear text descriptions.
 
 ## Headings and labels [WCAG 2.4.6](https://www.w3.org/WAI/WCAG21/Understanding/headings-and-labels)
-Headings and labels describe topic or purpose.
+Headings and labels describe topic or purpose. This criteria is asking the tester to verify that heading and labels are descriptive of the content below them.
 
 **All document types**
 * Review headings and labels to make sure they are descriptive for the content below them.
@@ -119,7 +119,7 @@ Headings and labels describe topic or purpose.
 * Make sure a heading only spans 1 cell and not spread out over multiple cells.
 
 ## Language of page [WCAG 3.1.1](https://www.w3.org/WAI/WCAG21/Understanding/language-of-page) 
-The default human language of each web page can be programmatically determined.
+The default human language of each web page can be programmatically determined. This criteria is asking the tester to make sure the language is defined within a document.
 
 **PDF**
 * Check that English is set as the language by going to File > Properties > Advanced > Reading Options.
