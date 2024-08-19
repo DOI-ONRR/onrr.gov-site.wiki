@@ -31,7 +31,7 @@ For all documents, make sure it passes the document type’s automated testing. 
 * Take time to learn about best practices for creating [accessible PDFs](https://helpx.adobe.com/acrobat/using/creating-accessible-pdfs.html).
 
 ## Non-text content [WCAG 1.1.1](https://www.w3.org/WAI/WCAG21/Understanding/non-text-content.html)
-All non-text content that is presented to the user has a text alternative that serves the equivalent purpose. (This is also called alt-text.) 
+All non-text content that is presented to the user has a text alternative that serves the equivalent purpose. This is also called alt-text. This criteria is asking the tester to make sure alt-text is present and descriptive. 
 
 **All document types**
 * Make sure non-decorative images have alt-text. 
@@ -55,7 +55,7 @@ When the sequence in which content is presented affects its meaning, a correct r
 * Open the reading order pane. Check every slide to make sure the reading order makes sense. Sometimes document owners intentionally have a reading order which might seem out of sequence to us. If you are unsure, follow up with the document owner to make sure the reading order is how they intended.
 
 ## Sensory characteristics [WCAG 1.3.3](https://www.w3.org/WAI/WCAG21/Understanding/sensory-characteristics)
-Instructions provided for understanding and operating content do not rely solely on sensory characteristics of components such as shape, color, size, visual location, orientation, or sound.
+Instructions provided for understanding and operating content do not rely solely on sensory characteristics of components such as shape, color, size, visual location, orientation, or sound. This criteria is asking the tester to check for directional language and, if present, make sure it's used correctly.
 
 **All document types**
 * Avoid directional language if possible.
