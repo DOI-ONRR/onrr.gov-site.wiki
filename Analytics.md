@@ -13,6 +13,7 @@ NOTE:
 
 **Month**|**Page Views**|**Sessions**|**Users**|
 :-----:|:-----:|:-----:|:-----:|
+**FY 2024 Totals**|**612,546**|**236,902**|**190,868**|
 Sep 2024|51,343|21,560|8,086|
 Aug 2024|51,433|21,667|7,147|
 Jul 2024|50,239|19,263|6,935|
@@ -74,6 +75,7 @@ Oct 2022|[Oct 2022 Dashboard](https://github.com/ONRR/research/blob/main/onnr-do
 ## Landing Pages 
 | Month | Top Landing Pages | Sessions | 
 | :----- | :---------------- | :-------- |
+| **FY 2024 Totals**| [Homepage](https://www.onrr.gov/)<br> (not set) <br> [Valuation](https://www.onrr.gov/references/valuation)<br>  |150,747<br>21,296<br>11,732|
 | September 2024| [Homepage](https://www.onrr.gov/) <br> (not set) <br>  [Reporting](https://www.onrr.gov/reporting)|13,251<br>1,818<br>600|
 | August 2024| [Homepage](https://www.onrr.gov/) <br> (not set) <br>  [Reporting](https://www.onrr.gov/reporting)|13,455<br>1,905<br>604|
 | July 2024| [Homepage](https://www.onrr.gov/) <br> (not set) <br>  [Reporting](https://www.onrr.gov/reporting)|11,996<br>1,720<br>574|
@@ -107,6 +109,7 @@ Oct 2022|[Oct 2022 Dashboard](https://github.com/ONRR/research/blob/main/onnr-do
 ## Most Viewed Pages 
 | Month | Top Pages | Pageviews| 
 | :----- | :---------------- | :-------- |
+| **FY 2024 Totals**|[Homepage](https://www.onrr.gov/) <br> [Valuation](https://www.onrr.gov/references/valuation) <br> [Reporting](https://www.onrr.gov/reporting) |363,038 <br> 25,633 <br> 13,918| 
 | September 2024| [Homepage](https://www.onrr.gov/) <br> [Reporting](https://www.onrr.gov/reporting) <br> [Reporting - Revenue](https://www.onrr.gov/reporting/revenue) <br> |33,463<br>1,579<br>819|
 | August 2024| [Homepage](https://www.onrr.gov/) <br> [Reporting](https://www.onrr.gov/reporting) <br> [Reporting - Revenue](https://www.onrr.gov/reporting/revenue) <br> |35,063<br>1,494<br>1,066|
 | July 2024| [Homepage](https://www.onrr.gov/) <br> [Reporting](https://www.onrr.gov/reporting) <br> [404](https://www.onrr.gov/404) <br> |32,542<br>1,791<br>1,098|
@@ -141,6 +144,7 @@ Oct 2022|[Oct 2022 Dashboard](https://github.com/ONRR/research/blob/main/onnr-do
 ## Referrers
 | Month | Referrer | Sessions | 
 | :----- | :---------------- | :-------- |
+| **FY 2024 Totals** |Direct<br>Google<br>Bing|210,238<br>26,784<br>14,859|
 | Sep 2024 |Direct<br>Google<br>Bing|19,010<br>2,096<br>1,138|
 | Aug 2024 |Direct<br>Google<br>Bing|18,444<br>2,206<br>1,267|
 | Jul 2024 |Direct<br>Google<br>Bing|15,169<br>2,221<br>1,043|
@@ -175,6 +179,7 @@ Oct 2022|[Oct 2022 Dashboard](https://github.com/ONRR/research/blob/main/onnr-do
 Percentage of users.
 | Month | Desktop | Tablet | Mobile | 
 | :----- | :------- | :------ | :------ |
+| **FY 2024 Totals**| 91.09% | 0.39% | 8.56% |  
 | Sep 2024| 93.75% | 0.23% | 6.10% |
 | Aug 2024| 93.58% | 0.34% | 6.21% |
 | Jul 2024| 92.67% | 0.23% | 7.08% |
@@ -210,6 +215,7 @@ Percentages are percentages of total sessions.  Browsers used by 10% or more of 
 
 | Month | Desktop Browsers | Mobile Browsers | Tablet Browsers |
 | :---- | :--------------- | :-------------- | :-------------- | 
+| **FY 2024 Totals** |**Edge (47.28%)** <br> **Chrome (44.76%)** <br> Safari (1.62) <br> Firefox (1.16%) | Safari (1.69%) <br> Chrome (1.22%)  |  |
 | Sep 2024 |**Edge (48.52%)** <br> **Chrome (45.97%)**  | Safari (1.73%) <br> Chrome (1.09%)   |
 | Aug 2024 |**Edge (47.51%)** <br> **Chrome (44.93%)** <br> Firefox (1.15%)| Safari (1.44%) <br> Chrome (1.16%) |  |
 | Jul 2024 |**Edge (47.82%)** <br> **Chrome (47.40%)** <br> Safari (1.07%) <br> Firefox (2.02%)| Safari (1.96%) <br> Chrome (1.18%) |  |
@@ -243,6 +249,7 @@ Percentages are percentages of total sessions.  Browsers used by 10% or more of 
 ## Downloads
 | Month | Top Files | Downloads | 
 | :----- | :--------------------- | :--------- |
+| **FY 2024 Totals**|[Cross-Reference Lease to Agreement Number](https://onrr.gov/document/xref.xlsx) <br> [Oil and Gas Reporter Training Agenda](https://onrr.gov/document/Oil.and.Gas.Reporter.Training.Agenda.pdf) <br> [Active Leases - Sorted by State and Agency Lease Number](https://www.onrr.gov/document/ALwState.xlsx)| 3,728 <br> 2,890 <br> 2,629 |
 | September 2024|[Cross-Reference Lease to Agreement Number](https://onrr.gov/document/xref.xlsx) <br> [Drip Condensate Reporter Letter](https://onrr.gov/reporter-letters/2024-09--4.Drip.Condensate.Letter.FINAL.signed.pdf) <br> [Revenue Handbook](https://onrr.gov/document/RRM-Printable.Minerals.Revenue.Handbook.pdf) <br>|306<br>304<br>236| 
 | August 2024|[Cross-Reference Lease to Agreement Number](https://onrr.gov/document/xref.xlsx) <br> [Revenue Handbook](https://onrr.gov/document/RRM-Printable.Minerals.Revenue.Handbook.pdf) <br> [Active Leases - Sorted by State and Agency Lease Number](https://www.onrr.gov/document/ALwState.xlsx) <br>|271<br>214<br>193| 
 | July 2024|[Cross-Reference Lease to Agreement Number](https://onrr.gov/document/xref.xlsx) <br> [Revenue Handbook](https://onrr.gov/document/RRM-Printable.Minerals.Revenue.Handbook.pdf) <br> [Active Leases - Sorted by State and Agency Lease Number](https://www.onrr.gov/document/ALwState.xlsx) <br>|254<br>208<br>179| 
@@ -276,6 +283,7 @@ Percentages are percentages of total sessions.  Browsers used by 10% or more of 
 ## Outbound Links
 | Month | Top Links | Count | 
 | :----- | :--------------------- | :--------- |
+| **FY 2024 Totals**|[eCommerce](https://onrrreporting.onrr.gov)<br>[WebCenter Portal](https://portal.onrr.gov)<br>[emarf](https://emarf.onrr.gov) |86,801<br>45,106<br>3,295|
 | Sep 2024|[eCommerce](https://onrrreporting.onrr.gov)<br>[WebCenter Portal](https://portal.onrr.gov)<br>[emarf](https://emarf.onrr.gov) |10,084<br>5,256<br>343|
 | Aug 2024|[eCommerce](https://onrrreporting.onrr.gov)<br>[WebCenter Portal](https://portal.onrr.gov)<br>[YouTube](https://www.youtube.com) |12,155<br>5,721<br>388|
 | Jul 2024|[eCommerce](https://onrrreporting.onrr.gov)<br>[WebCenter Portal](https://portal.onrr.gov)<br>[emarf](https://emarf.onrr.gov) |9,503<br>3,922<br>307|
@@ -309,6 +317,7 @@ Percentages are percentages of total sessions.  Browsers used by 10% or more of 
 ## Site Searches
 | Month | Total Unique Searches | Top Terms | 
 | :----- | :--------------------- | :--------- |
+| **FY 2024 Totals**|15,821|emarf (351), 4444 (197), uca (115), ogor (111)| 
 | Sep 2024|1,378|emarf (27), unbundling (16), gas plant (16), interest (15), ecommerce (14)| 
 | Aug 2024|1,322|emarf (22), ogor (15), product codes (14), 4444 (13), nymex (12), pricing (11)| 
 | Jul 2024|1,262|emarf (25), 4444 (17), handbook (12), interest (12)| 
