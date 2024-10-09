@@ -8,6 +8,7 @@ This page is for documenting technical solutions or tips to technical issues rel
   * [Hasura password access](#Hasura-password)
   * [Updating CMS](#Updating-CMS)
   * [CircleCi pipeline faliures](#CircleCi-pipeline-faliures)
+  * [Logging](#Logging)
 
 # Restaging application updates 
 
@@ -69,3 +70,11 @@ Follow the instructions below in Circle Ci to trigger the CMS to update, this wi
 
 # Circleci Pipeline Failures
 It can be very helpful and may be necessary to ssh to the circleci instance where a build pipeline failure occurs. Follow the guidance provided by circleci [here](https://circleci.com/docs/ssh-access-jobs/) and GitHub [here](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/adding-a-new-ssh-key-to-your-github-account) to learn how to debug pipeline issues over ssh.
+
+# Logging
+To enable logging of database operations in the CMS, the LOG_LEVEL environment variable must be `trace`. To enable, set an environment variable for the CMS application and restage the application:
+```
+cf target -s dev
+cf set-env preview-onrr-cms LOG_LEVEL trace
+cf restage --strategy=rolling preview-onrr-cms
+```
