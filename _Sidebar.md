@@ -27,7 +27,7 @@
 
 #### Content guidance
 * [Content style guide](Content-guide)
-* [Accessibility policy](Accessibility-Policy)
+* [Accessibility policy](Accessibility-guidance)
 * [Accessibility resources](https://github.com/DOI-ONRR/nrrd/wiki/Accessibility)
  *  [ANDI Snippet Instructions](ANDI)
 
