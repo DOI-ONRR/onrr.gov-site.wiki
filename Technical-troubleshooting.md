@@ -78,3 +78,8 @@ cf target -s dev
 cf set-env preview-onrr-cms LOG_LEVEL trace
 cf restage --strategy=rolling preview-onrr-cms
 ```
+When done, be sure to remove the environment variable to return the log level back to the default `info`.
+```
+cf unset-env preview-onrr-cms LOG_LEVEL
+cf restage --strategy=rolling preview-onrr-cms
+```
