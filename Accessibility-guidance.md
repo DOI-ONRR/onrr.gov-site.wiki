@@ -105,7 +105,7 @@ All non-text content that is presented to the user has a text alternative that s
 * Make sure all links have clear text descriptions.
 
 ## Headings and labels [WCAG 2.4.6](https://www.w3.org/WAI/WCAG21/Understanding/headings-and-labels)
-[ICT testing baseline for documents: content structure](https://ictbaseline.access-board.gov/document-baselines/13StructureDocs/). Headings and labels describe topic or purpose. This criteria is asking the tester to verify that heading and labels are descriptive of the content below them.
+[ICT testing baseline for documents: content structure](https://ictbaseline.access-board.gov/document-baselines/13StructureDocs/). [ICT testing baseline for documents: tables](https://ictbaseline.access-board.gov/document-baselines/12DataTablesDocs/).Headings and labels describe topic or purpose. This criteria is asking the tester to verify that heading and labels are descriptive of the content below them.
 
 **All document types**
 * Review headings and labels to make sure they are descriptive for the content below them.
