@@ -45,7 +45,7 @@ All non-text content that is presented to the user has a text alternative that s
 * In the Accessibility tab located at the top navigation ribbon, you can mark shapes, images, etc. as decorative. This functionality is located within the screen reader section of the accessibility tab.
 
 ## Meaningful sequence [WCAG 1.3.2](https://www.w3.org/WAI/WCAG21/Understanding/meaningful-sequence)
-When the sequence in which content is presented affects its meaning, a correct reading sequence can be determined via screen reader or other accessibility tool. This criteria is asking the tester to check the reading order and sequence of content.
+[ICT testing baseline for documents: meaningful sequence](https://ictbaseline.access-board.gov/document-baselines/18StylesheetDocs/). When the sequence in which content is presented affects its meaning, a correct reading sequence can be determined via screen reader or other accessibility tool. This criteria is asking the tester to check the reading order and sequence of content. 
 
 **PDF**
 * Check the reading order. Sometimes the reading order looks ok, but headers and footers can be left out in both reading order and tags pane.
@@ -55,7 +55,7 @@ When the sequence in which content is presented affects its meaning, a correct r
 * Open the reading order pane. Check every slide to make sure the reading order makes sense. Sometimes document owners intentionally have a reading order which might seem out of sequence to us. If you are unsure, follow up with the document owner to make sure the reading order is how they intended.
 
 ## Sensory characteristics [WCAG 1.3.3](https://www.w3.org/WAI/WCAG21/Understanding/sensory-characteristics)
-Instructions provided for understanding and operating content do not rely solely on sensory characteristics of components such as shape, color, size, visual location, orientation, or sound. This criteria is asking the tester to check for directional language and, if present, make sure it's used correctly.
+[ICT testing baseline for documents: sensory characteristics](https://ictbaseline.access-board.gov/document-baselines/07SensoryDocs/). Instructions provided for understanding and operating content do not rely solely on sensory characteristics of components such as shape, color, size, visual location, orientation, or sound. This criteria is asking the tester to check for directional language and, if present, make sure it's used correctly.
 
 **All document types**
 * Avoid directional language if possible.
@@ -69,14 +69,14 @@ Color is not used as the only visual means of conveying information, indicating 
 * Example of a failure would be a form where boxes are greyed out, but there is no other indication that those boxes should not be filled out except for the grey color.
 
 ## Contrast - minimum [WCAG 1.4.3](https://www.w3.org/WAI/WCAG21/Understanding/contrast-minimum)
-The visual presentation of text and images of text has a contrast ratio of at least 4.5:1. This criteria is asking the tester to check color contrast and make sure the contrast ratios are acceptable.
+[ICT testing baseline for documents: contrast](https://ictbaseline.access-board.gov/document-baselines/08ContrastDocs/). The visual presentation of text and images of text has a contrast ratio of at least 4.5:1. This criteria is asking the tester to check color contrast and make sure the contrast ratios are acceptable.
 
 **All document types**
 * Use the [Color Contrast Analyzer](https://www.tpgi.com/color-contrast-checker/) to test all foreground and background colors. Remember that this includes images of text as well.
 * Logos (like the ONRR logo) are excluded from this criterion.
 
 ## Images of text [WCAG 1.4.5](https://www.w3.org/WAI/WCAG21/Understanding/images-of-text)
-If the technologies being used can achieve the visual presentation, text is used to convey information rather than images of text. This criteria is asking the tester to make sure that text is not displayed as an image.
+[ICT testing baseline for documents: images](https://ictbaseline.access-board.gov/document-baselines/06ImagesDocs/). If the technologies being used can achieve the visual presentation, text is used to convey information rather than images of text. This criteria is asking the tester to make sure that text is not displayed as an image.
 
 **All document types**
 * Make sure that text is not displayed as an image. 
@@ -87,7 +87,7 @@ If the technologies being used can achieve the visual presentation, text is used
 * Make sure that text-heavy figures are properly tagged if not formatted as an image. 
 
 ## Pages titled [WCAG 2.4.2](https://www.w3.org/WAI/WCAG21/Understanding/page-titled)
-Pages have titles that describe topic or purpose. This criteria is asking the tester to verify that documents have a title and that title is descriptive of the document's content.
+[ICT testing baseline for documents: document titles](https://ictbaseline.access-board.gov/document-baselines/11PageTitlesDocs/). Pages have titles that describe topic or purpose. This criteria is asking the tester to verify that documents have a title and that title is descriptive of the document's content.
 	
 **All document types**
 * Make sure document has a title that is descriptive of what the document contains.
@@ -99,13 +99,13 @@ Pages have titles that describe topic or purpose. This criteria is asking the te
 * Check via File > Info > Properties for document titles.
 
 ## Link purpose – in context [WCAG 2.4.4](https://www.w3.org/WAI/WCAG21/Understanding/link-purpose-in-context)
-The purpose of each link can be determined from the link text alone or from the link text together with its programmatically determined link context. This criteria is asking the tester to make sure all links have clear text descriptions.
+[ICT testing baseline for documents: links](https://ictbaseline.access-board.gov/document-baselines/14LinksDocs/). The purpose of each link can be determined from the link text alone or from the link text together with its programmatically determined link context. This criteria is asking the tester to make sure all links have clear text descriptions.
 
 **All document types**
 * Make sure all links have clear text descriptions.
 
 ## Headings and labels [WCAG 2.4.6](https://www.w3.org/WAI/WCAG21/Understanding/headings-and-labels)
-Headings and labels describe topic or purpose. This criteria is asking the tester to verify that heading and labels are descriptive of the content below them.
+[ICT testing baseline for documents: content structure](https://ictbaseline.access-board.gov/document-baselines/13StructureDocs/). Headings and labels describe topic or purpose. This criteria is asking the tester to verify that heading and labels are descriptive of the content below them.
 
 **All document types**
 * Review headings and labels to make sure they are descriptive for the content below them.
@@ -119,7 +119,7 @@ Headings and labels describe topic or purpose. This criteria is asking the teste
 * Make sure a heading only spans 1 cell and not spread out over multiple cells.
 
 ## Language of page [WCAG 3.1.1](https://www.w3.org/WAI/WCAG21/Understanding/language-of-page) 
-The default human language of each web page can be programmatically determined. This criteria is asking the tester to make sure the language is defined within a document.
+[ICT testing baseline for documents: language](https://ictbaseline.access-board.gov/document-baselines/15LanguageDocs/). The default human language of each web page can be programmatically determined. This criteria is asking the tester to make sure the language is defined within a document.
 
 **PDF**
 * Check that English is set as the language by going to File > Properties > Advanced > Reading Options.
