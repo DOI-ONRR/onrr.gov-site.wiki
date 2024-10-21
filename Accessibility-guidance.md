@@ -62,7 +62,7 @@ All non-text content that is presented to the user has a text alternative that s
 * If directional language is necessary, check for directional language like "below/above", “to the right/left” and make sure the content it's referring to is indeed immediately below/above/left/right.
 
 ## Use of color [WCAG 1.4.1](https://www.w3.org/WAI/WCAG21/Understanding/use-of-color)
-Color is not used as the only visual means of conveying information, indicating an action, prompting a response, or distinguishing a visual element. This criteria is asking the tester to make sure that color is not the only way information is communicated.
+[ICT testing baseline for documents: sensory characteristics - use of color](https://ictbaseline.access-board.gov/document-baselines/07SensoryDocs/#7a-test-procedure-for-use-of-color). Color is not used as the only visual means of conveying information, indicating an action, prompting a response, or distinguishing a visual element. This criteria is asking the tester to make sure that color is not the only way information is communicated.
 
 **All document types**
 * Make sure that color is not the only means of conveying the information.
