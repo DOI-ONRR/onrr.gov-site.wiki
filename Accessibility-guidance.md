@@ -31,7 +31,7 @@ For all documents, make sure it passes the document type’s automated testing. 
 * Take time to learn about best practices for creating [accessible PDFs](https://helpx.adobe.com/acrobat/using/creating-accessible-pdfs.html).
 
 ## Non-text content [WCAG 1.1.1](https://www.w3.org/WAI/WCAG21/Understanding/non-text-content.html)
-All non-text content that is presented to the user has a text alternative that serves the equivalent purpose. This is also called alt-text. This criteria is asking the tester to make sure alt-text is present and descriptive. 
+[ICT testing baseline for documents: images](https://ictbaseline.access-board.gov/document-baselines/06ImagesDocs/). All non-text content that is presented to the user has a text alternative that serves the equivalent purpose. This is also called alt-text. This criteria is asking the tester to make sure alt-text is present and descriptive. 
 
 **All document types**
 * Make sure non-decorative images have alt-text. 
@@ -76,7 +76,7 @@ All non-text content that is presented to the user has a text alternative that s
 * Logos (like the ONRR logo) are excluded from this criterion.
 
 ## Images of text [WCAG 1.4.5](https://www.w3.org/WAI/WCAG21/Understanding/images-of-text)
-[ICT testing baseline for documents: images](https://ictbaseline.access-board.gov/document-baselines/06ImagesDocs/). If the technologies being used can achieve the visual presentation, text is used to convey information rather than images of text. This criteria is asking the tester to make sure that text is not displayed as an image.
+[ICT testing baseline for documents: images of text](https://ictbaseline.access-board.gov/document-baselines/06ImagesDocs/#6d-test-procedure-for-images-of-text). If the technologies being used can achieve the visual presentation, text is used to convey information rather than images of text. This criteria is asking the tester to make sure that text is not displayed as an image.
 
 **All document types**
 * Make sure that text is not displayed as an image. 
