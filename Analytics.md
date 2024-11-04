@@ -41,7 +41,7 @@ Oct 2023|[Oct 2023 Dashboard](https://github.com/ONRR/research/blob/main/onnr-do
 ## Landing Pages 
 | Month | Top Landing Pages | Sessions | 
 | :----- | :---------------- | :-------- |
-| Oct 2024| [Homepage](https://www.onrr.gov/ <br> (not set) <br> [Reporting](https://www.onrr.gov/reporting) <br> |12,337<br>1,744<br>646|
+| Oct 2024| [Homepage](https://www.onrr.gov/) <br> (not set) <br> [Reporting](https://www.onrr.gov/reporting) <br> |12,337<br>1,744<br>646|
 | **FY 2024 Totals**| [Homepage](https://www.onrr.gov/)<br> (not set) <br> [Valuation](https://www.onrr.gov/references/valuation)<br>  |150,747<br>21,296<br>11,732|
 | **FY 2023 Totals**| [Homepage](https://www.onrr.gov/)<br> (not set) <br> [Valuation](https://www.onrr.gov/references/valuation)<br>  |175,642<br>153,217<br>13,524|
 | **FY 2022 Totals**| [Homepage](https://www.onrr.gov/)<br> [News Releases](https://www.onrr.gov/about/newsreleases.htm)<br> [NYMEX](https://www.onrr.gov/valuation/nymex.htm)<br>  |125,153<br>21,002<br>14,970|
