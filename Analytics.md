@@ -60,7 +60,7 @@ Oct 2024|[Oct 2024 Dashboard](https://github.com/ONRR/research/blob/main/onnr-do
 ## Referrers
 | Month | Referrer | Sessions | 
 | :----- | :---------------- | :-------- |
-| Dec 2024 |Direct<br>Google<br>Bing|15,026<br>1,982<br986|
+| Dec 2024 |Direct<br>Google<br>Bing|15,026<br>1,982<br>986|
 | Nov 2024 |Direct<br>Google<br>Bing|15,289<br>2,258<br>1,123|
 | Oct 2024 |Direct<br>Google<br>Bing|17,513<br>2,241<br>1,131|
 | **FY 2024 Totals** |Direct<br>Google<br>Bing|210,238<br>26,784<br>14,859|
@@ -128,7 +128,7 @@ Percentages are percentages of total sessions.  Browsers used by 10% or more of 
 ## Site Searches
 | Month | Total Unique Searches | Top Terms | 
 | :----- | :--------------------- | :--------- |
-| Dec 2024 |1,027|emarf (21), pay.gov (14), nymex (19), state and tribal support (13)|
+| Dec 2024 |1,027|emarf (21), pay.gov (14), state and tribal support (13)|
 | Nov 2024 |1,251|emarf (33), ecommerce (23), nymex (19), oil prices (19)| 
 | Oct 2024 |1,371|state and tribal support (30), emarf (28), disposition codes (17), 4444 (16)| 
 | **FY 2024 Totals**|15,821|emarf (351), 4444 (197), uca (115), ogor (111)| 
