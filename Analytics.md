@@ -164,7 +164,7 @@ Percentages are percentages of total sessions.  Browsers used by 10% or more of 
 ## Site Searches
 | Month | Total Unique Searches | Top Terms | 
 | :----- | :--------------------- | :--------- |
-| Apr 2025 |1,180|emarf (249), 4444 (16), redacted_phone (16), product codes (12), handbook (10)|
+| Apr 2025 |1,180|emarf (249), 4444 (16), redacted_phone (16), product codes (12)|
 | Mar 2025 |1,233|emarf (27), 4444 (25), form 4444 (20), product codes (14), redacted_phone (12)|
 | Feb 2025 |1,314|emarf (25), 4444 (24), onrr (16), uca (13), ecommerce (13)|
 | Jan 2025 |1,365|emarf (47), 4444 (18), onrr (12), uca (11)|
