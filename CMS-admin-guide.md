@@ -2,30 +2,7 @@ This is a guide for CMS Administrators to document troubleshooting and problem-s
 
 Use the label "CMS" on Github issues that involve admin changes or developer work on the CMS.
 
-# CircleCI publication flow process
-ODDD uses [CircleCI](https://app.circleci.com/pipelines/github/DOI-ONRR) to publish updates from dev to the live site. Here are current instructions for this publication process.
-
-* Navigate to ODDD's [CircleCI account](https://app.circleci.com/pipelines/github/DOI-ONRR).
-* Use the filters to select:
-    * Project: onrr.gov site
-    * Branch: main
-
-![Screen grab of the CircleCI filter options](https://github.com/DOI-ONRR/research/blob/master/assets/img/CMS%20User%20Guide/CircleCi-1.PNG)
-
-* Click on the Trigger Pipeline button. The Trigger Pipeline popup will appear: 
-
-![Screen grab of the Trigger Pipeline popup](https://github.com/DOI-ONRR/research/blob/master/assets/img/CMS%20User%20Guide/CircleCi-2.png)
-
-* Click the "Add Parameters" dropdown and input the following information:
-    * Parameter type: boolean
-    * Name: copy-database
-    * Value: true
-* Then click the blue "Trigger Pipeline" button.
-
-![Screen grab of the Trigger Pipeline - add parameters popup](https://github.com/DOI-ONRR/research/blob/master/assets/img/CMS%20User%20Guide/CircleCi-3.png)
-
-* Watch CircleCI to make sure the build completes and that no errors occurred.
-* Once CircleCI is finished building, the updates will be live on onrr.gov.
+# Testing system updates
 
 
 # Directus pagination issues
