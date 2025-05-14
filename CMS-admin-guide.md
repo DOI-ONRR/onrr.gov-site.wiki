@@ -5,6 +5,28 @@ Use the label "CMS" on Github issues that involve admin changes or developer wor
 # Testing system updates
 
 ## CMS 
+When we update the version of Directus, we need to make sure we test all of our custom extensions and the flows processes.
+### Custom extensions
+To ensure the integrity of the CMS after an upgrade, we need to test all endpoints, hooks, interfaces, and operations custom extensions.
+
+**Endpoint extensions**
+* document
+* link-autocomplete
+* onrr-flows
+* press-releases
+* reporter-letters
+
+**Hook extensions**
+* ibmp
+* index-zones
+* indian-gas-major-portion
+* nymex
+
+**Interface extensions**
+* onrr-editor
+
+**Operations extensions**
+* onrr-generate-uuid
 
 ## Front end
 
