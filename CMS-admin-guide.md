@@ -9,20 +9,20 @@ When we update the version of Directus, we need to make sure we test all of our 
 ### Custom extensions
 To ensure the integrity of the CMS after an upgrade, we need to test all endpoints, hooks, interfaces, and operations custom extensions.
 
-**Endpoint extensions**
+#### Endpoint Extensions ####
 
-&nbsp;&nbsp;&nbsp;&nbsp;**document**
+##### document #####
+The document endpoint extension is tested by viewing any document via the frontend at `/document/{{document-file-name}}`.
 
-&nbsp;&nbsp;&nbsp;&nbsp;The document endpoint extension is tested by viewing any document via the frontend at `/document/{{document-file-name}}`.
+##### link-autocomplete #####
 
-**link-autocomplete**
-
+The link-autocomplete extension can be tested by adding a new "Link Autocomplete" link in the ONRR Editor. The endpoint extension is ok if the autocomplete service returns results.
 
 * onrr-flows
 * press-releases
 * reporter-letters
 
-**Hook extensions**
+#### Hook extensions ####
 * ibmp
 * index-zones
 * indian-gas-major-portion
