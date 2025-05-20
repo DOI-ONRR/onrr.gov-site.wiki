@@ -10,8 +10,14 @@ When we update the version of Directus, we need to make sure we test all of our 
 To ensure the integrity of the CMS after an upgrade, we need to test all endpoints, hooks, interfaces, and operations custom extensions.
 
 **Endpoint extensions**
-* document
-* link-autocomplete
+
+&nbsp;&nbsp;&nbsp;&nbsp;**document**
+
+&nbsp;&nbsp;&nbsp;&nbsp;The document endpoint extension is tested by viewing any document via the frontend at `/document/{{document-file-name}}`.
+
+**link-autocomplete**
+
+
 * onrr-flows
 * press-releases
 * reporter-letters
