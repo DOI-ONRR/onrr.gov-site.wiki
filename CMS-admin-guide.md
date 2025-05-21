@@ -31,9 +31,6 @@ The link-autocomplete extension can be tested by adding a new "Link Autocomplete
 **Interface extensions**
 * onrr-editor
 
-**Operations extensions**
-* onrr-generate-uuid
-
 ## Front end
 
 # Directus pagination issues
