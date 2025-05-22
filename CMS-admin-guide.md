@@ -31,6 +31,9 @@ Test ONRR Editor:
 - [ ] Tables
 - [ ] Lists, including nested lists
 - [ ] Image upload
+- [ ] Colors
+- [ ] Bold & Italics
+
 
 Flows:
 - [ ] Pages
