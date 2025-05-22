@@ -20,7 +20,14 @@ Upload pricing files:
 
 Test ONRR Editor:
 - [ ] Inline link editor
+    - [ ] PDF
+    - [ ] Word 
+    - [ ] Excel
+    - [ ] Text
 - [ ] Hyperlinks
+    - [ ] Internal
+    - [ ] External
+    - [ ] Button
 - [ ] Tables
 - [ ] Lists, including nested lists
 - [ ] Image upload
