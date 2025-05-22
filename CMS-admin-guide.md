@@ -30,6 +30,11 @@ Flows:
 - [ ] Create a new document - the same document should be added upstream
 - [ ] Plant specific UCAs
 - [ ] Handbooks
+  - [ ] Reporter 
+  - [ ] Payor
+  - [ ] Solids
+  - [ ] Geothermal 1
+  - [ ] Geothermal 2-3  
 - [ ] Reporter letters
 - [ ] Announcements 
 - [ ] Rulemakings
