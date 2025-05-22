@@ -23,6 +23,7 @@ Test ONRR Editor:
     - [ ] PDF
     - [ ] Word 
     - [ ] Excel
+    - [ ] PowerPoint 
     - [ ] Text
 - [ ] Hyperlinks
     - [ ] Internal
