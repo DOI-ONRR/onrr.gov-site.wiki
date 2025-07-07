@@ -64,7 +64,7 @@ Oct 2024|[Oct 2024 Dashboard](https://github.com/ONRR/research/blob/main/onnr-do
 ## Most Viewed Pages 
 | Month | Top Pages | Pageviews| 
 | :----- | :---------------- | :-------- |
-| Jun 2025|[Homepage](https://www.onrr.gov/) <br> [Reporting](https://www.onrr.gov/reporting) <br> [NYMEX Prices](https://www.onrr.gov/valuation?tabs=pricing,nymex-oil-prices) |23,315 <br> 1,547 <br> 757|
+| Jun 2025|[Homepage](https://www.onrr.gov/) <br> [Reporting](https://www.onrr.gov/reporting) <br> [NYMEX Prices](https://www.onrr.gov/valuation?tabs=pricing,nymex-oil-prices) |25,315 <br> 1,547 <br> 757|
 | May 2025|[Homepage](https://www.onrr.gov/) <br> [Reporting](https://www.onrr.gov/reporting) <br> [Training Schedule](https://www.onrr.gov/references/training?tabs=training-schedule) |26,488 <br> 1,552 <br> 805|
 | Apr 2025|[Homepage](https://www.onrr.gov/) <br> [Reporting](https://www.onrr.gov/reporting) <br> [NYMEX Prices](https://www.onrr.gov/valuation?tabs=pricing,nymex-oil-prices) |24,980 <br> 1,452 <br> 657|
 | Mar 2025|[Homepage](https://www.onrr.gov/) <br> [Reporting](https://www.onrr.gov/reporting) <br> [Reporting-Revenue](https://www.onrr.gov/reporting/revenue) |26,537 <br> 1,497 <br> 605|
