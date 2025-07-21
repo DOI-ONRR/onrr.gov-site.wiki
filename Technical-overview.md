@@ -14,7 +14,7 @@ We use [Directus](https://directus.io/), [VueJs](https://vuejs.org/), [PostgreSQ
  
 - [VueJs](https://vuejs.org/) - Static site generator and our development environment setup 
 - [PostgreSQL](https://www.postgresql.org/) - Provides the backend database that the CMS connects to 
-- [CircleCI](https://app.circleci.com/projects/project-dashboard/github/ONRR/) - Provides continuous integration, run tests, builds frontend application, deploys to cloud.gov 
+- [GitHub Actions](https://github.com/features/actions) - CI/CD (Continuous Integration and Continuous Deployment) tool built into GitHub. It allows us to automate tasks, such as building, testing, and deploying your website, directly from our repository
 - [Directus](https://directus.io/) - Open source headless CMS 
  
 ## Frontend overview 
