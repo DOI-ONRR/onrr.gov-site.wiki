@@ -25,6 +25,7 @@
     + [Primary](#primary)
     + [Secondary](#secondary)
     + [Expanded](#expanded)
+- [Logo use](#logo-use)
 - [Processes and checklists](#processes-and-checklists)
 - [Additional resources](#additional-resources) 
 
@@ -337,6 +338,22 @@ Currently the only expanded color on the site is Yellow, which is used to accent
 * Mid - B6890F
 * Light - ECB947
 
+## Logo Use
+
+Q: Can I use the ONRR Logo as a screensaver?
+A: The ONRR Logo is for official government use only. Yes, you may use the ONRR logo as the screensaver on your government issued computer, iPhone, iPad or similar device. You cannot use the ONRR Logo as the screensaver on your personal computer or other electronic device.
+
+Q: Can I use it on Facebook, Twitter or other social media?
+A: The ONRR Logo is for official government use only. ONRR's Social Media Coordinator can use the ONRR Logo on ONRR's Facebook page, Twitter feed, and in association with ONRR's other social media accounts. You cannot use the ONRR Logo on your personal Facebook, Twitter, LinkedIn, or other social media accounts. If you would like to associate your social media profile with ONRR, please like or follow the official ONRR accounts.
+
+Q: Can I use it on ​Training Material?
+A: Yes, any product or deliverable used to inform the public or other stakeholders of the role of ONRR should contain the official ONRR Logo.
+
+Q: Can I send it to my brother?
+A: Yes, you can send it any member of the public to inform them of the role of ONRR. Please remember that the logo is for official government use only. Your brother, and any other member of the public, cannot use the logo. As an employee, you cannot allow the use of ONRR logo to endorse any non-federal product, service, enterprise, or publication.
+
+​Q: Can an employee put the logo on stickers, t-shirts, coasters or other promotional type items​ using their own money​?
+A: No, the ONRR Logo is for official government use only. The ONRR Logo cannot be used for other than official business without express written authorization from the Custodian or their designee. ​Employees cannot allow the use of ONRR Logo to endorse any non-federal product, service, enterprise, publication, or product.
 
 ## Processes and checklists
 
