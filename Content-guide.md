@@ -48,7 +48,7 @@ We also design with reading level in mind. We use the free [Hemingway Editor](ht
 
 ### Accessibility Guidance
 
-We have accessibility guidance for [documents](https://github.com/DOI-ONRR/onrr.gov-site/wiki/Accessibility-guidance) and webpages(https://github.com/DOI-ONRR/nrrd/wiki/Accessibility).
+We have accessibility guidance for [documents](https://github.com/DOI-ONRR/onrr.gov-site/wiki/Accessibility-guidance) and [webpages](https://github.com/DOI-ONRR/nrrd/wiki/Accessibility).
 
 ### Designing for Cognitive Disabilities
 
@@ -100,7 +100,7 @@ More than any other writing technique, using active voice and specifying who is 
 
 ### Alt text
 
-We cover alt text in our accessibility guidance for [documents](https://github.com/DOI-ONRR/onrr.gov-site/wiki/Accessibility-guidance) and webpages(https://github.com/DOI-ONRR/nrrd/wiki/Accessibility).
+We cover alt text in our accessibility guidance for [documents](https://github.com/DOI-ONRR/onrr.gov-site/wiki/Accessibility-guidance) and [webpages](https://github.com/DOI-ONRR/nrrd/wiki/Accessibility).
 
 
 ### Bulleted lists
