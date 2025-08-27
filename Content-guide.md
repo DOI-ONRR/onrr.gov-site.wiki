@@ -1,7 +1,7 @@
 ## Table of contents
 - [Introduction](#introduction)
     + [Accessible design principles](#Accessible-design-principles)
-    + [Accessibility](#accessibility-guidance)
+    + [Accessibility guidance](#accessibility-guidance)
     + [Plain Language](#plain-language)
 - [Style guidelines](#style-guidelines)
     + [Abbreviations and acronyms](#abbreviations-and-acronyms)
