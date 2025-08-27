@@ -1,7 +1,7 @@
 ## Table of contents
 - [Introduction](#introduction)
-    + [Inclusive design principles](#Inclusive-design-principles)
-    + [Accessibility](#accessibility)
+    + [Accessible design principles](#Accessible-design-principles)
+    + [Accessibility](#accessibility-guidance)
     + [Plain Language](#plain-language)
 - [Style guidelines](#style-guidelines)
     + [Abbreviations and acronyms](#abbreviations-and-acronyms)
@@ -36,23 +36,17 @@ We generally follow the [Chicago Manual of Style](https://www.chicagomanualofsty
 
 When updating or adding content, add the "Content" label to your Github issue. Also add the "Enhancement or "Maintenance" label, based on the context of the changes being made.
 
-### Inclusive design principles 
+### Accessible design principles 
 
 Not all corners of the internet are accessible to everyone. We design inclusively to communicate to users that we want them to be able to use our services regardless of ability level.  It says a lot to someone with deteriorating eyesight when you go out of your way to include them.
 
-But what is inclusive design?
-
-Our approach to inclusive design is simple:
-
 **We want to ensure ONRR.gov is accessible and welcoming to everyone who wants to use it.**
 
-To that end, we plan, structure, and build our content with inclusivity in mind through the whole process.  Visual ease of use is one area of focus, so we design for colorblindness as well as the full spectrum of visual impairment.
+To that end, we plan, structure, and build our content with accessibility in mind through the whole process. Visual ease of use is one area of focus, so we design for colorblindness as well as the full spectrum of visual impairment.
 
-We also design with reading level in mind.  We use the free [Hemingway Editor](https://hemingwayapp.com/) to check reading levels before publishing, and if text is above a tenth-grade reading level we simplify it.  Additionally, we design with a focus on gender inclusion and generally avoid specifically gendered words and phrases.
+We also design with reading level in mind. We use the free [Hemingway Editor](https://hemingwayapp.com/) to check reading levels before publishing, and if text is above a tenth-grade reading level we simplify it. 
 
-
-
-### Accessibility
+### Accessibility Guidance
 
 We have written [accessibility guidance](https://github.com/DOI-ONRR/nrrd/wiki/Accessibility).
 
