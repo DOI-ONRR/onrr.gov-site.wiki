@@ -38,7 +38,7 @@ When updating or adding content, add the "Content" label to your Github issue. A
 
 ### Accessible design principles 
 
-Not all corners of the internet are accessible to everyone. We design inclusively to communicate to users that we want them to be able to use our services regardless of ability level.  It says a lot to someone with deteriorating eyesight when you go out of your way to include them.
+Not all corners of the internet are accessible to everyone. We design inclusively to communicate to users that we want them to be able to use our services regardless of ability level. It says a lot to someone with deteriorating eyesight when you go out of your way to include them.
 
 **We want to ensure ONRR.gov is accessible and welcoming to everyone who wants to use it.**
 
@@ -52,19 +52,19 @@ We have written [accessibility guidance](https://github.com/DOI-ONRR/nrrd/wiki/A
 
 ### Designing for Cognitive Disabilities
 
-In designing the site for maximum usability, we keep cognitive disabilities in mind.  Users with cognitive impairments can be limited in the way and manner they receive information from the web. 
+In designing the site for maximum usability, we keep cognitive disabilities in mind. Users with cognitive impairments can be limited in the way and manner they receive information from the web. 
 
-Stress and anxiety are often intensified when users fill out forms; onrr.gov does not ask users to fill out forms.  To ensure accessibility for users with cognitive disabilities, we follow federal plain language guidelines. Specifics are listed below. 
+Stress and anxiety are often intensified when users fill out forms; onrr.gov does not ask users to fill out forms. To ensure accessibility for users with cognitive disabilities, we follow federal plain language guidelines. Specifics are listed below. 
 
 
 ### Plain Language
- - A core part of accessibility is plain language.  We follow the [federal plain language guidelines](https://www.plainlanguage.gov/guidelines/), some of which are listed below.  Take some time to read through the guidelines, and keep them in mind as you write.
+ - A core part of accessibility is plain language. We follow the [federal plain language guidelines](https://www.plainlanguage.gov/guidelines/), some of which are listed below. Take some time to read through the guidelines, and keep them in mind as you write.
 
- -  Write for your audience. The first rule of plain language is: write for your audience. Use language your audience understands and feels comfortable with.  Know the expertise and interest of your average reader, and write to that person.  We aim for a grade ten reading level on revenuedata.doi.gov.
+ -  Write for your audience. The first rule of plain language is: write for your audience. Use language your audience understands and feels comfortable with. Know the expertise and interest of your average reader, and write to that person. We aim for a grade ten reading level on revenuedata.doi.gov.
 
- - Organize the information. Organization is key. Start by stating your purpose and the bottom line. Lay things out in a logical order. Use lists for visual clarity.  Put the most important information at the beginning and include background information (when necessary) toward the end.
+ - Organize the information. Organization is key. Start by stating your purpose and the bottom line. Lay things out in a logical order. Use lists for visual clarity. Put the most important information at the beginning and include background information (when necessary) toward the end.
 
- - Choose your words carefully. Words matter. They are the most basic building blocks of written and spoken communication. Don’t complicate things by using jargon, technical terms, or abbreviations without a full title. Choose your words carefully and be consistent in your writing style.  Word choice is an important part of communicating clearly.
+ - Choose your words carefully. Words matter. They are the most basic building blocks of written and spoken communication. Don’t complicate things by using jargon, technical terms, or abbreviations without a full title. Choose your words carefully and be consistent in your writing style. Word choice is an important part of communicating clearly.
 
  - Be concise.
  
@@ -81,7 +81,7 @@ Stress and anxiety are often intensified when users fill out forms; onrr.gov doe
 - For acronyms that are only used once or twice on a page, or are very short, do not use the acronym.
 - Do not include the definite article ("the") in front of abbreviated government agencies (use _DOI_, not _the DOI_).
 - Try to limit the use of acronyms, especially several in a row. If you are writing in the voice of an agency or bureau – and the origin of that voice is obvious to users – write 'we' instead of the distant and formal acronym.
-- Plurals of acronyms and initialisms are indicated with an s without an apostrophe.  UCAs, not UCA's.  Apostrophes denote possession, not plural form.   
+- Plurals of acronyms and initialisms are indicated with an s without an apostrophe. UCAs, not UCA's. Apostrophes denote possession, not plural form.   
 
 
 ### Active voice
@@ -154,7 +154,7 @@ To do this:
 * Text #2 is blue and bolded `#00008B`
 * Text #3 is dark green and italicized `#006400`
 
-We use blue and dark green for two reasons.  Firstly, there is sufficient contrast from black text to both blue and dark green for most people to see the difference.  Secondly, there are two types of colorblindness: red/green and blue/yellow.  Using green and blue prevents overlapping both types of colorblindness, and helps more people access and understand the text.  
+We use blue and dark green for two reasons. Firstly, there is sufficient contrast from black text to both blue and dark green for most people to see the difference. Secondly, there are two types of colorblindness: red/green and blue/yellow. Using green and blue prevents overlapping both types of colorblindness, and helps more people access and understand the text.  
 
 ### Footnotes
 
@@ -185,7 +185,7 @@ We cover links in our [accessibility guidance](https://github.com/DOI-ONRR/nrrd/
 
 ### Punctuation
 
-- Use the Oxford comma. The Oxford comma differentiates between items in a list and has legal application.  For example, "resources, lands and waters" has a different meaning than "resources, lands, and waters."
+- Use the Oxford comma. The Oxford comma differentiates between items in a list and has legal application. For example, "resources, lands and waters" has a different meaning than "resources, lands, and waters."
 - Avoid using ampersands and slashes. Only use an ampersand when it is part of a proper noun or official name.  
 - Add a single space after each period.
 - Punctuate imperative sentences (e.g., 'Help us improve this website.'), _unless_ the imperative sentence is a call-to-action link ('Learn more about this thing →'). Punctuation on imperative links can appear stylistically messy and be [perceived as unnecessarily demanding or rude](https://newrepublic.com/article/115726/period-our-simplest-punctuation-mark-has-become-sign-anger) by users.
@@ -199,7 +199,6 @@ We cover links in our [accessibility guidance](https://github.com/DOI-ONRR/nrrd/
 - Use plural section symbol (§§) when referencing multiple citations without "30 CFR" present. 
     - Example: "§§1206.177-181"
 
-
 ### Subscript and superscript
 
 Use `<sub>` and `<sup>` tags for subscript and superscript when possible (e.g., **CO<sub>2</sub>**) _except_ when writing data documentation. In that case, represent the format the same way it's presented in the data (e.g., CO2).
@@ -208,7 +207,6 @@ Use `<sub>` and `<sup>` tags for subscript and superscript when possible (e.g., 
 
 ### Specific words and phrases
 
-
 **Alaska Native**, not Alaskan Native
 
 **Congress** and U.S. Congress, capitalize when used as a proper noun, do not capitalize "congressional"
@@ -216,14 +214,6 @@ Use `<sub>` and `<sup>` tags for subscript and superscript when possible (e.g., 
 **dataset**, not data set
 
 **department**, not dept.
-
-**EITI Standard**
-
-**Energy Information Administration**, not Energy Information Agency
-
-**Environmental Assessment**
-
-**Environmental Impact Statement** (EIS): don’t capitalize site-specific or programmatic preceding EIS
 
 **Executive Summary**
 
@@ -237,17 +227,11 @@ Use `<sub>` and `<sup>` tags for subscript and superscript when possible (e.g., 
 
 **forests**, not timber
 
-**GOMESA**, not GoMESA or gomesa
-
-**general fund**, unless referring to the federal General Fund of the Treasury
-
 **government**: do not capitalize
 
 **hardrock minerals**, not hard rock minerals
 
-**Independent Administrator**: include glossary link on first mention, and avoid using IA unless it's mentioned many times on one page
-
-**Indian** is a term with specific legal and policy meanings.  ONRR.gov uses the term Indian to refer to specific policies, regulations, committees, etc. 
+**Indian** is a term with specific legal and policy meanings. ONRR.gov uses the term Indian to refer to specific policies, regulations, committees, etc. 
 
 **lease holder**, not lessee
 
@@ -269,8 +253,6 @@ Use `<sub>` and `<sup>` tags for subscript and superscript when possible (e.g., 
 
 **personal income tax**, not individual income tax
 
-**reclamation**, not remediation
-
 **revenues** refers to Department of the Interior revenues from extraction on federal lands and waters
 
 **rights-of-way** for plural usage instead of "right-of-ways" or "rights of way"
@@ -287,14 +269,12 @@ Use `<sub>` and `<sup>` tags for subscript and superscript when possible (e.g., 
 
 **U.S. government**
 
-**USEITI**: no periods or spaces
-
 **north, south, east, west**: Do not capitalize directions _except_ when referring to specific regions (e.g., "the West")
 
 
 ### Use of gender
 
-Minimize the use of gendered pronouns, "he, she, his, hers, etc." in official communication products.  Gender neutral options include:
+Minimize the use of gendered pronouns in official communication products. Gender neutral options include:
 * reporter/the reporter
 * mineral owner/the mineral owner
 * individual/the individual
@@ -312,25 +292,18 @@ Minimize the use of gendered pronouns, "he, she, his, hers, etc." in official co
 
 
 ##  Color use in cards
-We use cards on the site to draw the user's attention to different options available on the page, like contacts cards or links going off site.  Different cards contain different information.  Primary is used for most cards, secondary is used for contact information, and announcements are accented with yellow.   
+We use cards on the site to draw the user's attention to different options available on the page, like contacts cards or links going off site.  Different cards contain different information. Primary is used for most cards, secondary is used for contact information, and announcements are accented with yellow.   
 
 ### Primary
-Primary is used to accent the vast majority of cards, with the exception of contact information and announcements.  Primary HTML Hex values are:
-* Dark - 000051
-* Mid - 1A227E
-* Light - 534AAE
+Primary is used to accent the vast majority of cards, with the exception of contact information and announcements.  Primary HTML Hex value is:1A227E.
 
 ### Secondary
-Secondary is used to accent contact information cards.  Secondary HTML Hex values are:
-* Dark - 004A74
-* Mid - 0076A3
-* Light - 52A5D4
+Secondary is used to accent contact information cards.  Secondary HTML Hex value is: 0076A3.
 
 ### Expanded
-Currently the only expanded color on the site is Yellow, which is used to accent announcements.  Yellow HTML Hex values are:
-* Dark - 825C100
-* Mid - B6890F
-* Light - ECB947
+* Yellow HTML Hex value is: ECB947
+* Green HTML Hex value is: 4AAd79
+* Purple HTML Hex values is: 650D79
 
 ## Logo Use
 
