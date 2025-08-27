@@ -299,9 +299,7 @@ Use `<sub>` and `<sup>` tags for subscript and superscript when possible (e.g., 
 
 ### Use of gender
 
-As per President Biden's [Executive Order on Preventing and Combating Discrimination on the Basis of Gender Identity or Sexual Orientation](https://www.whitehouse.gov/briefing-room/presidential-actions/2021/01/20/executive-order-preventing-and-combating-discrimination-on-basis-of-gender-identity-or-sexual-orientation/) it is the policy of the Office of Natural Resource Revenue to make products and services as inclusive and accessible as possible.
-
-To that end, it is our policy to minimize the use of gendered pronouns, "he, she, his, hers, etc." in official communication products.  Gender neutral options include:
+Minimize the use of gendered pronouns, "he, she, his, hers, etc." in official communication products.  Gender neutral options include:
 * reporter/the reporter
 * mineral owner/the mineral owner
 * individual/the individual
