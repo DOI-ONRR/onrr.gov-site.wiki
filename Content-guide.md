@@ -48,7 +48,7 @@ We also design with reading level in mind. We use the free [Hemingway Editor](ht
 
 ### Accessibility Guidance
 
-We have written [accessibility guidance](https://github.com/DOI-ONRR/onrr.gov-site/wiki/Accessibility-guidance).
+We have accessibility guidance for [documents](https://github.com/DOI-ONRR/onrr.gov-site/wiki/Accessibility-guidance) and webpages(https://github.com/DOI-ONRR/nrrd/wiki/Accessibility).
 
 ### Designing for Cognitive Disabilities
 
@@ -100,7 +100,7 @@ More than any other writing technique, using active voice and specifying who is 
 
 ### Alt text
 
-We cover alt text in our [accessibility guidance](https://github.com/DOI-ONRR/nrrd/wiki/Accessibility).
+We cover alt text in our accessibility guidance for [documents](https://github.com/DOI-ONRR/onrr.gov-site/wiki/Accessibility-guidance) and webpages(https://github.com/DOI-ONRR/nrrd/wiki/Accessibility).
 
 
 ### Bulleted lists
@@ -211,8 +211,6 @@ Use `<sub>` and `<sup>` tags for subscript and superscript when possible (e.g., 
 
 **Congress** and U.S. Congress, capitalize when used as a proper noun, do not capitalize "congressional"
 
-**dataset**, not data set
-
 **department**, not dept.
 
 **Executive Summary**
@@ -224,8 +222,6 @@ Use `<sub>` and `<sup>` tags for subscript and superscript when possible (e.g., 
 **federal** (adj.)
 
 **federal lands and waters**: when discussing both, don't abbreviate to federal lands 
-
-**forests**, not timber
 
 **government**: do not capitalize
 
