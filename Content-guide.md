@@ -324,7 +324,10 @@ Secondary is used to accent contact information cards.  Secondary HTML Hex value
 
 ## Processes and checklists
 
-[How to Update ONRR.gov](https://github.com/ONRR/onrr.gov-site/wiki/How-to-Update-ONRR.gov)
+* [How to update ONRR.gov](https://github.com/ONRR/onrr.gov-site/wiki/How-to-Update-ONRR.gov)
+* [Submitting GitHub requests to update ONRR.gov](https://github.com/DOI-ONRR/onrr.gov-site/wiki/Using-github)
+* [CMS user guide](https://github.com/DOI-ONRR/onrr.gov-site/wiki/CMS-user-guide)
+* [Releasing changes to production using the CMS](https://github.com/DOI-ONRR/onrr.gov-site/wiki/Releasing-changes-to-production-for-the-new-CMS)
 
 ## Additional resources 
 - [The U.S. Government Printing Office style manual](https://www.gpo.gov/fdsys/pkg/GPO-STYLEMANUAL-2008/pdf/GPO-STYLEMANUAL-2008.pdf)
