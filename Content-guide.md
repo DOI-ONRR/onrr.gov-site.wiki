@@ -171,7 +171,7 @@ _Avoid using footnotes if another pattern can be used to achieve the same or sim
 
 ### Links
 
-We cover links in our [accessibility guidance](https://github.com/DOI-ONRR/nrrd/wiki/Accessibility).
+We cover links in our accessibility guidance for [documents](https://github.com/DOI-ONRR/onrr.gov-site/wiki/Accessibility-guidance) and [webpages](https://github.com/DOI-ONRR/nrrd/wiki/Accessibility).
 
 ### Numbers
 
