@@ -30,7 +30,6 @@
 - [Additional resources](#additional-resources) 
 
 ## Introduction 
-This content guide builds on the [Conscious Style Guide](https://www.consciousstyleguide.com/).
 
 We generally follow the [Chicago Manual of Style](https://www.chicagomanualofstyle.org/book/ed17/frontmatter/toc.html).
 
