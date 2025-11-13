@@ -36,6 +36,7 @@ Oct 2024|47,531|19,839|7,473|
 ## Monthly Dashboard Report
 **Month**|**Report**|
 :-----:|:-----:|
+**Fiscal Year 2025**|[FY 2025 Dashboard](https://github.com/ONRR/research/blob/main/onnr-dot-gov-research/analytics/FY25/onrr.gov_2025_FY.pdf)|
 Sep 2025|[Sep 2025 Dashboard](https://github.com/ONRR/research/blob/main/onnr-dot-gov-research/analytics/FY25/onrr.gov_2025_09.pdf)|
 Aug 2025|[Aug 2025 Dashboard](https://github.com/ONRR/research/blob/main/onnr-dot-gov-research/analytics/FY25/onrr.gov_2025_08.pdf)|
 Jul 2025|[Jul 2025 Dashboard](https://github.com/ONRR/research/blob/main/onnr-dot-gov-research/analytics/FY25/onrr.gov_2025_07.pdf)|
