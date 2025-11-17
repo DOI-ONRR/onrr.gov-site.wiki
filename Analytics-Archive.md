@@ -3,7 +3,6 @@
 ## Table of contents
 - [Users, sessions & page views](#Users-sessions--page-views)
 - [Monthly Dashboard Report](#Monthly-Dashboard-Report)
-- [Site Searches](#Site-Searches)
 - [Landing Pages](#Landing-Pages) 
 - [Most Viewed Pages](#Most-Viewed-Pages)
 - [Referring Pages](#Referrers)
@@ -11,7 +10,8 @@
 - [Browsers](#Browsers)
 - [Downloads](#Downloads)
 - [Outbound Links](#Outbound-Links)
-- [Analytics we are no longer tracking](#Analytics-we're-no-longer-tracking)
+- [Site Searches](#Site-Searches)
+- [Analytics we are no longer tracking](#analytics-were-no-longer-tracking)
 
 ## Users, sessions & page views
 ![Users, sessions & page views on a line graph. Numbers are in table below.](https://github.com/ONRR/research/blob/main/onnr-dot-gov-research/analytics/ONRR_gov_Users_archive.PNG)
