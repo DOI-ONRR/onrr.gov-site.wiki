@@ -13,6 +13,7 @@ NOTE:
 
 **Month**|**Page Views**|**Sessions**|**Users**|
 :-----:|:-----:|:-----:|:-----:|
+Jan 2025|50,063|24,981|12,733|
 Dec 2025|40,099|20,433|9,923|
 Nov 2025|33,038|17,313|9,649|
 Oct 2025|32,756|17,154|9,227|
@@ -27,6 +28,7 @@ Oct 2025|32,756|17,154|9,227|
 ## Monthly Dashboard Report
 **Month**|**Report**|
 :-----:|:-----:|
+Jan 2026|[Jan 2026 Dashboard](https://github.com/ONRR/research/blob/main/onnr-dot-gov-research/analytics/FY26/onrr.gov_2026_01.pdf)|
 Dec 2025|[Dec 2025 Dashboard](https://github.com/ONRR/research/blob/main/onnr-dot-gov-research/analytics/FY26/onrr.gov_2025_12.pdf)|
 Nov 2025|[Nov 2025 Dashboard](https://github.com/ONRR/research/blob/main/onnr-dot-gov-research/analytics/FY26/onrr.gov_2025_11.pdf)|
 Oct 2025|[Oct 2025 Dashboard](https://github.com/ONRR/research/blob/main/onnr-dot-gov-research/analytics/FY26/onrr.gov_2025_10.pdf)|
@@ -35,6 +37,7 @@ Oct 2025|[Oct 2025 Dashboard](https://github.com/ONRR/research/blob/main/onnr-do
 ## Landing Pages 
 | Month | Top Landing Pages | Sessions | 
 | :----- | :---------------- | :-------- |
+| Jan 2025| [Homepage](https://www.onrr.gov/) <br> (not set) <br> [Reporting](https://www.onrr.gov/reporting) <br> |12,123<br>1,633<br>726|
 | Dec 2025| [Homepage](https://www.onrr.gov/) <br> (not set) <br> [Reporting](https://www.onrr.gov/reporting) <br> |10,403<br>1,357<br>669|
 | Nov 2025| [Homepage](https://www.onrr.gov/) <br> (not set) <br> [Reporting](https://www.onrr.gov/reporting) <br> |8,495<br>1,007<br>515|
 | Oct 2025| [Homepage](https://www.onrr.gov/) <br> (not set) <br> [Reporting](https://www.onrr.gov/reporting) <br> |8,949<br>1,108<br>613|
@@ -49,6 +52,7 @@ Oct 2025|[Oct 2025 Dashboard](https://github.com/ONRR/research/blob/main/onnr-do
 ## Most Viewed Pages 
 | Month | Top Pages | Pageviews| 
 | :----- | :---------------- | :-------- |
+| Jan 2026|[Homepage](https://www.onrr.gov/) <br> [Reporting](https://www.onrr.gov/reporting) <br> [NYMEX Prices](https://www.onrr.gov/valuation?tabs=pricing,nymex-oil-prices) |27,746 <br> 1,420 <br> 859|
 | Dec 2025|[Homepage](https://www.onrr.gov/) <br> [Reporting](https://www.onrr.gov/reporting) <br> [NYMEX Prices](https://www.onrr.gov/valuation?tabs=pricing,nymex-oil-prices) |23,456 <br> 1,528 <br> 535|
 | Nov 2025|[Homepage](https://www.onrr.gov/) <br> [Reporting](https://www.onrr.gov/reporting) <br> [Public Affairs](https://www.onrr.gov/about/public-affairs) |17,828 <br> 1,193 <br> 738|
 | Oct 2025|[Homepage](https://www.onrr.gov/) <br> [Reporting](https://www.onrr.gov/reporting) <br> [NYMEX Prices](https://www.onrr.gov/valuation?tabs=pricing,nymex-oil-prices) |17,837 <br> 1,328 <br> 782|
@@ -64,6 +68,7 @@ Oct 2025|[Oct 2025 Dashboard](https://github.com/ONRR/research/blob/main/onnr-do
 ## Referrers
 | Month | Referrer | Sessions | 
 | :----- | :---------------- | :-------- |
+| Jan 2026 |Direct<br>Google<br>Bing|20,563<br>2,324<br>1,082|
 | Dec 2025 |Direct<br>Google<br>Bing|17,756<br>1,586<br>933|
 | Nov 2025 |Direct<br>Google<br>Bing|15,034<br>1,433<br>761|
 | Oct 2025 |Direct<br>Google<br>Bing|14,564<br>1,772<br>966|
@@ -79,6 +84,7 @@ Oct 2025|[Oct 2025 Dashboard](https://github.com/ONRR/research/blob/main/onnr-do
 Percentage of users.
 | Month | Desktop | Tablet | Mobile | 
 | :----- | :------- | :------ | :------ |
+| Jan 2026 | 92.96% | 0.27% | 6.82% |
 | Dec 2025 | 95.51% | 0.23% | 4.33% |
 | Nov 2025 | 95.48% | 0.15% | 4.36% |
 | Oct 2025 | 94.44% | 0.13% | 5.60% |
@@ -95,6 +101,7 @@ Percentages are percentages of total sessions.  Browsers used by 10% or more of 
 
 | Month | Desktop Browsers | Mobile Browsers | Tablet Browsers |
 | :---- | :--------------- | :-------------- | :-------------- | 
+| Jan 2026 |**Chrome (51.05%)** <br> **Edge (36.94%)** <br> not set (4.18%) | Chrome (2.23%) <br> Safari (2.22%)|  |
 | Dec 2025 |**Chrome (52.97%)** <br> **Edge (39.61%)** <br> not set (2.35%) | Safari (1.55%) <br> Chrome (1.21%)|  |
 | Nov 2025 |**Chrome (56.55%)** <br> **Edge (34.61%)** <br> not set (2.66%) <br> Mozilla Compatible Agent (1.33%)| Safari (1.93%) <br> Chrome (1.32%)|  |
 | Oct 2025 |**Chrome (54.49%)** <br> **Edge (37.40%)** <br> not set (3.05%) | Safari (2.14%) <br> Chrome (1.44%)|  |
@@ -109,6 +116,7 @@ Percentages are percentages of total sessions.  Browsers used by 10% or more of 
 ## Downloads
 | Month | Top Files | Downloads | 
 | :----- | :--------------------- | :--------- |
+| Jan 2026 | [Cross-Reference Lease to Agreement Number](https://onrr.gov/document/xref.xlsx) <br> [Active Leases - Sorted by State and Agency Lease Number](https://www.onrr.gov/document/ALwState.xlsx) <br>  [Minerals Revenue Handbook](https://www.onrr.gov/document/RRM-Printable.Minerals.Revenue.Handbook.pdf)| 313 <br> 258 <br> 167 |
 | Dec 2025 | [Cross-Reference Lease to Agreement Number](https://onrr.gov/document/xref.xlsx) <br> [Active Leases - Sorted by State and Agency Lease Number](https://www.onrr.gov/document/ALwState.xlsx) <br>  [Minerals Revenue Handbook](https://www.onrr.gov/document/RRM-Printable.Minerals.Revenue.Handbook.pdf)| 298 <br> 212 <br> 129 |
 | Nov 2025 | [Cross-Reference Lease to Agreement Number](https://onrr.gov/document/xref.xlsx) <br> [Active Leases - Sorted by State and Agency Lease Number](https://www.onrr.gov/document/ALwState.xlsx) <br>  [Minerals Revenue Handbook](https://www.onrr.gov/document/RRM-Printable.Minerals.Revenue.Handbook.pdf)| 186 <br> 163 <br> 98 |
 | Oct 2025 | [Cross-Reference Lease to Agreement Number](https://onrr.gov/document/xref.xlsx) <br> [Active Leases - Sorted by State and Agency Lease Number](https://www.onrr.gov/document/ALwState.xlsx) <br>  [NYMEX September Prices](https://www.onrr.gov/document/NYMEX092025.xlsx)| 242 <br> 228 <br> 109 |
@@ -123,6 +131,7 @@ Percentages are percentages of total sessions.  Browsers used by 10% or more of 
 ## Outbound Links
 | Month | Top Links | Count | 
 | :----- | :--------------------- | :--------- |
+| Jan 2026 |[eCommerce](https://onrrreporting.onrr.gov)<br>[WebCenter Portal](https://portal.onrr.gov)<br>[emarf](https://emarf.onrr.gov) |7,056<br>5,510<br>311|
 | Dec 2025 |[eCommerce](https://onrrreporting.onrr.gov)<br>[WebCenter Portal](https://portal.onrr.gov)<br>[emarf](https://emarf.onrr.gov) |6,065<br>5,644<br>243|
 | Nov 2025 |[eCommerce](https://onrrreporting.onrr.gov)<br>[WebCenter Portal](https://portal.onrr.gov)<br>[emarf](https://emarf.onrr.gov) |5,674<br>3,961<br>213|
 | Oct 2025 |[eCommerce](https://onrrreporting.onrr.gov)<br>[WebCenter Portal](https://portal.onrr.gov)<br>[emarf](https://emarf.onrr.gov) |6,583<br>3,690<br>258|
@@ -137,6 +146,7 @@ Percentages are percentages of total sessions.  Browsers used by 10% or more of 
 ## Site Searches
 | Month | Total Unique Searches | Top Terms | 
 | :----- | :--------------------- | :--------- |
+| Jan 2026 |982|emarf (48), 4444 (17), royalties (13), uca (9), sliding scale (9)|
 | Dec 2025 |938|emarf (26), estimates (13), form 4444 (12), 4444 (11), keepwhole (9)|
 | Nov 2025 |613|emarf (23), handbook (13), cross reference (8), interest calculator (8), 4444 (7)|
 | Oct 2025 |625|emarf (18), nymex (8), pricing (7), handbook (7), unbundling (7)|
