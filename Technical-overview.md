@@ -22,8 +22,7 @@ We use [Directus](https://directus.io/), [VueJs](https://vuejs.org/), [PostgreSQ
 - [VueJs](https://vuejs.org/) - Frontend of application 
 - [VuetifyJs](https://vuetifyjs.com/en/) - UI Library with beautifully handcrafted Material Components 
 - [Apollo Client](https://www.apollographql.com/docs/react/) - Connect to our backend graphql server 
-- [Sass](https://sass-lang.com/) - CSS with super powers 
-- [EditorJs](https://editorjs.io/) - Open source customizable block style editor 
+- [Sass](https://sass-lang.com/) - CSS with super powers
  
 ## API/Backend overview 
  
@@ -31,21 +30,11 @@ We use [Directus](https://directus.io/), [VueJs](https://vuejs.org/), [PostgreSQ
 - [PostgresSql](https://www.postgresql.org/) - Database 
 - [Cloud.gov](https://cloud.gov/) - Hosting solution 
  
-## Testing overview 
- 
-- Previews - User Acceptance testing, each code branch has a preview site generated 
-- [ESLint](https://eslint.org/) - Code syntax and formatting 
-- [Vue Testing Library](https://testing-library.com/docs/vue-testing-library/intro/) Vue testing library 
-- [puppeteer](https://github.com/puppeteer/puppeteer) - End to End testing 
-- [lighthouse](https://github.com/GoogleChrome/lighthouse) - Performance and Accessibility testing 
- 
-## Frontend dev apps 
+## Development tool kit
  
 - [VS Code](https://code.visualstudio.com/) - Open source code editor 
 - [Node.js](https://nodejs.org/en/) - open-source, cross-platform JavaScript runtime environment 
 - [NPM](https://www.npmjs.com/) - node package manager 
-- [Yarn](https://yarnpkg.com/) - Uber hip package manager 
-- [NVM](https://github.com/nvm-sh/nvm) - Node version manager 
 - [Git](https://git-scm.com/) - Open source version control 
 - [Docker](https://www.docker.com/) - Platform designed to help developers build, share, and run modern applications 
-- [Spotify](https://open.spotify.com/) - All the music you'll ever need 
+- [Cloud Foundry CLI]() - Utility for managing cloud.gov apps and services
