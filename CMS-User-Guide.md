@@ -614,19 +614,17 @@ Note: this is a general description of how to update a collection; while the ima
 
 4. In this display there are several fields to fill out
     - Under “Status” select “Published”
-    - Under “Spreadsheet” select “Upload File from Device” and upload the month that you want to add. There is a separate spreadsheet for each month and year so there will be 12 spreadsheets to upload annually. Refer to existing spreadsheets for an example if you are asked to create these spreadsheets.
+    - Under “Spreadsheet” select “Upload File from Device” and upload the month that you want to add. There is a separate spreadsheet for each month and year so there will be 12 spreadsheets to upload annually. Refer to existing spreadsheets for an example if you are asked to create these spreadsheets. The CMS will use the spreadsheet to automatically populate the Date and the Index Zones fields. 
 
 ![Image of the Upload File window](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/IGMP_3.png) 
 
-5. Under “Index Zone” select “Create New” and then type in your “Designated Area”, “Price”, and “Due Date” as shown below. You will need to do this for each Index Zone you are adding. 
+5. Remember to click all “Check Mark” buttons at the top right to save your work!
 
-![Image of the Create New window, showing options listed in Step 5](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/IGMP_4.png)
-
-6. This is what a completed month looks like once you’ve added all information
+6. If you navigate back into the month you uploaded you can see what a completed month looks like once you’ve uploaded your spreadsheet.
 
 ![Image of a completed month, with Status, Spreadsheet, Date, and Index Zones filled out](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/IGMP_5.png)
 
-7. Remember to click all “Check Mark” buttons at the top right to save your work!
+
 8. Repeat steps 1-5 for each month that you are adding to the site
 9. Newly uploaded files will be at the bottom of the list. Move the new files to the top of the list, so they are in chronological order going backward from the most recent month.
 
