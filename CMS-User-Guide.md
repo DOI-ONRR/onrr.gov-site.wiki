@@ -610,7 +610,7 @@ Note: this is a general description of how to update a collection; while the ima
 
 3. Clicking the ‘Plus’ button will open a new ‘Creating Item in Indian Gas Major Portion’ display, as shown below:
 
-![Image of the "Creating Item in Indian Gas Major Portion" window, showing the option fields described in Step 4](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/IGMP_2.png)
+![Image of the "Creating Item in Indian Gas Major Portion" window, showing the option fields described in Step 3](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/IGMP_2.png)
 
 4. In this display there are several fields to fill out
     - Under “Status” select “Published”
@@ -619,15 +619,14 @@ Note: this is a general description of how to update a collection; while the ima
 ![Image of the Upload File window](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/IGMP_3.png) 
 
 5. Remember to click all “Check Mark” buttons at the top right to save your work!
-
+![Image of the Check Mark box](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/IGMP_4.png)
 6. If you navigate back into the month you uploaded you can see what a completed month looks like once you’ve uploaded your spreadsheet.
 
 ![Image of a completed month, with Status, Spreadsheet, Date, and Index Zones filled out](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/IGMP_5.png)
-
-
 8. Repeat steps 1-5 for each month that you are adding to the site
 9. Newly uploaded files will be at the bottom of the list. Move the new files to the top of the list, so they are in chronological order going backward from the most recent month.
 10. Review your changes on the preview site. If happy with, go back into the CMS and flow your changes to the dev site. If happy with the dev site, go into the dev CMS and flow to the live site. Always check the live site to make sure everything looks okay. Reach out to web management team for assistance if needed. 
+![Image of a the flow box](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/IGMP_6.png)
 
 ## Indian Gas Index Zone Pricing
 
