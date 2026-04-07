@@ -19,6 +19,7 @@
 * [Releasing changes](Releasing-changes-to-production)
 
 #### Content Management System (CMS)
+* [Content update policy](Content-update-policy)
 * [Adding content internal checklist](Adding-content-internal-checklist)
 * [CMS user guide](CMS-user-guide)
 * [Content review process](Content-review-process)
