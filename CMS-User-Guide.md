@@ -627,6 +627,7 @@ Note: this is a general description of how to update a collection; while the ima
 
 8. Repeat steps 1-5 for each month that you are adding to the site
 9. Newly uploaded files will be at the bottom of the list. Move the new files to the top of the list, so they are in chronological order going backward from the most recent month.
+10. Review your changes on the preview site. If happy with, go back into the CMS and flow your changes to the dev site. If happy with the dev site, go into the dev CMS and flow to the live site. Always check the live site to make sure everything looks okay. Reach out to web management team for assistance if needed. 
 
 ## Indian Gas Index Zone Pricing
 
