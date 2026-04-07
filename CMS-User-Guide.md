@@ -610,7 +610,7 @@ Note: this is a general description of how to update a collection; while the ima
 
 3. Clicking the ‘Plus’ button will open a new ‘Creating Item in Indian Gas Major Portion’ display, as shown below:
 
-![Image of the "Creating Item in Indian Gas Major Portion" window, showing the option fields described in Step 3](https://raw.githubusercontent.com/DOI-ONRR/research/tree/main/assets/img/CMS%20User%20Guide/IGMP_2.png)
+![Image of the "Creating Item in Indian Gas Major Portion" window, showing the option fields described in Step 3](https://github.com/DOI-ONRR/research/blob/main/assets/img/CMS%20User%20Guide/IGMP_2.png)
 
 4. In this display there are several fields to fill out
     - Under “Status” select “Published”
