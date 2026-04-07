@@ -655,9 +655,11 @@ Note: this is a general description of how to update a collection; while the ima
 
 ![Image of the IBMP collection, with the plus button highlighted](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/IBMP_1.png)
 
+
 3. Clicking the ‘Plus’ button will open a new ‘Creating Item in IBMP’ display, as shown below:
 
-![Image of the "Creating Item in IBMP" display, with the status and spreadsheet inputs highlighted](https://github.com/ONRR/research/blob/master/assets/img/CMS%20User%20Guide/IBMP_2.png)
+![Image of the "Creating Item in IBMP" display, with the status and spreadsheet inputs highlighted](![IBMP Screenshot](https://raw.githubusercontent.com/DOI-ONRR/research/main/assets/img/CMS%20User%20Guide/IBMP_2.png)
+
 
 4. In this display there are several fields to fill out
     - Under “Status” select “Published”
