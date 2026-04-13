@@ -18,6 +18,7 @@ The [Content Management System](CMS) is where we update content for the new onrr
   * [Linking to PDFs and other documents](#Linking-to-PDFs-and-other-documents)
   * [Updating and archiving documents](#Updating-and-archiving-documents)
   * [Updating collections](#Updating-collections)
+  * [Updating events collection](#Updating-events-collection)
   * [Updating press release collection](#Updating-press-release-collection)
   * [Updating pricing collections](#Updating-pricing-collections)
       * [Indian Gas Major Portion Pricing](#Indian-Gas-Major-Portion-Pricing)
@@ -528,6 +529,114 @@ Note: this is a general description of how to update a collection; while the ima
 8. Go to the page that holds the collection on the Dev site and check that the content has been updated with the file you uploaded. Send this link to the SME for review.
 9. After the SME reviews the changes and approves, select the updated collection entry by checking the box to the left of its name, and then expanding the flow tool on the right panel and clicking the Publish button.
 
+# Updating events collection
+## How to Add a New Event in the ONRR CMS
+Beginner Step-by-Step Guide
+This guide walks you through creating an event in the Preview CMS, reviewing it, and publishing it to Dev and Live
+
+### Phase 1: Create the Event in the Preview CMS
+
+Step 1: Log in to the Preview CMS
+* Open the Preview CMS login page and enter your username and password.
+
+Step 2: Open the Events Collection
+1. Locate the left-hand menu.
+2. Click **Events** (this is called a collection — it stores all events).
+
+Step 3: Create a New Event
+1. Click the blue **+ (plus)** button in the top-right corner.
+2. This opens a blank event form.
+
+Step 4: Complete the Event Form
+* Use your Word document to copy and paste content into the correct fields.
+
+**Required Fields**
+
+**Status**
+- Change from Draft to Published
+
+**Published On**
+- Select today’s date
+
+**Event Start Date & Time**
+- Choose the event start date
+- Set the time to 01:00
+
+**Event End Date & Time**
+- Choose the event end date
+- Set the time to 23:00
+
+**Content Fields**
+
+- Time
+- Title
+- Location
+- Description
+- Who Should Attend
+- Other Information
+- Contact
+- Email
+Important
+
+**Is Training**
+- DO NOT check this box
+
+If checked, the event will appear under Training instead of Events.
+
+Step 5: Save the Event
+
+Click the blue checkmark button in the top-right corner.
+
+### Phase 2: Review in Preview
+
+Step 6: Confirm the Event Appears
+
+1. Return to the Events list.
+2. Confirm your event appears.
+3. Drag into correct date order if needed.
+
+Step 7: Review on the Preview Website
+
+Check:
+- Spelling
+- Formatting
+- Dates and times
+- Layout
+
+Make edits in the CMS if needed and refresh the Preview site.
+
+### Phase 3: Push to Dev
+
+Step 8: Publish to Dev
+
+1. Select the event in the Preview CMS.
+2. Click the gray checkmark next to the event date.
+3. Open the **Flow** dropdown.
+4. Select **Publish Events**.
+
+Step 9: Log in to the Dev CMS
+* Sign in to the Dev CMS.
+
+Step 10: Confirm Event in Dev
+* Open the Events collection and confirm the event appears.
+Step 11: Review on the Dev Website
+* Confirm everything displays correctly.
+
+### Phase 4: Push to Live
+Step 12: Publish to Live
+* Repeat the Flow → Publish Events process.
+Step 13: Review the Live Website
+*Confirm everything looks correct.
+If Changes Are Needed
+* Log in to the Production CMS, edit the event, and save changes.
+
+Final Checklist
+- Status is Published
+- “Is Training” is unchecked
+- Dates and times are correct
+- Event order is correct
+- Content matches source document
+- Displays correctly in Preview, Dev, and Live
 
 # Updating press release collection
 
